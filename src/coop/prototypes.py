@@ -25,15 +25,15 @@ def moves(kind, s):
             p[a], p[b] = p[b], p[a]
             yield i, i, tuple(p)
     elif kind == "garden":
-        l, r = s
-        if l:
-            yield VINE[l - 1], 0, (l - 1, r)
+        left, r = s
+        if left:
+            yield VINE[left - 1], 0, (left - 1, r)
         if r < 8:
-            yield VINE[r], 1, (l, r + 1)
-        if l < 4:
-            yield VINE[l], 2, (l + 1, r)
+            yield VINE[r], 1, (left, r + 1)
+        if left < 4:
+            yield VINE[left], 2, (left + 1, r)
         if r > 4:
-            yield VINE[r - 1], 3, (l, r - 1)
+            yield VINE[r - 1], 3, (left, r - 1)
     else:
         raise KeyError(kind)
 
