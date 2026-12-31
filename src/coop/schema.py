@@ -49,7 +49,7 @@ def as_tuple(x):
 
 @cache
 def catalog():
-    data = json.loads(Path("spec/garden.json").read_text())
+    data = json.loads(Path("spec/garden.json").read_text(encoding="utf-8"))
     if data["version"] != 1:
         raise ValueError("unknown edition")
     return (
@@ -61,5 +61,7 @@ def catalog():
 
 def setup(m, n=4, r=0, bridge=True):
     b, ms, ls = catalog()
-    w, t = ms[m] if m < 26 else (m - 26 + 4, ls[m - 26])
+    if not 0 <= m < len(ms) + len(ls):
+        raise ValueError("unknown mission")
+    w, t = ms[m] if m < len(ms) else (m - len(ms) + 4, ls[m - len(ms)])
     return Setup(b[w], t, n, r, bridge)

@@ -1,14 +1,14 @@
-"""Independent finite-state audit; no distances exposed to behavioral policies."""
+"""Breadth-first game graphs, optimal paths and exhaustive checks for each deal."""
 
-from collections import deque, defaultdict
+from collections import Counter, deque, defaultdict
 from heapq import heappop, heappush
-from itertools import count
-from pathlib import Path
+from io import StringIO
+from itertools import count, permutations
 import csv
 import json
-from .engine import options, transition, initial, step, outcome, owner, stock
-from .schema import setup, catalog
-from .generate import generate, geometry, pool, no_bridge
+from .engine import options, transition, initial, legal, step, outcome, owner, stock
+from .schema import setup, catalog, QUOTA
+from .generate import generate, geometry, pool, no_bridge, write_or_check
 
 ROOT = ((), ())
 
@@ -82,6 +82,7 @@ def proof(m, bridge):
             assigned = setup(m, n, r, bridge)
             s = initial(assigned)
             for a in path:
+                assert a in legal(s, owner(assigned, a.role))
                 s = step(s, a)
             assert outcome(s) == "completed"
             for seat in range(n):
@@ -110,13 +111,76 @@ def proof(m, bridge):
     return rows, dict(id=m, bridge=bridge, goals=len(goals), actions=path, guide=s.paths)
 
 
-def solve():
-    generate()
+def sessions(*, check):
+    """Verify single-tip rain recovery and three-card sessions with rotating powers."""
+    records = {}
+    rain_events = 0
+    with StringIO() as f:
+        w = csv.writer(f, lineterminator="\n")
+        w.writerow(
+            "mission families safe_openings reachable prune_events sun_min drop_min leaf_min wind_min fork_roles".split()
+        )
+        for m in range(30):
+            cfg = setup(m)
+            adj, d, goals = graph(cfg)
+            assert len(goals) >= 2 and set(adj) == set(d)
+            minimum = [min(QUOTA - stock(cfg.board, p)[r] for p in goals) for r in range(4)]
+            assert min(minimum) >= 1
+            # Counterfactual rain: every legally prunable tip, even off a winning path.
+            prunes = 0
+            forks = set()
+            for p, edges in adj.items():
+                useful = []
+                for a, v in edges.items():
+                    if a.row < 0:
+                        assert v in d and d[v] <= d[p] + 1
+                        prunes += 1
+                    elif sum(map(len, p)) + d[v] == 11:
+                        useful.append(a)
+                # Distinct next spaces for the same power with a monotone finish.
+                forks.update(k for k, n in Counter(a.role for a in useful).items() if n >= 2)
+            w.writerow(
+                [
+                    m,
+                    len(goals),
+                    sum(d[t] == 11 for t in adj[ROOT].values()),
+                    len(d),
+                    prunes,
+                    *minimum,
+                    " ".join(str(x) for x in sorted(forks)) or "none",
+                ]
+            )
+            if m < 26:
+                rain_events += prunes
+            records[m] = minimum
+        write_or_check("reports/agency.csv", f.getvalue(), check)
+    _, missions, _ = catalog()
+    total = 0
+    for w in range(4):
+        cards = [m for m, (face, _) in enumerate(missions) if face == w]
+        for order in permutations(cards, 3):
+            for n in (2, 3, 4):
+                for start in range(n):
+                    for i, m in enumerate(order):
+                        cfg = setup(m, n, (start + i) % n)
+                        assert {owner(cfg, r) for r, q in enumerate(records[m]) if q} == set(
+                            range(n)
+                        )
+                    total += 1
+    return total, rain_events
+
+
+def solve(*, check=False):
+    """Regenerate game data and all reports, or verify them in memory."""
+    if not __debug__:
+        raise RuntimeError("run the game proofs without Python optimization")
+    generate(check=check)
     catalog.cache_clear()
     boards, ms, ls = catalog()
     assert len(set(ms)) == 26 and len(set(boards)) == 8 and len(ls) == 4
     cases = []
-    with open("reports/witnesses.csv", "w") as f:
+    deals = 0
+    with StringIO() as f:
         w = csv.writer(f, lineterminator="\n")
         w.writerow(
             "mission board bridge seats rotation states families cost first max_distance max_prunes roles cooperation path".split()
@@ -125,13 +189,19 @@ def solve():
             for bridge in (True, False):
                 rows, item = proof(m, bridge)
                 w.writerows(rows)
+                deals += len(rows)
                 cases.append(item)
-    Path("reports/solutions.json").write_text(json.dumps(cases, separators=(",", ":")) + "\n")
-    with open("reports/compatibility.csv", "w") as f:
+        write_or_check("reports/witnesses.csv", f.getvalue(), check)
+    write_or_check(
+        "reports/solutions.json", json.dumps(cases, separators=(",", ":")) + "\n", check
+    )
+    with StringIO() as f:
         w = csv.writer(f, lineterminator="\n")
         w.writerow(["face", "task", "n", "legal"])
         for b in range(8):
             for m in range(30):
                 for n in (2, 3, 4):
                     w.writerow([b, m, n, int(boards[b] == setup(m).board)])
-    print(len(cases) * 9, "verified deals, including lessons and closed bridges")
+        write_or_check("reports/compatibility.csv", f.getvalue(), check)
+    total, rain = sessions(check=check)
+    return {"deals": deals, "sessions": total, "rain_recoveries": rain}

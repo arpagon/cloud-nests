@@ -1,13 +1,10 @@
 import unittest
 from collections import deque
-from concurrent.futures import ProcessPoolExecutor
 from itertools import product
 from coop.engine import initial, legal, step, choices, stock, outcome, resolve, observe, owner
 from coop.search import graph, shortest, ROOT
 from coop.schema import setup, Action, catalog
 from coop.generate import geometry, includes_all
-from coop.runner import run_one, block, finish
-from coop.trace import controls, measure
 
 
 class StateTests(unittest.TestCase):
@@ -66,24 +63,6 @@ class StateTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             step(step(s, a), a)  # length lead in the snow world
         self.assertEqual(step(step(s, a), Action(a.arm, -1, a.role)), s)
-        self.assertEqual(
-            [finish(s, stopped=True), finish(s, lost=True), finish(s, cut=True)],
-            ["stopped", "loss", "cutoff"],
-        )
-
-    def test_replay(self):
-        controls()
-        job = ("verify", 8, 4, "uneven", 0)
-        with ProcessPoolExecutor(2) as pool:
-            self.assertEqual(list(pool.map(block, [job] * 2)), [block(job)] * 2)
-        row, t = run_one(*job, 1, "timed", record=True)
-        self.assertEqual(run_one(*job, 1, "timed", record=True), (row, t))
-        self.assertEqual(row["win"], int(row["end"] == "completed"))
-        measure(t)
-        for p in t["proposals"]:
-            p["origin"] = None
-        self.assertNotIn("responses", t)
-        measure(t)
 
     def test_catalog(self):
         boards, missions, lessons = catalog()

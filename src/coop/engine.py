@@ -4,7 +4,7 @@ from functools import lru_cache
 from .schema import Action, State, QUOTA
 
 
-def initial(setup, seed=0):
+def initial(setup):
     if not (2 <= setup.n <= 4 and 0 <= setup.rotation < setup.n):
         raise ValueError("unsupported deal")
     return State(setup)
@@ -70,7 +70,6 @@ def legal(s, seat):
 def observe(s, seat):
     if not 0 <= seat < s.setup.n:
         raise ValueError("invalid seat")
-    # Every board component is public; never expose other memories, bids, RNG or distances.
     return s, legal(s, seat)
 
 

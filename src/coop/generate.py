@@ -133,7 +133,19 @@ def choose(groups, size, seed):
     return ts
 
 
-def generate():
+def write_or_check(filename, content, check):
+    """In check mode, compare canonical bytes without changing the working tree."""
+    path = Path(filename)
+    expected = content.encode("utf-8")
+    if check:
+        if path.read_bytes() != expected:
+            raise ValueError(f"generated data differs: {path}")
+    else:
+        path.parent.mkdir(parents=True, exist_ok=True)
+        path.write_bytes(expected)
+
+
+def generate(*, check=False):
     boards = []
     missions = []
     lessons = []
@@ -208,12 +220,13 @@ def generate():
             missions.extend((w, t) for t in ts)
         else:
             lessons.extend(ts)
-    Path("reports/candidates.json").write_text(json.dumps(log, indent=1) + "\n")
-    Path("spec/garden.json").write_text(
+    write_or_check("reports/candidates.json", json.dumps(log, indent=1) + "\n", check)
+    write_or_check(
+        "spec/garden.json",
         json.dumps(
             dict(version=1, boards=boards, missions=missions, lessons=lessons),
             separators=(",", ":"),
         )
-        + "\n"
+        + "\n",
+        check,
     )
-    print("selected", [e["seed"] for e in log if e["selected"]])
