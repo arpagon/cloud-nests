@@ -34,7 +34,7 @@ Desde Sol, bajen por el puente de línea discontinua hasta la fila central de la
 
 ## Preparen tres misiones
 
-Retiren las semillas de práctica. Pongan el árbol junto al tablero, los seis amigos en sus retratos y el marcador en la hoja de la pista. Tengan a mano las cuatro estrellas y la carta de ayuda. Reserven la fiesta para el final. Mezclen las cartas de misión de **una sola isla** y tomen tres boca abajo.
+Retiren las semillas de práctica. Pongan el árbol junto al tablero, los seis amigos en sus retratos y el marcador en la hoja de la pista. Tengan a mano las cuatro estrellas y la carta de ayuda. Reserven la fiesta para el final. Mezclen las cartas de misión de **una sola isla** y tomen tres boca abajo. Antes de mezclar las cinco misiones de Flor, devuelvan la carta de práctica.
 
 Repartan los poderes con sus jardineros. Preparen tres lotes de 16 semillas. Usen **cuatro de cada símbolo por misión** entre los dos jardines.
 
@@ -46,9 +46,9 @@ Repartan los poderes con sus jardineros. Preparen tres lotes de 16 semillas. Use
 
 ## Hagan crecer dos ramas
 
-- Descubran una carta con la isla arriba. Copien las estrellas al tablero. Las dos finales indican a quién visitar. Una estrella en la tercera columna obliga a pasar por esa casilla en ese jardín.
+- Descubran una carta con la isla arriba. Copien las estrellas al tablero. Las dos finales indican a quién visitar. Una estrella en la tercera columna obliga a pasar por esa casilla en ese jardín. En cada jardín, si una columna tiene estrella, solo pueden plantar en esa casilla, también en la última columna.
 - Empiecen cada jardín en cualquier flecha. Planten una semilla por columna, siguiendo una línea hasta la columna inmediata de la derecha. Los puentes de línea discontinua también cuentan. No salten, no avancen en vertical ni cambien de jardín.
-- Levanten la estrella para ver el símbolo. Al plantar allí, déjenla junto a la carta. Solo quien tiene el poder de la última semilla puede podarla: la devuelve a su reserva y repone la estrella si la había. ¿Falta un símbolo? Prueben otro camino o poden una punta a la vez.
+- Levanten la estrella para ver el símbolo. Al plantar allí, déjenla junto a la carta. Solo quien tiene el poder de la semilla de la punta de una rama puede podarla: la devuelve a su reserva y repone la estrella si la había. ¿Falta un símbolo? Prueben otro camino o poden una punta a la vez.
 - No hay turnos. Pueden trabajar en ambos jardines a la vez si las dos jugadas siguen siendo válidas. Si hay dos ideas para una punta, paren. Elijan a quién invitar primero a proponer una jugada. Después de cada acción, inviten a quien esté a la izquierda de quien actuó. Se vale pasar. Acuerden una opción o prueben el otro jardín.
 - **Solo en Copo:** hagan una jugada a la vez. Una rama puede llevar como máximo una semilla de ventaja, incluso al podar. Si una está más larga, alarguen la corta o poden la larga.
 
@@ -58,4 +58,4 @@ Deténganse en cuanto lleguen a las dos estrellas finales. Lleven a esos dos ami
 
 Para otra misión, repongan amigos y estrellas, pasen los poderes y jardineros una silla a la izquierda, tomen el siguiente lote y descubran otra carta. Después de la tercera misión, revelen la fiesta y reúnan a los seis amigos bajo el árbol. También pueden parar después de cualquier misión.
 
-Las cinco cartas de Flor cambian los destinos, no la dificultad. **Hongo** añade una parada en el jardín superior, **Luna** pide una en cada jardín y **Copo** agrega la regla de crecer a la par. [Ayuda](help.md) · [Cómo jugar en equipo](accessibility.md)
+Las cinco cartas de Flor cambian los destinos, no las reglas. **Hongo** añade una parada en el jardín superior, **Luna** pide una en cada jardín y **Copo** agrega la regla de crecer a la par. [Ayuda](help.md) · [Cómo jugar en equipo](accessibility.md)

@@ -34,7 +34,7 @@ A partir de Sol, desçam pela ponte tracejada até a fileira do meio da quarta c
 
 ## Preparem três missões
 
-Retirem as sementes de treino. Ponham a árvore ao lado do tabuleiro, os seis amigos nos retratos e o marcador na folha da trilha. Deixem as quatro estrelas e a carta de ajuda à mão. Guardem a festa para o final. Embaralhem as cartas de missão de **uma só ilha** e tirem três viradas para baixo.
+Retirem as sementes de treino. Ponham a árvore ao lado do tabuleiro, os seis amigos nos retratos e o marcador na folha da trilha. Deixem as quatro estrelas e a carta de ajuda à mão. Guardem a festa para o final. Embaralhem as cartas de missão de **uma só ilha** e tirem três viradas para baixo. Antes de embaralhar as cinco missões de Flor, devolvam a carta de treino.
 
 Distribuam os poderes com seus jardineiros. Separem três conjuntos de 16 sementes. Usem **quatro de cada símbolo por missão** para os dois jardins juntos.
 
@@ -46,9 +46,9 @@ Distribuam os poderes com seus jardineiros. Separem três conjuntos de 16 sement
 
 ## Façam dois galhos crescerem
 
-- Virem uma carta e girem até o símbolo da ilha ficar no alto. Copiem as estrelas para o tabuleiro. As duas finais indicam quem visitar. Uma estrela na terceira coluna torna obrigatória a passagem por aquela casa naquele jardim.
+- Virem uma carta e girem até o símbolo da ilha ficar no alto. Copiem as estrelas para o tabuleiro. As duas finais indicam quem visitar. Uma estrela na terceira coluna torna obrigatória a passagem por aquela casa naquele jardim. Em cada jardim, se a coluna tiver estrela, só plantem nessa casa, inclusive na última coluna.
 - Comecem cada jardim em qualquer seta. Plantem uma semente por coluna, seguindo uma linha até a próxima coluna à direita. As pontes tracejadas também valem. Não pulem casas, não andem na vertical nem troquem de jardim.
-- Levantem a estrela para ver o símbolo. Ao plantar na casa, deixem a estrela ao lado da carta. Só quem tem o poder da última semente pode podá-la: devolve a semente à reserva e recoloca a estrela, se houver. Faltou um símbolo? Tentem outro caminho ou façam a poda de uma ponta de cada vez.
+- Levantem a estrela para ver o símbolo. Ao plantar na casa, deixem a estrela ao lado da carta. Só quem tem o poder da semente da ponta de um galho pode podá-la: devolve a semente à reserva e recoloca a estrela, se houver. Faltou um símbolo? Tentem outro caminho ou façam a poda de uma ponta de cada vez.
 - Não há turnos. Dá para jogar nos dois jardins ao mesmo tempo se as duas jogadas continuarem válidas. Se houver duas ideias para a mesma ponta, parem. Escolham quem vai receber o primeiro convite para sugerir uma jogada. Depois de cada ação, convidem quem está à esquerda de quem agiu. Pode passar. Combinem uma opção ou tentem o outro jardim.
 - **Só em Floco de neve:** façam uma jogada por vez. A diferença entre os galhos não pode passar de uma semente, mesmo depois da poda. Se um estiver mais comprido, alonguem o curto ou façam a poda do comprido.
 
@@ -58,4 +58,4 @@ Parem assim que chegarem às duas estrelas finais. Levem esses dois amigos até 
 
 Para outra missão, recoloquem os amigos e as estrelas, passem os poderes e jardineiros uma cadeira para a esquerda, peguem o próximo conjunto e virem outra carta. Depois da terceira missão, revelem a festa e reúnam os seis amigos debaixo da árvore. Também dá para parar depois de qualquer missão.
 
-As cinco cartas de Flor mudam os destinos, não a dificuldade. **Cogumelo** acrescenta uma parada no jardim superior, **Lua** pede uma em cada jardim e **Floco de neve** acrescenta a regra de equilíbrio. [Ajuda](help.md) · [Como jogar em equipe](accessibility.md)
+As cinco cartas de Flor mudam os destinos, não as regras. **Cogumelo** acrescenta uma parada no jardim superior, **Lua** pede uma em cada jardim e **Floco de neve** acrescenta a regra de equilíbrio. [Ajuda](help.md) · [Como jogar em equipe](accessibility.md)

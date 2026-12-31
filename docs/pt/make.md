@@ -16,7 +16,7 @@ Usem papel adesivo de folha inteira compatível com a impressora. Confiram a esp
 | Cartolina opaca, sempre igual | 1 | 3 | 4 |
 | Cartolina flexível | 1 | 0 | 1 |
 
-Imprimam os dois arquivos na vertical, só de um lado, em **100% / tamanho real**. Desativem o ajuste à página, a redução e a impressão sem bordas. Antes de continuar, meçam as duas barras de 50 mm na primeira página de cada arquivo. Ambas devem medir de 49,5 a 50,5 mm. Se faltar alguma marca ou uma das medidas estiver errada, parem a impressão. Deixem a tinta secar.
+Imprimam os dois arquivos na vertical, só de um lado, em **100% / tamanho real**. Desativem o ajuste à página, a redução e a impressão sem bordas. Antes de continuar, meçam as duas barras de 50 mm na primeira página de cada arquivo. Ambas devem medir de 49,5 a 50,5 mm. Se faltar alguma marca ou uma das medidas estiver errada, parem a impressão. Deixem a tinta secar. Só a capa e as folhas de tabuleiro têm barras. Ao reimprimir cartas, confiram se a grade mede 168 × 252 mm antes de cortar.
 
 ## Qual folha usar?
 
@@ -34,7 +34,7 @@ As folhas **A06–A08** servem para todas as ilhas. Imprimam uma vez só.
 ## Colem antes de cortar
 
 1. Alinhem cada folha inteira com a base. Confiram as bordas superior e esquerda. Retirem o papel protetor aos poucos e alisem do centro para fora. Deixem o verso em branco. Antes de cortar, marquem o número e a borda de cima na margem que vai sobrar.
-2. Separem as faixas horizontais de baixo para cima e os blocos da direita para a esquerda. Cortem o contorno e separem as colunas e depois as fileiras pelas bordas comuns. Se as marcas sumirem, meçam a partir das bordas já cortadas. Não empilhem folhas.
+2. Separem as faixas horizontais de baixo para cima e os blocos da direita para a esquerda. Cortem o contorno e separem as colunas e depois as fileiras pelas bordas comuns. Se as marcas sumirem, meçam a partir das bordas já cortadas. Não empilhem folhas. Localizem os blocos pelas bordas originais superior e esquerda. Meçam as células a partir da grade recortada, sem somar as margens de novo.
 3. **Tabuleiros:** recortem quatro quadrados de 180 mm por ilha. Coloquem os dois primeiros acima dos outros dois, com as setas para a direita. O quadrado de 360 mm deve ficar sem vãos. O desvio entre os caminhos deve ser de no máximo 1 mm. Se necessário, unam os painéis por baixo com fita.
 4. **Cartas:** recortem a grade de 168 × 252 mm. Separem duas colunas de 84 mm e depois quatro fileiras de 63 mm. Descartem os espaços vazios. Confiram se não dá para identificar as cartas pelo verso. Para repor uma carta, reimprimam só a folha dela, usem a mesma base e recortem apenas essa carta.
 5. **A06 e A07, rígidas:** recortem 48 sementes, quatro estrelas, quatro poderes, a trilha, o marcador e as duas metades da árvore. Sigam o contorno circular de 26 mm dos discos. Abram um encaixe central de 49 mm de cima para baixo numa metade da árvore e de baixo para cima na outra. A largura deve ser igual à espessura da outra peça. Testem num retalho e encaixem sem forçar.

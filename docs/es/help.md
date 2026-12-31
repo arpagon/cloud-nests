@@ -8,7 +8,7 @@
 
 **¿No hay salida?** Revisen la isla de la carta, las estrellas, las líneas y las semillas disponibles. Una línea discontinua es un camino abierto. Pueden podar una punta aunque haya llegado a un amigo si la otra rama no ha terminado y la regla de equilibrio lo permite. Repongan la estrella. ¿Necesitan una pista? Tapen parte de la solución correspondiente en las páginas 14–16 del manual.
 
-**Nos volvió a salir la misma isla.** Así es: una isla por partida. Las cinco cartas de Flor proponen distintas visitas con la misma dificultad. Para el siguiente reto, pasen a Hongo.
+**Nos volvió a salir la misma isla.** Así es: una isla por partida. Las cinco cartas de Flor proponen distintas visitas con las mismas reglas. Para el siguiente reto, pasen a Hongo.
 
 **¿Falta una pieza?** Consulten el [índice de hojas](make.md). A05 incluye las dos cartas especiales para todas las islas. Usen el mismo soporte para que no se distinga la carta nueva.
 

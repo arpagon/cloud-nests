@@ -10,7 +10,7 @@ Reading the diagrams: A has Sun and Leaf, B has Drop and Wind. The first card is
 
 00:00:06.000  An adult assembles the small pieces. Start with Flower, sheets 1–8.
 
-00:00:12.000  [Paper rustles] Point to the two stars in the manual. This is just a picture. No cutting!
+00:00:12.000  [Paper rustles] Find the two stars on page 2. Point to them. Don’t cut out the picture!
 
 00:00:18.000  Join the four Flower panels, arrows pointing right. One path per garden.
 
@@ -18,7 +18,7 @@ Reading the diagrams: A has Sun and Leaf, B has Drop and Wind. The first card is
 
 00:00:30.000  Set up the table
 
-00:00:30.000  [Paper rustles] Shuffle the five Flower missions. Draw three face down. Save the party card.
+00:00:30.000  [Paper rustles] Normally shuffle all five and draw three. For practice choose Frog and Cat.
 
 00:00:36.000  Deal powers and gardeners in a circle. With two: Sun and Leaf; Drop and Wind.
 
@@ -26,7 +26,7 @@ Reading the diagrams: A has Sun and Leaf, B has Drop and Wind. The first card is
 
 00:00:48.000  Four seeds per power. That’s sixteen for this mission. Save two more sets.
 
-00:00:54.000  [Paper rustles] Reveal one card, flower at the top. Copy both stars. Here: Frog and Cat.
+00:00:54.000  [Paper rustles] Flower at the top. Copy both stars. In a starred column, plant only on the star.
 
 00:01:00.000  The first move
 
@@ -34,7 +34,7 @@ Reading the diagrams: A has Sun and Leaf, B has Drop and Wind. The first card is
 
 00:01:06.000  [Seed taps] Follow a line to the very next column. Player A plants Leaf straight ahead.
 
-00:01:12.000  One seed per column in each garden. No jumping, going straight up or switching gardens.
+00:01:12.000  One seed per column in each garden. No jumps, vertical moves or switching gardens.
 
 00:01:18.000  Straight to Sun or diagonally to Drop? Anyone can suggest either path.
 
@@ -58,7 +58,7 @@ Reading the diagrams: A has Sun and Leaf, B has Drop and Wind. The first card is
 
 00:02:06.000  Want to try Drop instead? Listen first. Leave Leaf in place: it’s in the middle.
 
-00:02:12.000  [Soft pop] Only the owner of the last seed can take it back. Player A recovers Sun.
+00:02:12.000  [Soft pop] Either branch tip can come off, but only its owner may lift it. A takes back Sun.
 
 00:02:18.000  [Seed taps] Player B now plants Drop. To go farther back, remove one tip at a time.
 
@@ -76,7 +76,7 @@ Reading the diagrams: A has Sun and Leaf, B has Drop and Wind. The first card is
 
 00:02:54.000  Take sixteen fresh seeds. Pass all powers and gardeners one seat to the left.
 
-00:03:00.000  [Paper rustles] Show the next card. Same difficulty, different destinations. Play the same way.
+00:03:00.000  [Paper rustles] Different goals, same rules. After practice, shuffle all five before playing.
 
 00:03:06.000  After three missions, reveal the party card. Gather all six friends at the tree!
 

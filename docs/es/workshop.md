@@ -12,6 +12,8 @@ Antes de seguir, verifica las dos barras de 50 mm (49,5–50,5 mm) y todas las m
 
 El [plano de corte](../../spec/manufacturing.json) indica milímetros desde los bordes originales **izquierdo y superior**. Trabaja por franjas, de abajo hacia arriba: corta primero el borde inferior de cada franja y luego el superior. Gira un cuarto de vuelta para los lados; avanza de derecha a izquierda, empezando por el borde derecho. Recuerda cuál era la parte superior. Dentro de cada cuadrícula recortada, separa primero las columnas de derecha a izquierda. Vuelve a girar y corta cada tira a intervalos iguales desde su nuevo borde superior. Detente cuando solo quede papel en blanco. Salvo las ranuras del árbol y los contornos curvos, cada corte cruza todo el rectángulo que queda.
 
+La prueba opcional de A01 añade una hoja A4 común (62 370 mm²), fuera del presupuesto base. Si solo repones una carta, mide la cuadrícula de 168 × 252 mm en vez de las barras.
+
 | Hojas y soporte | Izquierda; arriba → derecha; abajo (mm) | Medidas y destino |
 | --- | --- | --- |
 | A01–04, A09–12, A14–17, A19–22 · cartón rígido de 1–1,5 mm | 15; 18 → 195; 198 | Un cuadrado de 180 mm por hoja. Guarda los cuatro de cada isla planos y en orden de lectura. En el tablero de 360 mm los caminos deben coincidir con un desvío máximo de 1 mm. |

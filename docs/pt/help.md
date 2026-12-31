@@ -8,7 +8,7 @@
 
 **Sem saída?** Confiram a ilha da carta, as estrelas, as linhas e as sementes disponíveis. Uma linha tracejada é um caminho aberto. Dá para podar uma ponta mesmo que já tenha chegado a um amigo, desde que o outro galho ainda não tenha terminado e a regra de equilíbrio permita. Recoloquem a estrela. Querem uma dica? Cubram parte da solução correspondente nas páginas 14–16 do manual.
 
-**Saiu a mesma ilha de novo.** É isso mesmo: uma ilha por partida. As cinco cartas de Flor propõem visitas diferentes com a mesma dificuldade. Para o próximo desafio, passem para Cogumelo.
+**Saiu a mesma ilha de novo.** É isso mesmo: uma ilha por partida. As cinco cartas de Flor propõem visitas diferentes com as mesmas regras. Para o próximo desafio, passem para Cogumelo.
 
 **Faltou uma peça?** Consultem o [índice de folhas](make.md). A05 traz as duas cartas especiais para todas as ilhas. Usem a mesma base para que a carta nova não se destaque.
 

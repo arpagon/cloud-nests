@@ -104,7 +104,7 @@
     ],
     [
       "Check before using adhesive",
-      "Try A01 on plain A4 first. Measure both bars there and on the cover: 49.5–50.5 mm. If marks are missing or lengths are off, recheck the paper and scale. Don’t shrink the design."
+      "Optional: test A01 on one extra plain A4 sheet. Check both bars on A01 and the cover: 49.5–50.5 mm. If marks are missing or lengths are off, check paper and scale. Don’t shrink."
     ],
     [
       "A4 backing sheets: first play / full set",
@@ -118,7 +118,7 @@
   "cuts": [
     [
       "Keep a reference edge",
-      "Mark cuts before removing ticks. All offsets below are in mm from the original left and top edges. Work from the bottom band up, cutting its bottom edge then its top. Within a band, work right to left, cutting right edge then left. Split grids into columns, then rows."
+      "Mark cuts first. Measure block origins from the original left and top edges. Free bands from bottom to top: cut bottom, then top. Work right to left, cutting right edge then left. From the trimmed grid edges, measure column widths, then row heights."
     ],
     [
       "Four panels per island",
@@ -160,7 +160,7 @@
   "islands": [
     [
       "Flower   /   5 cards",
-      "Two destinations. Different pairs, same difficulty. Start here."
+      "Different pairs, same rules. Start here."
     ],
     [
       "Mushroom   /   5 cards",
@@ -178,7 +178,7 @@
   "setup": [
     [
       "Choose three missions from one island",
-      "Build one island with the arrows pointing right. Shuffle just the mission cards with its emblem. Draw three face down. The four-gardener card is a reminder; save the six-friend party card for the end. Neither goes in the draw."
+      "Build one island, arrows pointing right. Return the practice card. Shuffle all the missions for that island and draw three face down. Leave out the four-gardener reminder and the six-friend party card. Save the party for the end."
     ],
     [
       "Deal all four powers",
@@ -193,7 +193,7 @@
   "map": [
     [
       "Each dot stands for a space",
-      "Copy the card’s stars onto the board. The last two mark the friends to visit. A star in column three is a required stop: in that garden, only the starred space is allowed in that column. Other dots don’t have to be covered."
+      "Copy the stars onto the board. In each garden, if a column has a star, plant only on that space. This applies to the last column and any required stop in column three. The two final stars mark the friends to visit."
     ],
     [
       "One seed per column in each garden",
@@ -231,7 +231,7 @@
     ]
   ],
   "basics": "Use the Flower picture on page 11, not the board. Follow it with a finger. These practice gardens have different paths. For each fresh start, clear both branches and reset the friends, stars and 16 seeds.",
-  "advanced": "Keep using page 11 through lesson 10. Point to a seed in your supply as you trace each step. Set used seeds aside. Reset all 16 before repeating or changing gardens.",
+  "advanced": "Keep using page 11 through lesson 10. Point to a seed in your supply as you trace each step. Set used seeds aside. Reset all 16 before repeating an exercise or changing islands.",
   "lessons": [
     [
       "Find your shape",

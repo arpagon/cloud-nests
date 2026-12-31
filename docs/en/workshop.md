@@ -12,6 +12,8 @@ Check both 50 mm bars (49.5–50.5 mm) and all marks before continuing. Dry, ali
 
 The [cut map](../../spec/manufacturing.json) uses millimeters from the original **left, top**. Work from the bottom band up: cut its bottom, then its top. Turn a quarter turn for the sides; work right to left, cutting the right edge first. Keep track of the original top. Within a trimmed grid, split columns right to left first, then turn back and cut down each strip in equal steps from its new top. Stop at a blank tail. All cuts span the remaining rectangle except tree slots and curved outlines.
 
+The optional A01 proof adds one plain A4 sheet (62,370 mm²), not included in the baseline below. For a card-only replacement, measure the 168 × 252 mm grid instead of the bars.
+
 | Sheets and backing | Left, top → right, bottom (mm) | Stops and destination |
 | --- | --- | --- |
 | A01–04, A09–12, A14–17, A19–22 · rigid 1–1.5 mm | 15, 18 → 195, 198 | One 180 mm square each. Keep four per island flat in reading order. Check the 360 mm board: paths align within 1 mm. |

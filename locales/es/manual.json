@@ -104,7 +104,7 @@
     ],
     [
       "Prueba antes de gastar adhesivo",
-      "Imprime A01 en A4 común. Mide las dos barras de esa hoja y las de la portada: deben medir de 49,5 a 50,5 mm. Si faltan marcas o las medidas no coinciden, revisa papel y escala. No reduzcas el diseño."
+      "Opcional: prueba A01 en una hoja extra de A4 común. Mide ambas barras de A01 y de la portada: de 49,5 a 50,5 mm. Si faltan marcas o las medidas no coinciden, revisa papel y escala. No reduzcas."
     ],
     [
       "Soportes A4: primera partida / juego completo",
@@ -118,7 +118,7 @@
   "cuts": [
     [
       "Conserva un borde de referencia",
-      "Marca los cortes antes de quitar las guías. Mide en mm desde los bordes originales izquierdo y superior. Empieza por la franja inferior y sigue hacia arriba: corta primero el borde inferior y luego el superior. En cada franja avanza de derecha a izquierda. Separa columnas y luego filas."
+      "Marca los cortes. Mide el inicio de cada bloque desde los bordes originales izquierdo y superior. Libera franjas de abajo arriba: corta abajo y luego arriba. Avanza de derecha a izquierda. Desde los bordes ya recortados mide el ancho de columnas y el alto de filas."
     ],
     [
       "Cuatro paneles por isla",
@@ -160,7 +160,7 @@
   "islands": [
     [
       "Flor   /   5 cartas",
-      "Dos destinos. Cambian las parejas, no la dificultad. Empiecen aquí."
+      "Cambian las parejas, no las reglas. Empiecen aquí."
     ],
     [
       "Hongo   /   5 cartas",
@@ -178,7 +178,7 @@
   "setup": [
     [
       "Preparen tres misiones",
-      "Armen una isla con las flechas hacia la derecha. Mezclen solo las misiones con su emblema y tomen tres sin mirar. La carta de los cuatro jardineros sirve de ayuda. Reserven la fiesta de los seis amigos para el final. Ninguna de las dos entra en el sorteo."
+      "Armen una isla con las flechas a la derecha. Devuelvan la carta de práctica. Mezclen todas las misiones de esa isla y tomen tres sin mirar. Dejen aparte la ayuda de los cuatro jardineros y la fiesta de los seis amigos. Guarden la fiesta para el final."
     ],
     [
       "Repartan los cuatro poderes",
@@ -193,7 +193,7 @@
   "map": [
     [
       "Cada punto es una casilla",
-      "Copien las estrellas de la carta al tablero. Las dos finales indican a quién visitar. Una estrella en la tercera columna es una parada obligatoria: en ese jardín solo se puede ocupar la casilla marcada de esa columna. Los demás puntos no son pasos obligatorios."
+      "Copien las estrellas al tablero. En cada jardín, si una columna tiene estrella, solo pueden plantar en esa casilla. Vale para la última columna y para las paradas de la tercera. Las dos estrellas finales indican a quién visitar."
     ],
     [
       "Una semilla por columna y por jardín",

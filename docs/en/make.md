@@ -16,7 +16,7 @@ Use full-sheet adhesive stock compatible with your printer. Check thickness incl
 | Identical opaque card stock | 1 | 3 | 4 |
 | Flexible card stock | 1 | 0 | 1 |
 
-Print both files upright, single-sided, **100% / actual size**. Turn off fit, shrink and borderless modes. Check the first page of each job before continuing: both 50 mm bars must measure 49.5–50.5 mm. Stop if marks are clipped or either axis is off. Let the ink dry.
+Print both files upright, single-sided, **100% / actual size**. Turn off fit, shrink and borderless modes. Check the first page of each PDF before continuing: both 50 mm bars must measure 49.5–50.5 mm. Stop if marks are clipped or either axis is off. Let the ink dry. Only the cover and board pages have bars. For a card reprint, check the 168 × 252 mm grid against the original before cutting.
 
 ## Which sheet?
 
@@ -34,7 +34,7 @@ Keep **A06–A08** for every island. Use these sheets only once.
 ## Mount before cutting
 
 1. Align each whole sheet with its backing. Check the top and left edges. Peel a little at a time, smoothing from the center out. Leave backs blank. Mark page and top edge on scrap margins before cutting.
-2. Separate horizontal bands from bottom to top and blocks from right to left. Trim the outside, then split columns and rows along shared edges. Measure from trimmed edges if marks disappear. Do not stack sheets.
+2. Separate horizontal bands from bottom to top and blocks from right to left. Trim the outside, then split columns and rows along shared edges. Measure from trimmed edges if marks disappear. Do not stack sheets. Locate blocks from the original top and left edges. Measure cells from the trimmed grid without adding those offsets again.
 3. **Boards:** trim four 180 mm squares per island. Arrange the first two above the next two, arrows pointing right. The 360 mm square should have no gaps; paths should line up within 1 mm. Tape underneath if needed.
 4. **Cards:** trim the 168 × 252 mm grid. Split into two 84 mm columns, then four 63 mm rows. Discard blank slots. Check that you cannot identify a card face down. To replace a card, reprint its sheet only, match the backing and cut out just that card.
 5. **A06 and A07, rigid:** cut out 48 seeds, four stars, four powers, the track, its marker and two tree halves. Round the discs to their 26 mm outlines. Cut a centered 49 mm slot from the top of one tree half and the bottom of the other, as wide as the other piece is thick. Test on scrap first. Slide together without forcing.

@@ -12,6 +12,8 @@ Antes de continuar, confira as duas barras de 50 mm (49,5–50,5 mm) e todas as 
 
 O [plano de corte](../../spec/manufacturing.json) indica milímetros a partir das bordas originais **esquerda e superior**. Trabalhe por faixas de baixo para cima: corte primeiro a borda inferior de cada faixa e depois a superior. Gire um quarto de volta para as laterais; avance da direita para a esquerda, começando pela borda direita. Lembre qual era a parte de cima. Dentro de cada grade recortada, separe primeiro as colunas da direita para a esquerda. Volte à posição inicial e corte cada tira a intervalos iguais a partir da nova borda superior. Pare quando só restar papel em branco. Exceto nas fendas da árvore e nos contornos curvos, cada corte atravessa todo o retângulo restante.
 
+A prova opcional de A01 acrescenta uma folha A4 comum (62 370 mm²), fora do orçamento básico. Na reposição de uma carta, meça a grade de 168 × 252 mm em vez das barras.
+
 | Folhas e suporte | Esquerda; topo → direita; base (mm) | Medidas e destino |
 | --- | --- | --- |
 | A01–04, A09–12, A14–17, A19–22 · papelão rígido de 1–1,5 mm | 15; 18 → 195; 198 | Um quadrado de 180 mm por folha. Guarde os quatro de cada ilha sem dobrar e em ordem de leitura. No tabuleiro de 360 mm, o desvio dos caminhos não deve passar de 1 mm. |

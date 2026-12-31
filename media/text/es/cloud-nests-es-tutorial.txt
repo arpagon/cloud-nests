@@ -10,7 +10,7 @@ Cómo leer los dibujos: A tiene Sol y Hoja; B, Gota y Viento. La primera carta e
 
 00:00:06.000  Una persona adulta arma las piezas pequeñas. Empiecen con Flor, hojas 1 a 8.
 
-00:00:12.500  [Cruje el papel] Señalen las dos estrellas del manual. Es solo un dibujo. ¡No lo recorten!
+00:00:12.500  [Cruje el papel] Señalen las dos estrellas de la página 2. ¡No recorten el dibujo!
 
 00:00:18.000  Junten los cuatro paneles de Flor con las flechas hacia la derecha. Un camino por jardín.
 
@@ -18,7 +18,7 @@ Cómo leer los dibujos: A tiene Sol y Hoja; B, Gota y Viento. La primera carta e
 
 00:00:30.000  Preparen la mesa
 
-00:00:30.000  [Cruje el papel] Mezclen las cinco misiones de Flor. Tomen tres sin mirar. Guarden la carta de fiesta.
+00:00:30.000  [Cruje el papel] Mezclen las cinco y saquen tres. Para practicar, elijan Rana y Gato en vez de sortear.
 
 00:00:36.000  Repartan poderes y jardineros en círculo. Con dos: Sol y Hoja; Gota y Viento.
 
@@ -26,7 +26,7 @@ Cómo leer los dibujos: A tiene Sol y Hoja; B, Gota y Viento. La primera carta e
 
 00:00:48.000  Cuatro semillas por poder. Son dieciséis para esta misión. Reserven dos lotes más.
 
-00:00:53.500  [Cruje el papel] Revelen una carta con la flor arriba. Copien las dos estrellas. Aquí: Rana y Gato.
+00:00:53.500  [Cruje el papel] Flor arriba. Copien las estrellas. En cada columna con estrella, planten solo ahí.
 
 00:01:00.000  La primera jugada
 
@@ -34,7 +34,7 @@ Cómo leer los dibujos: A tiene Sol y Hoja; B, Gota y Viento. La primera carta e
 
 00:01:06.000  [Toques de semillas] Sigan una línea a la columna siguiente. La persona A sigue recto con Hoja.
 
-00:01:11.500  Una semilla por columna en cada jardín. Sin saltar, subir en vertical ni cambiar de jardín.
+00:01:11.500  Una semilla por columna en cada jardín. Sin saltar, avanzar en vertical ni cambiar de jardín.
 
 00:01:18.500  ¿Recto hasta Sol o en diagonal hasta Gota? Cualquiera puede proponer un camino.
 
@@ -58,7 +58,7 @@ Cómo leer los dibujos: A tiene Sol y Hoja; B, Gota y Viento. La primera carta e
 
 00:02:06.000  ¿Y si probamos Gota? Escuchen primero. Dejen Hoja en su lugar: está en el medio.
 
-00:02:12.000  [Un pequeño pop] Solo quien tiene el poder de la última semilla puede retirarla. La persona A recupera Sol.
+00:02:12.000  [Un pequeño pop] En cada rama solo poda quien tiene el poder de la punta. A recupera Sol arriba.
 
 00:02:18.000  [Toques de semillas] Ahora la persona B planta Gota. Para retroceder más, retiren una punta a la vez.
 
@@ -76,7 +76,7 @@ Cómo leer los dibujos: A tiene Sol y Hoja; B, Gota y Viento. La primera carta e
 
 00:02:54.500  Saquen dieciséis semillas nuevas. Pasen poderes y jardineros una silla a la izquierda.
 
-00:03:00.000  [Cruje el papel] Revelen otra carta. Misma dificultad, otros destinos. Jueguen igual.
+00:03:00.000  [Cruje el papel] Nuevas metas, mismas reglas. Tras practicar, mezclen las cinco para jugar.
 
 00:03:06.000  Tras tres misiones, revelen la carta de fiesta. ¡Reúnan a los seis amigos junto al árbol!
 
@@ -90,6 +90,6 @@ Cómo leer los dibujos: A tiene Sol y Hoja; B, Gota y Viento. La primera carta e
 
 00:03:33.000  [Cruje el papel] Copo conserva las dos paradas. Resuelvan una acción a la vez, incluso al quitar semillas.
 
-00:03:40.000  Como máximo, una de ventaja. Con tres y dos, alarguen la rama corta o poden la larga.
+00:03:40.000  Una semilla de ventaja como máximo. Con tres y dos, alarguen la corta o poden la larga.
 
 00:03:47.000  Volvamos a Flor. ¿Por dónde empezarían?

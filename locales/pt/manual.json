@@ -104,7 +104,7 @@
     ],
     [
       "Teste antes de gastar o adesivo",
-      "Imprima A01 em papel A4 comum. Meça as duas barras dessa folha e as da capa: devem medir de 49,5 a 50,5 mm. Se faltarem marcas ou as medidas não baterem, confira o papel e a escala. Não reduza o desenho."
+      "Opcional: teste A01 em uma folha extra de papel A4 comum. Confira as duas barras de A01 e da capa: de 49,5 a 50,5 mm. Se faltarem marcas ou as medidas não baterem, confira papel e escala. Não reduza."
     ],
     [
       "Bases A4: primeira partida / jogo completo",
@@ -118,7 +118,7 @@
   "cuts": [
     [
       "Mantenha uma borda de referência",
-      "Marque os cortes antes de retirar as guias. Meça em mm a partir das bordas originais esquerda e superior. Comece pela faixa de baixo e suba. Corte primeiro a borda inferior, depois a superior. Em cada faixa, avance da direita para a esquerda. Separe as colunas e depois as linhas."
+      "Marque os cortes. Meça o início de cada bloco a partir das bordas originais esquerda e superior. Solte as faixas de baixo para cima: corte embaixo e depois em cima. Siga da direita para a esquerda. A partir das bordas recortadas, meça a largura das colunas e a altura das fileiras."
     ],
     [
       "Quatro painéis por ilha",
@@ -160,7 +160,7 @@
   "islands": [
     [
       "Flor   /   5 cartas",
-      "Dois destinos. Mudam as duplas, não a dificuldade. Comecem aqui."
+      "Mudam as duplas, não as regras. Comecem aqui."
     ],
     [
       "Cogumelo   /   5 cartas",
@@ -178,7 +178,7 @@
   "setup": [
     [
       "Preparem três missões",
-      "Montem uma ilha com as setas para a direita. Embaralhem só as missões com o símbolo dessa ilha e tirem três sem olhar. A carta dos quatro jardineiros serve de lembrete. Guardem a festa dos seis amigos para o fim. Nenhuma das duas entra no sorteio."
+      "Montem uma ilha com as setas para a direita. Devolvam a carta de treino. Embaralhem todas as missões dessa ilha e tirem três sem olhar. Separem a ajuda dos quatro jardineiros e a festa dos seis amigos. Guardem a festa para o fim."
     ],
     [
       "Distribuam os quatro poderes",
@@ -193,7 +193,7 @@
   "map": [
     [
       "Cada ponto representa uma casa",
-      "Copiem as estrelas da carta no tabuleiro. As duas finais indicam quem visitar. Uma estrela na terceira coluna é parada obrigatória: naquele jardim, só a casa marcada pode ser ocupada nessa coluna. Os outros pontos não são passos obrigatórios."
+      "Copiem as estrelas no tabuleiro. Em cada jardim, se a coluna tiver uma estrela, só podem plantar nessa casa. Isso vale para a última coluna e para as paradas na terceira. As duas estrelas finais indicam quem visitar."
     ],
     [
       "Uma semente por coluna em cada jardim",
