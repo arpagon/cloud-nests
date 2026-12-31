@@ -8,5 +8,6 @@ build/
 dist/
 node_modules/
 art/renders/
+/media/local/
 .env
 .env.*

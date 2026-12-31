@@ -1,8 +1,8 @@
 [Ninhos de Nuvem](../../README.pt.md) · [English](../en/films.md) · [Español](../es/films.md) · **Português (Brasil)**
 
-# Tutorial e anúncio
+# Vídeos e trailer
 
-O texto aparece na tela. Só há efeitos sonoros originais, sem falas nem música. Dá para ler as transcrições sem um reprodutor. Os arquivos VTT indicam os sons e podem repetir o texto da tela.
+No tutorial e no anúncio, o texto aparece na tela. Só há efeitos sonoros originais, sem falas nem música. Dá para ler as transcrições sem um reprodutor. Os arquivos VTT indicam os sons e podem repetir o texto da tela.
 
 <a name="first-move"></a>
 
@@ -27,6 +27,14 @@ O vídeo vertical amplia três colunas do tabuleiro real. Observem a borda escur
 Os sete capítulos vão do desenho em papel comum até uma missão completa e as outras ilhas. Só apontem no desenho. Joguem no tabuleiro normal da Flor.
 
 `cloud-nests-pt-tutorial.mp4` · [Pôster](../../media/posters/cloud-nests-pt-tutorial.png) · [Transcrição](../../media/text/pt/cloud-nests-pt-tutorial.txt) · [Legendas](../../media/text/pt/cloud-nests-pt-tutorial.vtt) · [Capítulos](../../media/text/pt/cloud-nests-pt-tutorial.chapters.vtt)
+
+<a name="trailer"></a>
+
+## A segunda batida · 00:48
+
+No trailer, seis amigos e quatro jardineiros procuram o caminho de casa. O vídeo de 48 segundos tem áudio e legendas em espanhol, inglês e português do Brasil, além de uma faixa de música e efeitos sem falas.
+
+As imagens foram geradas com o MiniMax H3. As [restrições territoriais](https://huggingface.co/MiniMaxAI/MiniMax-H3/blob/main/LICENSE) (seções I.5 e V.4) impedem a distribuição mundial. O trailer não faz parte do repositório, dos lançamentos nem da licença CC BY 4.0 do jogo. As instruções de produção cobrem apenas o anúncio e o tutorial.
 
 ## Produção opcional
 

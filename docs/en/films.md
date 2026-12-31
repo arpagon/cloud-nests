@@ -1,8 +1,8 @@
 [Cloud Nests](../../README.md) · **English** · [Español](../es/films.md) · [Português (Brasil)](../pt/films.md)
 
-# How to play and the short film
+# Videos and trailer
 
-The words are on screen. The soundtrack contains only original sound effects, no speech or music. Read the transcripts without a player. The VTT files include the effects and can duplicate the on-screen words.
+The tutorial and the vertical short put the words on screen. The soundtrack contains only original sound effects, no speech or music. Read the transcripts without a player. The VTT files include the effects and can duplicate the on-screen words.
 
 <a name="first-move"></a>
 
@@ -27,6 +27,14 @@ The vertical short zooms in on three columns of the real board. Watch the dark r
 The seven chapters take you from the plain-paper diagram to a complete mission and the next islands. The diagram is for pointing only. Play on the regular Flower board.
 
 `cloud-nests-en-tutorial.mp4` · [Poster](../../media/posters/cloud-nests-en-tutorial.png) · [Transcript](../../media/text/en/cloud-nests-en-tutorial.txt) · [Captions](../../media/text/en/cloud-nests-en-tutorial.vtt) · [Chapters](../../media/text/en/cloud-nests-en-tutorial.chapters.vtt)
+
+<a name="trailer"></a>
+
+## The Second Knock · 00:48
+
+The story trailer follows six friends and four gardeners trying to find their way home. The 48-second master has Spanish, English and Brazilian Portuguese audio and subtitles, plus a music-and-effects track without dialogue.
+
+The footage was generated with MiniMax H3. Its [territorial restrictions](https://huggingface.co/MiniMaxAI/MiniMax-H3/blob/main/LICENSE) (§§ I.5 and V.4) prevent worldwide distribution. The trailer is not included in this repository, its releases or the game's CC BY 4.0 license. The build instructions below cover only the short and the tutorial.
 
 ## Optional production
 

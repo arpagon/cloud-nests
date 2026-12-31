@@ -1,8 +1,8 @@
 [Nidos de nube](../../README.es.md) · [English](../en/films.md) · **Español** · [Português (Brasil)](../pt/films.md)
 
-# Tutorial y anuncio
+# Videos y tráiler
 
-El texto está en pantalla. Solo se oyen efectos de sonido originales, sin voces ni música. Pueden leer las transcripciones sin reproductor. Los archivos VTT indican los sonidos y pueden repetir el texto de pantalla.
+En el tutorial y el anuncio, el texto aparece en pantalla. Solo se oyen efectos de sonido originales, sin voces ni música. Pueden leer las transcripciones sin reproductor. Los archivos VTT indican los sonidos y pueden repetir el texto de pantalla.
 
 <a name="first-move"></a>
 
@@ -27,6 +27,14 @@ El video vertical amplía tres columnas del tablero real. Fíjense en el borde o
 Los siete capítulos van del dibujo en papel común a una misión completa y las demás islas. Solo señalen en el dibujo. Jueguen en el tablero normal de Flor.
 
 `cloud-nests-es-tutorial.mp4` · [Cartel](../../media/posters/cloud-nests-es-tutorial.png) · [Transcripción](../../media/text/es/cloud-nests-es-tutorial.txt) · [Subtítulos](../../media/text/es/cloud-nests-es-tutorial.vtt) · [Capítulos](../../media/text/es/cloud-nests-es-tutorial.chapters.vtt)
+
+<a name="trailer"></a>
+
+## El segundo golpe · 00:48
+
+En el tráiler, seis amigos y cuatro jardineros buscan el camino a casa. El máster de 48 segundos incluye audio y subtítulos en español, inglés y portugués de Brasil, además de una pista de música y efectos sin diálogos.
+
+Las imágenes se generaron con MiniMax H3. Sus [restricciones territoriales](https://huggingface.co/MiniMaxAI/MiniMax-H3/blob/main/LICENSE) (apartados I.5 y V.4) impiden la distribución mundial. El tráiler no se incluye en el repositorio, en sus lanzamientos ni en la licencia CC BY 4.0 del juego. Las instrucciones de producción solo cubren el anuncio y el tutorial.
 
 ## Producción opcional
 
