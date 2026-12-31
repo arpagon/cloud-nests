@@ -1,0 +1,24 @@
+{
+  "locale": "pt-BR",
+  "title": "Ninhos de Nuvem",
+  "worlds": [
+    "Flor",
+    "Cogumelo",
+    "Lua",
+    "Floco de neve"
+  ],
+  "corners": [
+    "Superior esquerdo",
+    "Superior direito",
+    "Inferior esquerdo",
+    "Inferior direito"
+  ],
+  "up": "Topo",
+  "blank": "Deixe o verso em branco.",
+  "board": "Tabuleiro",
+  "cards": "Cartas",
+  "chips": "Sementes, poderes e progresso",
+  "tree": "Árvore, sementes e estrelas",
+  "tents": "Figuras dobráveis",
+  "group": "{world}   /   {kind}"
+}

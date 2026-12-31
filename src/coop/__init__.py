@@ -1,1 +1,1 @@
-"""Local cooperative tabletop design lab."""
+"""Cloud Nests cooperative tabletop game and print tools."""

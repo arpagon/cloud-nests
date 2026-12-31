@@ -1,18 +1,15 @@
 """Audit the actual printed marks, not just the imposition manifest."""
 
-from dataclasses import asdict
 from hashlib import sha256
 from pathlib import Path
 from io import BytesIO
-import json
 from itertools import combinations
 import numpy as np
 import pymupdf as pdf
-from PIL import Image
 from reportlab.lib.units import mm
 from reportlab.pdfgen.canvas import Canvas
-from .layout import pack, validate, mount_pairs
-from .render import SHEETS, MANUAL, trellis, begin, guide, icon
+from .layout import pack, validate, mount_pairs, manifest
+from .render import filenames, strings, trellis, begin, guide, icon
 from . import art, illustrations
 from .schema import X, Y, setup
 from .engine import initial, choices, step, outcome
@@ -56,10 +53,14 @@ def check_guide(m):
     assert outcome(s) == "completed" and s.paths == tuple(map(tuple, path))
 
 
-def stock_checks(d, file, gray):
-    manual = file == MANUAL
+def stock_checks(d, file, gray, lang):
+    manual = file == filenames(lang)[0]
+    meta = strings("print", lang)
+    assert d.xref_get_key(d.pdf_catalog(), "Lang") == ("string", meta["locale"])
+    assert d.metadata["title"].startswith(meta["title"] + " | ")
+    sheets = manifest()["sheets"]
     W, H, margin_x, margin_y, pages = (
-        (215.9, 279.4, 12.95, 12.7, 15) if manual else (210, 297, 10, 15, 34)
+        (215.9, 279.4, 12.95, 12.7, 16) if manual else (210, 297, 10, 15, len(sheets))
     )
     assert len(d) == pages
     fonts = set()
@@ -76,14 +77,19 @@ def stock_checks(d, file, gray):
         txt = p.get_text()
         assert "\ufffd" not in txt and "\x00" not in txt and txt.strip()
         words += txt
-        if not manual:
-            if p.number < 32:
-                mate = (p.number + 16 if p.number < 16 else p.number - 16) ^ 1
-                assert "Reverso " + f"{mate + 1:02}" in txt
-            assert all(
-                block[1] / mm > 272 - 4 or p.number in (32, 33) for block in p.get_text("blocks")
-            )
         a = raster(p)
+        check_text(p, lang, W, H, margin_x, margin_y, a)
+        if not manual:
+            sheet = sheets[p.number]
+            assert meta[sheet["kind"]] in txt and sheet["id"] in txt and meta["up"] in txt
+            assert all(
+                block[1] / mm > (205 if sheet["kind"] == "board" else 276)
+                for block in p.get_text("blocks")
+            )
+            if sheet["kind"] == "board":
+                assert meta["blank"] in txt
+                assert meta["corners"][int(sheet["blocks"][0]["ids"][0][-1])] in txt
+            check_ticks(p, sheet)
         if gray:
             assert np.abs(a[:, :, 0].astype(int) - a[:, :, 2]).max() <= 1
         off = a.min(axis=2) < 252
@@ -92,7 +98,7 @@ def stock_checks(d, file, gray):
             int(margin_x * S) : round((W - margin_x) * S) + 1,
         ] = False
         assert not off.any(), (file, p.number + 1, np.where(off)[0][:5])
-        if not p.number:
+        if not p.number or (not manual and sheet["kind"] == "board"):
             bars = []
             for path in p.get_drawings():
                 for item in path["items"]:
@@ -103,9 +109,65 @@ def stock_checks(d, file, gray):
             assert {"h", "v"} <= set(bars)
         yield p.number + 1, a
     if manual:
-        assert all(x in words for x in ("á", "é", "í", "ó", "ú", "ñ", "¿", "¡", "Nidos de nube"))
-        for title, *_ in LESSONS + CHALLENGES:
-            assert title in words, title
+        assert meta["title"] in words
+        copy = strings("manual", lang)
+        for key, count in (("lessons", 11), ("challenges", 7)):
+            assert len(copy[key]) == count
+            for title, *_ in copy[key]:
+                assert title in words, title
+
+
+def check_ticks(page, sheet):
+    lines = set()
+    for path in page.get_drawings():
+        for item in path["items"]:
+            if item[0] == "l":
+                u, v = item[1:]
+                lines.add(tuple(round(x / mm, 2) for x in (*u, *v)))
+    for block in sheet["blocks"]:
+        x, y = block["x"], block["y"]
+        w, h = block["cell"]
+        cols = block["columns"]
+        rows = len(block["ids"]) // cols
+        for i in range(cols + 1):
+            u = x + i * w
+            for v, sign in ((y, -1), (y + rows * h, 1)):
+                assert (u, v + sign * 0.8, u, v + sign * 2.65) in lines, (sheet["id"], i)
+        for j in range(rows + 1):
+            v = y + j * h
+            for u, sign in ((x, -1), (x + cols * w, 1)):
+                assert (u + sign * 0.8, v, u + sign * 2.65, v) in lines, (sheet["id"], j)
+
+
+def check_text(page, lang, width, height, mx, my, pixels):
+    # The glyph origins and bboxes catch text placed *completely* outside the
+    # media box too, which cannot be detected from rendered margins alone.
+    rects = []
+    for run in page.get_texttrace():
+        assert all(gid != 0 and cp != 0xFFFD for cp, gid, *_ in run["chars"])
+        x0, y0, x1, y1 = (v / mm for v in run["bbox"])
+        assert mx - 0.5 <= x0 < x1 <= width - mx + 0.5 and my - 1 <= y0 < y1 <= height - my + 1, (
+            lang,
+            page.number + 1,
+            run["bbox"],
+        )
+        # Compare fill to the median printed background of each text run.
+        patch = clip(pixels, x0, y0, x1 - x0, y1 - y0)
+        background = np.median(patch, axis=(0, 1)) / 255
+        rgb = np.array([background, run["color"]])
+        linear = np.where(rgb <= 0.04045, rgb / 12.92, ((rgb + 0.055) / 1.055) ** 2.4)
+        luminance = linear @ np.array([0.2126, 0.7152, 0.0722]) + 0.05
+        assert max(luminance) / min(luminance) >= 4.5, (lang, page.number + 1, run["bbox"])
+        # Different baselines may share ascender whitespace but not actual words.
+        for left, top, right, bottom in rects:
+            dx = min(x1, right) - max(x0, left)
+            dy = min(y1, bottom) - max(y0, top)
+            assert dx <= 0.25 or dy < 0.55 * min(y1 - y0, bottom - top), (
+                lang,
+                page.number + 1,
+                run["bbox"],
+            )
+        rects.append((x0, y0, x1, y1))
 
 
 def reference(f):
@@ -145,25 +207,21 @@ def silhouettes():
                 assert min(np.count_nonzero(a != b) for a, b in combinations(mask, 2)) > 20
 
 
-def run_set(root, gray):
+def run_set(out, gray, lang):
     art.GRAY = gray
     silhouettes()
-    out = root / ("gray" if gray else "color")
-    assert sorted(p.name for p in out.iterdir()) == [MANUAL, SHEETS]
     pieces = pack()
     validate(pieces)
-    assert [asdict(p) for p in pieces] == json.loads((root / "positions.json").read_text())
-    assert len(set(mount_pairs())) == 44 and len(pieces) == 158
-    backs = []
+    assert not mount_pairs() and len(pieces) == 114
+    book, sheets = filenames(lang)
     fronts = set()
     joins = []
     hashes = []
-    preview = Image.new("RGB", (4 * 425, 2 * 425), "white")
-    for file in (MANUAL, SHEETS):
+    for file in (book, sheets):
         hashes.append(sha256((out / file).read_bytes()).hexdigest())
         with pdf.open(out / file) as d:
-            for num, a in stock_checks(d, file, gray):
-                if file != SHEETS:
+            for num, a in stock_checks(d, file, gray, lang):
+                if file != sheets:
                     continue
                 for piece in (p for p in pieces if p.page == num):
                     img = clip(a, piece.x, piece.y, piece.w, piece.h)
@@ -189,37 +247,28 @@ def run_set(root, gray):
                                 error.mean(),
                                 cross.mean(),
                             )
-                            preview.paste(
-                                Image.fromarray(whole).resize((419, 419)),
-                                (f % 4 * 425, f // 4 * 425),
-                            )
                             for y in sum(Y, ()):
                                 for x in X:
                                     mark = clip(whole, x - 9, y - 9, 18, 18)
                                     assert (mark.min(axis=-1) < 150).sum() > 100
                     elif piece.id.startswith("card-"):
                         _, i, side = piece.id.split("-")
-                        if side == "b":
-                            backs.append(img.copy())
-                        else:
-                            fronts.add(sha256(img.tobytes()).hexdigest())
-                            if int(i) < 26:
-                                front_grid(img, int(i))
-    assert (
-        len(backs) == 28 and len(fronts) == 28 and all(np.array_equal(b, backs[0]) for b in backs)
-    )
-    preview.save(root / ("seams-gray.png" if gray else "seams.png"))
+                        assert side == "f"
+                        fronts.add(sha256(img.tobytes()).hexdigest())
+                        if int(i) < 26:
+                            front_grid(img, int(i))
+    assert len(fronts) == 28 and len(joins) == 4
     return hashes, round(max(joins), 4)
 
 
-def check(root="proofs"):
+def check(root="dist", lang="en", gray=False):
     if not __debug__:
         raise RuntimeError("assertions required")
     assert len(LESSONS) == 11 and len(CHALLENGES) == 7
     for m in range(30):
         check_guide(m)
-    result = {mode: run_set(Path(root), mode == "gray") for mode in ("gray", "color")}
-    print(
-        "Validated 98 proof pages; SHA-256 manual, components, max mean seam error /255:", result
-    )
-    return result
+    previous = art.GRAY
+    try:
+        return run_set(Path(root), gray, lang)
+    finally:
+        art.GRAY = previous

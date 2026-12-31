@@ -1,0 +1,50 @@
+Cloud Nests / Nidos de nube / Ninhos de Nuvem
+Copyright 2026 Sebastian Rojo (arpagon)
+
+PROPOSAL ONLY. The project grants below await rights-holder confirmation.
+Do not publish this candidate. Existing third-party terms are unchanged.
+Propuesta pendiente de confirmación del titular. No publicar esta versión.
+Proposta pendente de confirmação do titular. Não publicar esta versão.
+
+English: docs/en/rights.md
+Español: docs/es/rights.md
+Português (Brasil): docs/pt/rights.md
+
+Scope by material, including earlier revisions retained in this repository:
+
+MIT (LICENSES/MIT.txt)
+  Original software in src/, tests/, tools/ and media/, automation in
+  .github/, build configuration and code examples. This includes drawing
+  algorithms and the implementation of rules, not the art or prose.
+
+CC-BY-4.0 (LICENSES/CC-BY-4.0.txt)
+  Original creative expression in README*.md, docs/, locales/, spec/,
+  reports/ and media/: rules, missions, translations, illustrations, layouts,
+  board previews, scripts for narration, storyboards, captions and original
+  audiovisual content. Includes such material embedded in code, tests and
+  templates, and as reproduced in PDFs or films. The same division applies
+  to historical files no longer in the current edition. No rights claimed
+  over abstract mechanics, facts, measurements or mathematical results.
+  No grant of trademarks, publicity rights or endorsement. A reference in
+  a historical commit message does not grant rights to the work named.
+
+OFL-1.1 (LICENSES/OFL-1.1.txt)
+  fonts/Lato-Black.ttf, fonts/Lato-Bold.ttf, fonts/Lato-Regular.ttf
+  Copyright (c) 2011-2015 by tyPoland Lukasz Dziedzic (http://www.typoland.com/) with Reserved Font Name "Lato". Licensed under the SIL Open Font License, Version 1.1 (http://scripts.sil.org/OFL).
+  Lato 2.015, 2015-08-06. Unmodified files from Ubuntu fonts-lato
+  2.015-1build1; package notice also credits (c) 2010-2011, Łukasz Dziedzic.
+  Upstream: https://www.latofonts.com/   Checksums: fonts/SHA256SUMS
+  Keep the font copyright and OFL with redistributed font files. Embedding
+  is allowed; the documents themselves need not be licensed under the OFL.
+
+Exclusions
+  Legal texts, third-party notices, dependency metadata and checksums in
+  lock files and spec/provenance.json are not relicensed. Tools and their
+  dependencies are installed separately, not included under these grants.
+  The rights map covers only project-owned material, not third-party inputs
+  or recordings. See the localized guides for attribution and tool terms.
+
+Legal text sources:
+  https://opensource.org/license/mit/
+  https://creativecommons.org/licenses/by/4.0/legalcode.txt
+  https://openfontlicense.org/documents/OFL.txt

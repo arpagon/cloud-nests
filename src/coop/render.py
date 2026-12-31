@@ -10,8 +10,25 @@ from reportlab.pdfbase.ttfonts import TTFont
 from . import art, layout, illustrations
 from .schema import catalog, setup, X, Y, NEST
 
-MANUAL = "01-manual-carta.pdf"
-SHEETS = "02-componentes-a4-glossy.pdf"
+LANG = "en"
+LANGUAGES = ("en", "es", "pt")
+
+
+def select_language(lang):
+    global LANG
+    if lang not in LANGUAGES:
+        raise ValueError("unknown locale")
+    LANG = lang
+
+
+def strings(module, lang=None):
+    return json.loads((Path("locales") / (lang or LANG) / f"{module}.json").read_text("utf-8"))
+
+
+def filenames(lang):
+    return tuple(f"cloud-nests-{lang}-{part}.pdf" for part in ("manual-letter", "components-a4"))
+
+
 INK = art.INK
 WHITE = "#FFFFFF"
 PAPER = "#FFF9EC"
@@ -84,6 +101,10 @@ def icon(c, name, i, x, y, r):
 
 
 def text(c, x, y, s, sz=4, font="Lato", col=INK, align="left"):
+    face = pdfmetrics.getFont(font).face
+    missing = [ch for ch in s if not face.charToGlyph.get(ord(ch))]
+    if missing:
+        raise ValueError(f"missing glyphs: {missing!r}")
     c.saveState()
     c.translate(x, y)
     c.scale(1, -1)
@@ -98,9 +119,7 @@ def text(c, x, y, s, sz=4, font="Lato", col=INK, align="left"):
 def canvas(path, w, h):
     for key, font in (("Lato", "Regular"), ("Bold", "Bold"), ("Heavy", "Black")):
         if key not in pdfmetrics.getRegisteredFontNames():
-            pdfmetrics.registerFont(
-                TTFont(key, "/usr/share/fonts/truetype/lato/Lato-" + font + ".ttf")
-            )
+            pdfmetrics.registerFont(TTFont(key, str(Path("fonts") / f"Lato-{font}.ttf")))
     c = Canvas(
         str(path),
         pagesize=(w * mm, h * mm),
@@ -108,8 +127,10 @@ def canvas(path, w, h):
         pageCompression=1,
         initialFontName="Lato",
     )
-    c.setAuthor("Nidos de nube • Taller familiar")
-    c.setTitle("Nidos de nube | " + path.stem)
+    meta = strings("print")
+    c.setAuthor("arpagon")
+    c.setTitle(meta["title"] + " | " + Path(path).stem)
+    c.setCatalogEntry("Lang", meta["locale"])
     return c
 
 
@@ -221,17 +242,12 @@ def mission(c, b, t):
         icon(c, "friend", 3 * arm + t.end[arm], 70.5, y, 5.7)
 
 
-def card(c, i, side):
-    bg = PAPER if side == "f" else SOFT
-    rect(c, -3, -3, 90, 69, 0, bg)
+def card(c, i, side="f"):
+    if side != "f":
+        raise ValueError("blank card backs only")
+    rect(c, 0, 0, 84, 63, 0, PAPER)
     rect(c, 3, 3, 78, 57, 6, None, INK, 0.52)
-    if side == "b":
-        for x in (14, 70):
-            for j in range(4):
-                icon(c, "role", j, x, 13 + j * 12, 4)
-        if not illustrations.place(c, "tree", back=True):
-            icon(c, "tree", None, 42, 31.5, 21)
-    elif i < 26:
+    if i < 26:
         cfg = setup(i)
         mission(c, cfg.board, cfg.target)
     elif i == 26:
@@ -319,9 +335,10 @@ def draw_piece(c, p):
     c.translate(p.x, p.y)
     w, h = p.w, p.h
     path = c.beginPath()
-    path.rect(-3, -3, w + 6, h + 6)
+    bleed = 3 if p.id.startswith("panel-") else 0
+    path.rect(-bleed, -bleed, w + 2 * bleed, h + 2 * bleed)
     c.clipPath(path, stroke=0)
-    if p.id.startswith("panel-"):
+    if bleed:
         _, face, q = p.id.split("-")
         c.translate(-180 * (int(q) % 2), -180 * (int(q) // 2))
         trellis(c, int(face))
@@ -331,61 +348,95 @@ def draw_piece(c, p):
     else:
         other(c, p)
     c.restoreState()
-    # white backed ticks in the outer 2 mm of sacrificial bleed
-    for x, dx in [(p.x, -1), (p.x + w, 1)]:
-        for y, dy in [(p.y, -1), (p.y + h, 1)]:
-            for sw, cl in ((0.55, WHITE), (0.21, INK)):
-                line(c, x + dx * 0.8, y, x + dx * 2.65, y, sw, cl)
-                line(c, x, y + dy * 0.8, x, y + dy * 2.65, sw, cl)
+
+
+def grid(c, block, pieces):
+    x, y = block["x"], block["y"]
+    w, h = block["cell"]
+    cols = block["columns"]
+    rows = len(block["ids"]) // cols
+    right, bottom = x + cols * w, y + rows * h
+    rect(c, x - 3, y - 3, right - x + 6, bottom - y + 6, bg=PAPER)
+    for name in block["ids"]:
+        if name:
+            draw_piece(c, pieces[name])
+    # Put shared trim marks on the perimeter only. Interior art must survive
+    # both possible cut orders. The manual also gives distances from trim.
+    for sw, color in ((0.55, WHITE), (0.21, INK)):
+        for i in range(cols + 1):
+            u = x + i * w
+            for v, sign in ((y, -1), (bottom, 1)):
+                line(c, u, v + sign * 0.8, u, v + sign * 2.65, sw, color)
+        for j in range(rows + 1):
+            v = y + j * h
+            for u, sign in ((x, -1), (right, 1)):
+                line(c, u + sign * 0.8, v, u + sign * 2.65, v, sw, color)
 
 
 def stickers(path):
-    pieces = layout.pack()
+    pieces = {p.id: p for p in layout.pack()}
+    labels = strings("print")
     c = canvas(path, 210, 297)
-    for num in range(1, max(p.page for p in pieces) + 1):
+    for sheet in layout.manifest()["sheets"]:
         begin(c, 297)
-        page = [p for p in pieces if p.page == num]
-        for p in page:
-            draw_piece(c, p)
-        if num <= 32:
-            mate = num + 16 if num <= 16 else num - 16
-            mate = ((mate - 1) ^ 1) + 1
-            text(
-                c,
-                104,
-                280,
-                f"A4   /   {num:02}     •     Reverso {mate:02}     •     Arriba",
-                3,
-                "Bold",
-                align="center",
-            )
-            arrow(c, 142, 281, 142, 276, 0.38)
-        else:
-            text(c, 137, 278, f"A4   /   {num:02}", 3, "Bold")
-        if num == 1:
-            cal(c, 14, 278)
-            cal(c, 13.4, 35, True)
-            text(c, 151, 280, "50 mm   /   100 %", 2.9, "Bold")
+        for block in sheet["blocks"]:
+            grid(c, block, pieces)
+        title = labels[sheet["kind"]]
+        key = sheet["id"]
+        if sheet["world"] is not None:
+            world = labels["worlds"][sheet["world"]]
+            title = labels["group"].format(world=world, kind=title)
+        if sheet["kind"] == "board":
+            q = int(sheet["blocks"][0]["ids"][0].rsplit("-", 1)[1])
+            for i in range(4):
+                rect(
+                    c,
+                    16 + 10 * (i % 2),
+                    218 + 10 * (i // 2),
+                    9,
+                    9,
+                    1,
+                    INK if i == q else WHITE,
+                    INK,
+                )
+            text(c, 42, 225, labels["corners"][q], 5, "Heavy")
+            text(c, 42, 234, labels["blank"], 3.7)
+            cal(c, 15, 253)
+            cal(c, 192, 216, True)
+            text(c, 15, 262, "50 mm   /   100 %", 3, "Bold")
+        text(c, 13, 281, key, 3.1, "Heavy")
+        text(c, 105, 281, title, 3, "Bold", align="center")
+        text(c, 190, 281, labels["up"], 3, "Bold", align="right")
+        arrow(c, 195, 281, 195, 277.8, 0.36)
         c.showPage()
     c.save()
     return [
         vars(p)
         if hasattr(p, "__dict__")
         else {k: getattr(p, k) for k in ("page", "id", "x", "y", "w", "h")}
-        for p in pieces
+        for p in pieces.values()
     ]
 
 
-def render(root="proofs"):
+def render(root="dist", lang="en", gray=False):
+    from hashlib import sha256
     from .manual import manual
 
+    for row in Path("fonts/SHA256SUMS").read_text().splitlines():
+        digest, name = row.split()
+        if sha256(Path(name).read_bytes()).hexdigest() != digest:
+            raise ValueError("font checksum mismatch")
     illustrations.approved.cache_clear()
     root = Path(root)
-    for name, gray in [("gray", True), ("color", False)]:
-        out = root / name
-        out.mkdir(exist_ok=True, parents=True)
-        art.GRAY = gray
-        records = stickers(out / SHEETS)
-        manual(out / MANUAL)
-        (root / "positions.json").write_text(json.dumps(records, indent=1) + "\n")
-    art.GRAY = False
+    root.mkdir(exist_ok=True, parents=True)
+    previous = LANG, art.GRAY
+    select_language(lang)
+    art.GRAY = gray
+    book, sheets = filenames(lang)
+    try:
+        stickers(root / sheets)
+        manual(root / book)
+    finally:
+        select_language(previous[0])
+        art.GRAY = previous[1]
+    return root / book, root / sheets

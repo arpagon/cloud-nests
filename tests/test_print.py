@@ -20,8 +20,8 @@ class Guide(unittest.TestCase):
             self.assertLessEqual(2 + sum(s != -1 for s in cfg.target.stars), 4)
         self.assertEqual(len(keys), 26)
         pieces = pack()
-        self.assertEqual(sum(p.id.startswith("token") and p.page <= 32 for p in pieces), 40)
-        self.assertEqual(sum(p.id.startswith("card-") for p in pieces), 56)
+        self.assertEqual(sum(p.id.startswith("token") for p in pieces), 52)
+        self.assertEqual(sum(p.id.startswith("card-") for p in pieces), 28)
         self.assertEqual(len([p for p in pieces if p.id.startswith("figure-")]), 10)
 
     def test_clearance(self):

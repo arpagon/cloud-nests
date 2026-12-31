@@ -18,7 +18,6 @@ COVER = {
         for i in range(4)
     },
 }
-BACK = {"tree": ("tree", 21, 10.5, 42)}
 PRINTED = {k: v[-1] for k, v in COVER.items()}
 
 
@@ -56,13 +55,9 @@ def load(manifest, root):
             bounds = alpha.getbbox()
             if not bounds or min(bounds[:2]) < 2 or max(bounds[2:]) > im.width - 2:
                 raise ValueError("empty or clipped art")
-            # Composite against the two known flat papers before embedding. Avoid
-            # page-wide transparency groups on home printer RIPs.
-            assets[key] = {}
-            for back, color in [(False, "#FFF9EC"), (True, "#E7F4F0")]:
-                flat = Image.new("RGB", im.size, color)
-                flat.paste(im, mask=alpha)
-                assets[key][back] = ImageReader(flat)
+            flat = Image.new("RGB", im.size, "#FFF9EC")
+            flat.paste(im, mask=alpha)
+            assets[key] = ImageReader(flat)
     return assets
 
 
@@ -71,10 +66,10 @@ def approved():
     return load(json.loads(Path("spec/art.json").read_text()), Path("art/renders"))
 
 
-def place(c, slot, back=False):
+def place(c, slot):
     if art.GRAY:
         return False
-    key, x, y, d = (BACK if back else COVER)[slot]
+    key, x, y, d = COVER[slot]
     image = approved().get(key)
     if image is None:
         return False
@@ -84,7 +79,7 @@ def place(c, slot, back=False):
     path = c.beginPath()
     path.rect(0, 0, d, d)
     c.clipPath(path, stroke=0)
-    c.drawImage(image[back], 0, 0, d, d)
+    c.drawImage(image, 0, 0, d, d)
     c.restoreState()
     return True
 
@@ -94,9 +89,6 @@ def audit_images(page, manual, gray):
     assets = {} if gray else approved()
     if manual and page.number == 0:
         expected = [(x, y, d) for key, x, y, d in COVER.values() if key in assets]
-    if not manual and page.number < 28 and "tree" in assets:
-        _, x, y, d = BACK["tree"]
-        expected = [(110 + x, 208 + y, d)]
     images = page.get_image_info()
     if len(images) != len(expected):
         raise ValueError("unplanned raster")

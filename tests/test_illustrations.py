@@ -8,7 +8,7 @@ import numpy as np
 from PIL import Image, ImageDraw
 from coop import illustrations as ill
 from coop.manual import manual
-from coop.render import MANUAL, SHEETS, stickers
+from coop.render import filenames, stickers
 from coop.preflight import raster, clip
 
 
@@ -38,6 +38,7 @@ class SlotTests(unittest.TestCase):
             entry["sha256"] = "0" * 64
             with self.assertRaisesRegex(ValueError, "changed"):
                 ill.load(spec, root)
+            MANUAL, SHEETS = filenames("en")
             for file, draw in [(MANUAL, manual), (SHEETS, stickers)]:
                 original = root / file
                 alt = root / ("test-" + file)
@@ -46,12 +47,12 @@ class SlotTests(unittest.TestCase):
                 with patch.object(ill, "approved", return_value=deck):
                     draw(alt)
                     with pymupdf.open(original) as a, pymupdf.open(alt) as b:
-                        for i in [0, 1] if file == MANUAL else [0, 10, 27, 28, 32]:
+                        for i in [0, 1] if file == MANUAL else [0, 4, 12, 17, 22]:
                             ill.audit_images(b[i], file == MANUAL, False)
                             diff = np.any(raster(a[i]) != raster(b[i]), axis=-1)
-                            if i == 0 or (file == SHEETS and i < 28):
+                            if i == 0 and file == MANUAL:
                                 self.assertTrue(diff.any())
-                                region = (64, 60, 87, 88) if file == MANUAL else (130, 218, 44, 44)
+                                region = (64, 60, 87, 88)
                                 clip(diff, *region)[:] = False
                             if diff.any():
                                 y, x = np.where(diff)

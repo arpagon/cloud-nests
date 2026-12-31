@@ -1,0 +1,346 @@
+{
+  "name": "Ninhos de Nuvem",
+  "footer": "NINHOS DE NUVEM     /     GUIA DA FAMÍLIA     •     0.1.0",
+  "tagline": "UM JARDIM COOPERATIVO    /    GUIA DA FAMÍLIA",
+  "audience": "Para 5 anos ou mais   •   2 a 4 pessoas   •   Montagem por adulto   •   Peças pequenas",
+  "story": "Ontem à noite a árvore mudou de nuvem e seis amigos ficaram sem caminho para casa. Será que vocês conseguem fazer crescer dois galhos até eles? Quando uma mão planta uma semente, a outra pode descobrir uma saída.",
+  "scale": "Comecem na página 2. Montagem: páginas 3–5. Imprima o guia em papel Carta comum e as peças em A4 adesivo brilhante, só de um lado, a 100%. Meça as duas barras desta capa e as da primeira folha A4. Cada uma deve medir 50 mm.",
+  "headers": {
+    "start": [
+      "Primeira partida",
+      "Duas pessoas, uma escolha"
+    ],
+    "materials": [
+      "Oficina   /   1",
+      "O que imprimir"
+    ],
+    "cuts": [
+      "Oficina   /   2",
+      "Tabuleiros e cartas"
+    ],
+    "stands": [
+      "Oficina   /   3",
+      "Uma pequena floresta"
+    ],
+    "setup": [
+      "Regras   /   1",
+      "Escolham uma ilha"
+    ],
+    "map": [
+      "Regras   /   2",
+      "A carta é um mapa"
+    ],
+    "together": [
+      "Regras   /   3",
+      "Quando duas ideias se cruzam"
+    ],
+    "basics": [
+      "Prática   /   1–6",
+      "As primeiras sementes"
+    ],
+    "advanced": [
+      "Prática   /   7–11",
+      "Dois galhos, uma equipe"
+    ],
+    "charts": [
+      "Prática   /   mapas",
+      "Quatro trilhas para apontar"
+    ],
+    "challenges": [
+      "Outra partida",
+      "Sete desafios opcionais"
+    ],
+    "faq": [
+      "Para adultos",
+      "Ajudar sem tomar a frente"
+    ],
+    "early": [
+      "Um caminho possível",
+      "Flor e Cogumelo"
+    ],
+    "moon": [
+      "Um caminho possível",
+      "Lua"
+    ],
+    "snow": [
+      "Um caminho possível",
+      "Floco de neve"
+    ]
+  },
+  "powers": [
+    "Sol",
+    "Gota",
+    "Folha",
+    "Vento"
+  ],
+  "first": "Usem o tabuleiro da Flor e a carta da rã e do gato. Coloquem os seis amigos nos retratos e as duas estrelas onde indica o desenho. A fica com Sol e Folha; B, com Gota e Vento. Cada poder recebe seu jardineiro e quatro sementes do mesmo símbolo. Apontem aqui, sem recortar. Joguem no tabuleiro.",
+  "prune": "Se A escolher Sol",
+  "opening": [
+    [
+      "1   Vento, depois Folha",
+      "No jardim de cima, comecem na seta mais alta. B planta Vento. A segue a linha à direita e planta Folha. Os aros escuros mostram essas sementes. Qualquer pessoa pode dar uma ideia. Só quem tem o poder da casa pode plantar nela."
+    ],
+    [
+      "2   Em linha reta ou na diagonal?",
+      "A pode plantar Sol na mesma linha ou B pode plantar Gota uma linha abaixo. Escolham uma opção. Se A plantar Sol, só A pode pegá-lo de volta: é a ponta. Tirar Folha antes deixaria um buraco. Retirar a ponta é podar. Agora B pode tentar Gota."
+    ],
+    [
+      "3   Façam os dois galhos crescerem",
+      "Embaixo, comecem em qualquer seta. Em cada jardim, sigam as linhas uma coluna por vez para a direita. Ao chegar às duas estrelas, levem a rã e o gato até a árvore. Querem uma dica? Página 14. Para jogar três missões, recomecem na página 6."
+    ]
+  ],
+  "materials": [
+    [
+      "A montagem é tarefa de adulto",
+      "Use régua, lápis, tesoura, base de corte, estilete e fita adesiva removível. Só um adulto deve cortar, vincar e abrir os encaixes. Elimine pontas afiadas. Peças pequenas podem causar engasgo e sufocamento. Mantenha longe de crianças menores de três anos."
+    ],
+    [
+      "Primeira partida: guia 1–16 + peças 1–8",
+      "Isso basta para três missões da Flor. Para as quatro ilhas, imprima o guia e as peças 1–23. Já tem a Flor? Acrescente só as páginas 9–23. A01 indica a página 1 das peças, não deste guia."
+    ],
+    [
+      "Duas impressões, só de um lado",
+      "Guia: 16 folhas de papel Carta comum de 75–90 g/m². Peças: papel adesivo brilhante A4 em folha inteira. Confira a compatibilidade com a impressora, incluindo a espessura da proteção. Imprima no lado brilhante. Use tamanho real, 100%, sem ajuste à página e com margens."
+    ],
+    [
+      "Teste antes de gastar o adesivo",
+      "Imprima A01 em papel A4 comum. Meça as duas barras dessa folha e as da capa: devem medir de 49,5 a 50,5 mm. Se faltarem marcas ou as medidas não baterem, confira o papel e a escala. Não reduza o desenho."
+    ],
+    [
+      "Bases A4: primeira partida / jogo completo",
+      "Use 6 / 18 folhas de papelão rígido de 1–1,5 mm para os painéis, A06 e A07. Separe 1 / 4 folhas idênticas de cartolina opaca para as cartas e 1 de cartolina flexível para A08. As outras ilhas, sozinhas, usam 12 folhas rígidas e 3 opacas."
+    ],
+    [
+      "Cole a folha inteira antes de cortar",
+      "Deixe secar conforme as instruções do fabricante. Alinhe um canto. Solte uma faixa da proteção e alise do centro para fora enquanto retira o restante. Deixe o verso em branco. Anote o código e o topo antes de cortar. Não precisa de cola extra nem de empilhar folhas."
+    ]
+  ],
+  "cuts": [
+    [
+      "Mantenha uma borda de referência",
+      "Marque os cortes antes de retirar as guias. Meça em mm a partir das bordas originais esquerda e superior. Comece pela faixa de baixo e suba. Corte primeiro a borda inferior, depois a superior. Em cada faixa, avance da direita para a esquerda. Separe as colunas e depois as linhas."
+    ],
+    [
+      "Quatro painéis por ilha",
+      "Deixe 15 mm à esquerda e 18 mm no topo. Recorte quadrados de 180 × 180 mm. Sem girá-los, siga a ordem das páginas como no desenho, começando pela fileira de cima. Encoste as bordas ou use fita por baixo. Desvio máximo entre caminhos: 1 mm."
+    ],
+    [
+      "Só cartas: A05, A13, A18 e A23",
+      "Deixe 21 mm à esquerda e 22,5 mm no topo. Recorte um retângulo de 168 × 252 mm. Divida aos 84 mm e corte a cada 63 mm para obter cartas de 84 × 63 mm. Guarde 7, 5, 8 e 8 cartas, respectivamente. Descarte os espaços vazios. Confira se os versos são indistinguíveis."
+    ],
+    [
+      "Para repor uma carta",
+      "Reimprima só a folha de cartas da ilha. Use a mesma cartolina opaca e o mesmo corte. Em A05, da esquerda para a direita e de cima para baixo, há cinco missões, a ajuda e a festa. Guarde cada baralho com sua ilha."
+    ]
+  ],
+  "origins": "Início de cada bloco na ordem de corte: mm da borda esquerda / do topo",
+  "views": [
+    "Encaixes opostos",
+    "Vista de cima",
+    "Perfil"
+  ],
+  "stands": [
+    [
+      "A06 e A07   /   Peças rígidas",
+      "Em A06, recorte a trilha de 150 × 34 mm, o marcador da árvore, quatro poderes de 48 × 48 mm e 24 sementes. A07 traz mais 24 sementes e quatro estrelas. Corte os discos pelo círculo de 26 mm. Só nas estrelas é possível abrir uma janela quadrada. Se preferir, deixe-as inteiras e levante para espiar."
+    ],
+    [
+      "A07   /   A árvore",
+      "Recorte duas peças de 88 × 98 mm. A 44 mm da lateral, faça um corte de 49 mm a partir do topo em uma e da base na outra. Ajuste a largura à espessura da outra peça. Teste numa sobra. Encaixe em cruz sem forçar. A árvore fica ao lado do tabuleiro."
+    ],
+    [
+      "A08   /   Dez figuras em pé",
+      "Corte dez tiras flexíveis de 22 × 86 mm. Faça vincos, sem cortar, a 11, 43 e 75 mm de uma ponta. Dobre ao meio com os rostos para fora. Dobre os pés para dentro, tracinhos para baixo. Una com fita por baixo para formar uma base de 22 × 22 mm."
+    ],
+    [
+      "Confira e guarde",
+      "Confira estabilidade, reflexos e alcance de cada lugar. No dia seguinte, procure bolhas, manchas, cantos soltos ou dobras rasgadas. Guarde os painéis deitados por ilha e separe as sementes por símbolo. Desmonte a árvore com cuidado e guarde juntas as peças de uso comum."
+    ]
+  ],
+  "islands": [
+    [
+      "Flor   /   5 cartas",
+      "Dois destinos. Mudam as duplas, não a dificuldade. Comecem aqui."
+    ],
+    [
+      "Cogumelo   /   5 cartas",
+      "Próximo desafio: uma parada no jardim de cima."
+    ],
+    [
+      "Lua   /   8 cartas",
+      "Uma parada em cada jardim."
+    ],
+    [
+      "Floco de neve   /   8 cartas",
+      "Duas paradas e galhos crescendo no mesmo ritmo."
+    ]
+  ],
+  "setup": [
+    [
+      "Preparem três missões",
+      "Montem uma ilha com as setas para a direita. Embaralhem só as missões com o símbolo dessa ilha e tirem três sem olhar. A carta dos quatro jardineiros serve de lembrete. Guardem a festa dos seis amigos para o fim. Nenhuma das duas entra no sorteio."
+    ],
+    [
+      "Distribuam os quatro poderes",
+      "Distribuam em roda Sol, Gota, Folha e Vento. Com duas pessoas: Sol e Folha; Gota e Vento. Com três: Sol e Vento; Gota; Folha. Com quatro: um poder por pessoa. Ponham cada jardineiro junto ao seu poder."
+    ],
+    [
+      "Preparem o jardim",
+      "Façam três conjuntos de 16 sementes, quatro de cada símbolo. Usem um por missão, nunca as doze do mesmo tipo. Amigos nos seis retratos à direita, marcador da árvore na folha da trilha e quatro estrelas à mão. Revelem a primeira carta com o símbolo da ilha no alto."
+    ]
+  ],
+  "example": "Exemplo da Lua. Em cima, passem pela primeira linha da terceira coluna e terminem ao lado da coruja. Embaixo, passem pela linha do meio da terceira coluna e terminem ao lado da raposa. Os dois galhos podem começar juntos.",
+  "map": [
+    [
+      "Cada ponto representa uma casa",
+      "Copiem as estrelas da carta no tabuleiro. As duas finais indicam quem visitar. Uma estrela na terceira coluna é parada obrigatória: naquele jardim, só a casa marcada pode ser ocupada nessa coluna. Os outros pontos não são passos obrigatórios."
+    ],
+    [
+      "Uma semente por coluna em cada jardim",
+      "Comecem em qualquer uma das três setas de cada jardim. Da última semente, sigam uma linha reta ou diagonal até a próxima coluna à direita. As pontes tracejadas também valem. Não pulem colunas, não andem na vertical nem mudem de jardim com o mesmo galho."
+    ],
+    [
+      "Olhem sob a estrela",
+      "Qualquer pessoa pode apontar. Só planta quem tem o poder da casa. Olhem pela janela ou levantem a estrela. Ao plantar ali, deixem a estrela ao lado da carta. Se podarem essa semente, devolvam a estrela ao tabuleiro. Acabou um símbolo? Tentem outro caminho ou façam uma poda."
+    ],
+    [
+      "Só no Floco de neve: mantenham o ritmo",
+      "Após cada ação, um galho pode ter no máximo uma semente a mais que o outro. Se um estiver à frente, aumentem o menor ou façam a poda no maior. Se estiverem iguais, escolham qualquer um. Em vez de contar, comparem as pontas."
+    ]
+  ],
+  "together": [
+    [
+      "Sem turnos nem correria",
+      "Falem e apontem quando quiserem. Cada pessoa decide sobre seus poderes. Duas mãos podem agir em jardins diferentes se as duas ações continuarem válidas. No Floco de neve, resolvam uma de cada vez. Se os galhos estiverem iguais, aumentar um e podar o outro ao mesmo tempo deixaria duas sementes de diferença."
+    ],
+    [
+      "Dois planos para uma ponta",
+      "Parem as mãos e escutem. Escolham quem recebe o primeiro convite para dar uma ideia. Depois de cada ação, convidem quem está à esquerda de quem agiu. Se preferir passar, chamem a próxima pessoa. Escolham juntos uma só ideia. Se não houver acordo, tentem o outro jardim ou façam uma pausa."
+    ],
+    [
+      "“Quer uma dica ou prefere tentar?”",
+      "Vale pedir, aceitar ou recusar ajuda. Antes da poda, deem tempo para outra pessoa enxergar uma saída. Só quem tem o poder da ponta pode devolver aquela semente à reserva. Não se tiram sementes do meio. Para recomeçar, façam a poda uma semente por vez."
+    ],
+    [
+      "De volta à árvore",
+      "Assim que os dois galhos alcançarem as estrelas finais, parem. Levem os dois amigos à árvore. Avancem o marcador uma casa e guardem todo o conjunto de sementes usado. Não há pontos nem penalidade por mudar de ideia. Vocês podem parar após qualquer missão."
+    ],
+    [
+      "Outra nuvem, outra chance",
+      "Devolvam os amigos aos retratos, retirem as estrelas e peguem outro conjunto de sementes. Passem os poderes e seus jardineiros uma cadeira à esquerda e revelem outra carta. Após a terceira missão, mostrem a festa e reúnam os seis amigos sob a árvore. Que caminho cada pessoa descobriu?"
+    ]
+  ],
+  "basics": "Usem o desenho da Flor da página 11, não o tabuleiro. Sigam a trilha com o dedo. Os jardins de prática têm outros caminhos. Para recomeçar, esvaziem os galhos e reponham amigos, estrelas e 16 sementes.",
+  "advanced": "Continuem na página 11 até a lição 10. A cada passo, apontem para uma semente da reserva e separem a que foi usada. Recuperem as 16 antes de repetir ou mudar de ilha.",
+  "lessons": [
+    [
+      "Ache seu desenho",
+      "Distribuam os poderes. Cada pessoa procura seus jardineiros e sementes pela forma, não pela cor. Ponham uma semente ao lado do poder com o mesmo desenho e recolham."
+    ],
+    [
+      "Três saídas",
+      "No jardim de cima, experimentem as três casas iniciais: Sol, Folha ou Vento. Voltem ao começo e procurem o primeiro aro escuro."
+    ],
+    [
+      "De mão em mão",
+      "Sigam os aros de cima: Sol e depois Folha. Quem pode colocar o redemoinho na terceira coluna? Com dois símbolos, uma pessoa pode agir duas vezes seguidas."
+    ],
+    [
+      "Duas pontas acordadas",
+      "Deixem três sementes em cima. Embaixo, Sol começa no primeiro aro. Apontem duas ideias para continuar, sem plantar ainda."
+    ],
+    [
+      "Podar sem perder",
+      "Vento recupera a ponta de cima e planta de novo. Sigam os aros até as duas estrelas e levem a rã e o gato para a árvore."
+    ],
+    [
+      "Atravessem a ponte",
+      "Recomecem na linha de baixo do jardim de cima. Sigam em frente duas vezes. Atravessem a ponte tracejada até a linha do meio. Façam a poda até voltar ao início."
+    ],
+    [
+      "Uma parada surpresa",
+      "Passem ao Cogumelo. Achem as três estrelas. O galho de cima precisa passar pelo meio da terceira coluna. Sigam os aros e completem as duas visitas."
+    ],
+    [
+      "A última semente",
+      "Repitam o Cogumelo. Antes de usar uma semente, vejam se ela fará falta em alguma estrela mais adiante. Se houver um problema, peçam uma ideia ou tentem outra saída."
+    ],
+    [
+      "Uma parada em cada galho",
+      "Na Lua, apontem as duas paradas intermediárias antes de começar. Uma pessoa pode sugerir o caminho de cima e outra o de baixo. Cheguem ao coelho e ao gato."
+    ],
+    [
+      "Um galho espera",
+      "No Floco de neve, plantem uma semente em cima. Agora só vale crescer embaixo ou recuperar a primeira semente. Quando um galho sair na frente, deixem o outro alcançá-lo. Decidam juntos qual jardim começa cada dupla."
+    ],
+    [
+      "Sem as dicas",
+      "Guardem os mapas de prática. Montem o tabuleiro da Flor, escolham uma carta da Flor e copiem as estrelas. Sigam as linhas do tabuleiro. Quando quiserem, comecem uma partida de três cartas."
+    ]
+  ],
+  "legend": "Pratiquem só aqui. Os aros escuros mostram um caminho possível. As estrelas são obrigatórias. Comecem à esquerda. No Floco de neve, completem cada coluna nos dois jardins antes de avançar. Não copiem estas trilhas no tabuleiro.",
+  "charts": [
+    "Flor",
+    "Cogumelo",
+    "Lua",
+    "Floco de neve"
+  ],
+  "optional": "Usem um desafio por partida com os tabuleiros e cartas de sempre. Voltem ao jogo normal quando quiserem. Não há prêmio por escolher o mais difícil.",
+  "challenges": [
+    [
+      "A visita secreta",
+      "Antes de revelar a carta, cada pessoa escolhe um amigo. Ao ver a carta, inventem uma história sobre como ajudar os dois visitantes de verdade. Não mudem os destinos."
+    ],
+    [
+      "Mãos de espelho",
+      "Antes de começar, passem os poderes, jardineiros e sementes uma cadeira à esquerda. Para a segunda missão, façam a troca normal."
+    ],
+    [
+      "Detetives de sementes",
+      "Procurem juntos os símbolos sob as estrelas e separem essas sementes dentro da reserva de cada poder. É só um lembrete. Vocês ainda podem usá-las."
+    ],
+    [
+      "Jardineiros ao contrário",
+      "Olhem primeiro os ninhos. Percorram com o dedo um caminho possível de volta às setas. Depois plantem como sempre, da esquerda para a direita."
+    ],
+    [
+      "Uma segunda história",
+      "Depois da primeira carta, esvaziem os galhos, recuperem o conjunto e reponham amigos e estrelas. Tentem outro caminho para a mesma carta sem mover o marcador de novo. Depois passem à segunda."
+    ],
+    [
+      "A pausa do vento",
+      "Uma vez por missão, se alguém pedir, parem as mãos. Cada pessoa pode apontar uma possibilidade ou passar. Não muda quem pode plantar a semente."
+    ],
+    [
+      "O toró",
+      "Só se todos quiserem: marquem um minuto ao começar a primeira missão. Se ainda estiverem jogando ao soar o alarme, escolham uma ponta que possa ser podada. Quem tiver seu poder recupera a semente. Se não houver nenhuma, nada acontece. Sigam sem relógio. Se incomodar, cancelem."
+    ]
+  ],
+  "faq": [
+    [
+      "E se uma pessoa decidir tudo?",
+      "Pergunte “Que caminho você vê?” e dê tempo para apontar. Quem tem o poder pode testar a própria ideia. Se alguém pedir uma dica, mostre dois caminhos possíveis antes de dar a resposta."
+    ],
+    [
+      "E se não acharmos uma saída?",
+      "Confiram a ilha, a carta, as estrelas, a distribuição dos poderes e as sementes usadas. Vocês podem podar os dois galhos até o início. Há uma solução por carta nas páginas 14–16. Cubram a parte que ainda não querem ver."
+    ],
+    [
+      "Precisamos acertar o caminho do exemplo?",
+      "Não. Vale qualquer caminho permitido que passe pelas estrelas e chegue aos dois amigos. As linhas tracejadas são pontes abertas. Os aros escuros da página 11 mostram só uma das trilhas de prática."
+    ],
+    [
+      "Podemos usar cartas nos mapas de prática?",
+      "Não. Cada carta só vale no tabuleiro com o mesmo símbolo de ilha. Para praticar de novo, usem as estrelas da página 11 e procurem um caminho diferente do marcado."
+    ],
+    [
+      "O que perguntar depois?",
+      "Ouça cada pessoa em separado: “Qual ideia foi sua?” e “O que você mudaria?”. Vale apontar ou não responder. Ofereça outro jogo ou uma pausa. Em outro dia, deixe que escolham se querem jogar de novo. Terminar não quer dizer que todos se divertiram."
+    ],
+    [
+      "Créditos",
+      "Ninhos de Nuvem • Primeira edição pública. Criação, testes digitais e ilustrações vetoriais originais com auxílio de IA. Fonte Lato de Łukasz Dziedzic (SIL OFL 1.1). A montagem e a acessibilidade ainda precisam de testes independentes."
+    ]
+  ],
+  "solutions": "Procure o símbolo da ilha, os dois amigos e as estrelas da carta. Siga a linha escura de cada jardim a partir da esquerda. No Floco de neve, completem cada coluna nos dois jardins antes de passar à próxima."
+}

@@ -1,0 +1,6 @@
+{
+  "help": "build: create both print files in dist/.\ncheck: inspect the existing files and a temporary grayscale proof.\naudit: regenerate and compare the game data in isolation.",
+  "invalid": "Unknown language or command.",
+  "failed": "Verification or export failed. Check the source and installed dependencies.",
+  "verified": "Verified"
+}

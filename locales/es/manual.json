@@ -1,0 +1,346 @@
+{
+  "name": "Nidos de nube",
+  "footer": "NIDOS DE NUBE     /     GUÍA DE FAMILIA     •     0.1.0",
+  "tagline": "UN JARDÍN COOPERATIVO    /    GUÍA DE FAMILIA",
+  "audience": "Para 5 años o más   •   2 a 4 personas   •   Armado por adultos   •   Piezas pequeñas",
+  "story": "Anoche el árbol se mudó de nube y seis amigos se quedaron sin camino a casa. ¿Podrán hacer crecer dos ramas para llegar hasta ellos? Cuando una mano planta una semilla, otra puede descubrir una salida.",
+  "scale": "Empiecen en la página 2. Armado: páginas 3–5. Imprime la guía en papel carta común y las piezas en A4 adhesivo brillante, a una cara y al 100 %. Mide las dos barras de esta portada y las de la primera A4. Cada una debe medir 50 mm.",
+  "headers": {
+    "start": [
+      "Primera partida",
+      "Dos personas, una decisión"
+    ],
+    "materials": [
+      "Taller   /   1",
+      "Qué imprimir"
+    ],
+    "cuts": [
+      "Taller   /   2",
+      "Tableros y cartas"
+    ],
+    "stands": [
+      "Taller   /   3",
+      "Un pequeño bosque"
+    ],
+    "setup": [
+      "Reglas   /   1",
+      "Elijan una isla"
+    ],
+    "map": [
+      "Reglas   /   2",
+      "La carta es un mapa"
+    ],
+    "together": [
+      "Reglas   /   3",
+      "Cuando se cruzan dos ideas"
+    ],
+    "basics": [
+      "Práctica   /   1–6",
+      "Las primeras semillas"
+    ],
+    "advanced": [
+      "Práctica   /   7–11",
+      "Dos ramas, un equipo"
+    ],
+    "charts": [
+      "Práctica   /   mapas",
+      "Cuatro rutas para señalar"
+    ],
+    "challenges": [
+      "Otra partida",
+      "Siete desafíos opcionales"
+    ],
+    "faq": [
+      "Para mayores",
+      "Acompañar sin dirigir"
+    ],
+    "early": [
+      "Una ruta posible",
+      "Flor y Hongo"
+    ],
+    "moon": [
+      "Una ruta posible",
+      "Luna"
+    ],
+    "snow": [
+      "Una ruta posible",
+      "Copo"
+    ]
+  },
+  "powers": [
+    "Sol",
+    "Gota",
+    "Hoja",
+    "Viento"
+  ],
+  "first": "Usen el tablero de Flor y la carta de la rana y el gato. Pongan los seis amigos en sus retratos y dos estrellas donde indica el dibujo. A recibe Sol y Hoja; B, Gota y Viento. Cada poder recibe su jardinero y cuatro semillas de su símbolo. Señalen aquí sin recortar. Jueguen en el tablero.",
+  "prune": "Si A elige Sol",
+  "opening": [
+    [
+      "1   Viento y después Hoja",
+      "En el jardín de arriba, empiecen en la flecha más alta. B planta Viento y A sigue la línea a la derecha y planta Hoja. Los aros oscuros señalan esas dos semillas. Cualquiera puede proponer; solo planta quien tiene el poder de la casilla."
+    ],
+    [
+      "2   ¿En línea recta o en diagonal?",
+      "A puede plantar Sol en la misma fila o B puede plantar Gota una fila más abajo. Elijan una. Si A planta Sol, solo A puede recuperarlo: es la punta. Quitar Hoja antes dejaría un hueco. Retirar la punta es podar. Ahora B puede probar Gota."
+    ],
+    [
+      "3   Hagan crecer las dos ramas",
+      "Abajo, empiecen en cualquier flecha. En cada jardín sigan las líneas una columna a la derecha por vez. Al llegar a ambas estrellas, lleven la rana y el gato al árbol. ¿Una pista? Página 14. Para jugar tres misiones, empiecen de nuevo en la página 6."
+    ]
+  ],
+  "materials": [
+    [
+      "Una persona adulta se encarga del armado",
+      "Usa regla, lápiz, tijeras, base de corte, cúter y cinta removible. Solo una persona adulta corta, marca dobleces y abre ranuras. Alisa los bordes filosos. Las piezas pequeñas pueden causar asfixia. Mantenlas lejos de menores de tres años."
+    ],
+    [
+      "Primera partida: guía 1–16 + piezas 1–8",
+      "Con esto basta para tres misiones de Flor. Para las cuatro islas, imprime la guía y las piezas 1–23. ¿Ya tienes Flor? Agrega solo 9–23. A01 significa página 1 de las piezas, no de esta guía."
+    ],
+    [
+      "Dos trabajos de impresión, ambos a una cara",
+      "Guía: 16 hojas de papel carta común de 75–90 g/m². Piezas: A4 adhesivo brillante de hoja completa. Comprueba la compatibilidad con tu impresora, incluido el grosor del protector. Imprime por el lado brillante. Elige tamaño real, 100 %, sin ajustar y con márgenes."
+    ],
+    [
+      "Prueba antes de gastar adhesivo",
+      "Imprime A01 en A4 común. Mide las dos barras de esa hoja y las de la portada: deben medir de 49,5 a 50,5 mm. Si faltan marcas o las medidas no coinciden, revisa papel y escala. No reduzcas el diseño."
+    ],
+    [
+      "Soportes A4: primera partida / juego completo",
+      "Usa 6 / 18 cartones rígidos de 1–1,5 mm para los paneles, A06 y A07. Suma 1 / 4 cartulinas opacas idénticas para las cartas y 1 cartulina flexible para A08. Para agregar las otras islas bastan 12 cartones y 3 cartulinas opacas."
+    ],
+    [
+      "Pega cada hoja entera antes de cortar",
+      "Deja secar según el fabricante. Alinea una esquina. Retira una franja del protector y alisa desde el centro mientras retiras el resto. Deja los dorsos en blanco. Anota el código y el borde superior antes de cortar. No hace falta cola ni apilar hojas."
+    ]
+  ],
+  "cuts": [
+    [
+      "Conserva un borde de referencia",
+      "Marca los cortes antes de quitar las guías. Mide en mm desde los bordes originales izquierdo y superior. Empieza por la franja inferior y sigue hacia arriba: corta primero el borde inferior y luego el superior. En cada franja avanza de derecha a izquierda. Separa columnas y luego filas."
+    ],
+    [
+      "Cuatro paneles por isla",
+      "Deja 15 mm a la izquierda y 18 mm arriba. Corta cuadrados de 180 × 180 mm. Sin girarlos, ordénalos por página como en el dibujo, primero la fila superior. Júntalos sin huecos o usa cinta por debajo. Desvío máximo entre caminos: 1 mm."
+    ],
+    [
+      "Solo cartas: A05, A13, A18 y A23",
+      "Deja 21 mm a la izquierda y 22,5 mm arriba. Corta un rectángulo de 168 × 252 mm. Divídelo a los 84 mm y corta cada 63 mm para obtener cartas de 84 × 63 mm. Conserva 7, 5, 8 y 8 cartas respectivamente. Descarta los espacios vacíos. Boca abajo no deben distinguirse."
+    ],
+    [
+      "Para reemplazar una carta",
+      "Reimprime solo la hoja de cartas de su isla. Usa la misma cartulina opaca y el mismo corte. En A05, de izquierda a derecha y de arriba abajo, hay cinco misiones, la ayuda y la fiesta. Guarda cada mazo con su isla."
+    ]
+  ],
+  "origins": "Inicio de cada bloque en orden de corte: mm desde la izquierda / desde arriba",
+  "views": [
+    "Ranuras opuestas",
+    "Vista superior",
+    "Perfil"
+  ],
+  "stands": [
+    [
+      "A06 y A07   /   Piezas rígidas",
+      "En A06 corta la pista de 150 × 34 mm, el marcador del árbol, los cuatro poderes de 48 × 48 mm y 24 semillas. A07 agrega 24 semillas y cuatro estrellas. Corta los discos por el círculo de 26 mm. Solo en las estrellas puedes abrir una ventana cuadrada o dejarlas enteras y levantarlas para mirar."
+    ],
+    [
+      "A07   /   El árbol",
+      "Corta dos piezas de 88 × 98 mm. A 44 mm del costado, abre una ranura de 49 mm desde arriba en una y desde abajo en la otra. Ajusta el ancho al grosor de la otra pieza. Prueba en un recorte. Encájalas en cruz sin forzar. El árbol va junto al tablero."
+    ],
+    [
+      "A08   /   Diez figuras de pie",
+      "Corta diez tiras flexibles de 22 × 86 mm. Marca sin cortar a 11, 43 y 75 mm de un extremo. Dobla por el centro con las caras hacia fuera y mete los pies hacia dentro, rayas cortas hacia abajo. Únelos por debajo con cinta. La base mide 22 × 22 mm."
+    ],
+    [
+      "Revisión y guardado",
+      "Revisa estabilidad, reflejos y alcance desde cada silla. Al día siguiente busca burbujas, manchas, esquinas despegadas o dobleces rotos. Guarda los paneles planos por isla y separa las semillas por símbolo. Desarma el árbol con cuidado y guarda juntas las piezas compartidas."
+    ]
+  ],
+  "islands": [
+    [
+      "Flor   /   5 cartas",
+      "Dos destinos. Cambian las parejas, no la dificultad. Empiecen aquí."
+    ],
+    [
+      "Hongo   /   5 cartas",
+      "El siguiente reto: una parada en el jardín superior."
+    ],
+    [
+      "Luna   /   8 cartas",
+      "Una parada en cada jardín."
+    ],
+    [
+      "Copo   /   8 cartas",
+      "Dos paradas y ramas a la par."
+    ]
+  ],
+  "setup": [
+    [
+      "Preparen tres misiones",
+      "Armen una isla con las flechas hacia la derecha. Mezclen solo las misiones con su emblema y tomen tres sin mirar. La carta de los cuatro jardineros sirve de ayuda. Reserven la fiesta de los seis amigos para el final. Ninguna de las dos entra en el sorteo."
+    ],
+    [
+      "Repartan los cuatro poderes",
+      "Repartan en círculo Sol, Gota, Hoja y Viento. Con dos personas: Sol y Hoja; Gota y Viento. Con tres: Sol y Viento; Gota; Hoja. Con cuatro: un poder por persona. Pongan cada jardinero junto a su poder."
+    ],
+    [
+      "Preparen el jardín",
+      "Formen tres lotes de 16 semillas, cuatro por símbolo. Usen un lote por misión, nunca las doce de un símbolo. Amigos en sus seis retratos a la derecha, marcador del árbol en la hoja de la pista y cuatro estrellas a mano. Revelen la primera carta con el emblema arriba."
+    ]
+  ],
+  "example": "Ejemplo de Luna. Arriba: pasen por la fila alta de la tercera columna y terminen junto al búho. Abajo: pasen por la fila central de la tercera columna y terminen junto al zorro. Las dos ramas pueden empezar a la vez.",
+  "map": [
+    [
+      "Cada punto es una casilla",
+      "Copien las estrellas de la carta al tablero. Las dos finales indican a quién visitar. Una estrella en la tercera columna es una parada obligatoria: en ese jardín solo se puede ocupar la casilla marcada de esa columna. Los demás puntos no son pasos obligatorios."
+    ],
+    [
+      "Una semilla por columna y por jardín",
+      "En cada jardín empiecen en cualquiera de las tres flechas. Desde la última semilla sigan una línea recta o diagonal a la columna inmediata de la derecha. Los puentes de rayas también sirven. No salten, no suban ni bajen en vertical y no cambien de jardín con la misma rama."
+    ],
+    [
+      "Miren debajo de la estrella",
+      "Cualquiera puede señalar. Solo planta quien tiene el poder de la casilla. Miren por la ventana o levanten la estrella. Al plantar allí, déjenla junto a la carta. Si podan esa semilla, repongan la estrella. ¿Se acabó un símbolo? Busquen otra ruta o poden."
+    ],
+    [
+      "Solo en Copo: crezcan a la par",
+      "Tras cada acción, una rama puede llevar como máximo una semilla de ventaja. Si una sobresale, alarguen la corta o poden la larga. Si están iguales, elijan cualquiera. En vez de contar, comparen las puntas."
+    ]
+  ],
+  "together": [
+    [
+      "Sin turnos ni carreras",
+      "Hablen y señalen cuando quieran. Cada cual decide sobre sus poderes. Dos manos pueden trabajar en jardines distintos si ambas acciones siguen siendo válidas. En Copo resuelvan de una en una. Si las ramas están iguales, alargar una y podar la otra a la vez las dejaría a dos de distancia."
+    ],
+    [
+      "Dos planes para una punta",
+      "Paren las manos y escuchen. Elijan quién recibe la primera invitación a proponer. Después de cada acción, inviten a quien esté a la izquierda de quien actuó. Si prefiere pasar, inviten a la siguiente persona. Acuerden una sola opción. Si no hay acuerdo, prueben la otra rama o hagan una pausa."
+    ],
+    [
+      "«¿Quieres una pista o prefieres probar?»",
+      "Se puede pedir, aceptar o rechazar ayuda. Antes de podar, den tiempo a otra persona para ver una salida. Solo quien tenga el poder de la punta puede devolver esa semilla a su reserva. No se quitan semillas del medio. Para volver al principio, poden paso a paso."
+    ],
+    [
+      "Regreso al árbol",
+      "Al alcanzar ambas estrellas finales, paren de inmediato. Lleven los dos amigos al árbol. Avancen el marcador una casilla y guarden todas las semillas del lote usado. No hay puntos ni penalización por corregir. Pueden parar después de cualquier misión."
+    ],
+    [
+      "Otra nube, otra oportunidad",
+      "Devuelvan los amigos a sus retratos, retiren las estrellas y tomen otro lote de semillas. Pasen los poderes y sus jardineros una silla a la izquierda y muestren otra carta. Tras la tercera misión, revelen la fiesta y reúnan a los seis amigos bajo el árbol. ¡Cuenten qué camino descubrió cada persona!"
+    ]
+  ],
+  "basics": "Usen el dibujo de Flor de la página 11, no el tablero. Sigan la ruta con el dedo. Estos jardines tienen otros caminos. Para empezar de nuevo, vacíen las ramas y repongan amigos, estrellas y 16 semillas.",
+  "advanced": "Sigan en la página 11 hasta la lección 10. En cada paso, señalen una semilla de la reserva y déjenla aparte. Recuperen las 16 al repetir o cambiar de isla.",
+  "lessons": [
+    [
+      "Busca tu dibujo",
+      "Repartan los poderes. Cada persona busca sus jardineros y semillas por la forma, no por el color. Pongan una semilla junto al poder del mismo dibujo y recójanla."
+    ],
+    [
+      "Tres salidas",
+      "En el jardín superior prueben las tres casillas iniciales: Sol, Hoja o Viento. Vuelvan al principio y busquen el primer aro oscuro."
+    ],
+    [
+      "De una mano a otra",
+      "Sigan los aros de arriba: Sol y luego Hoja. ¿Quién pone el remolino de la tercera columna? Con dos símbolos, una persona puede actuar dos veces seguidas."
+    ],
+    [
+      "Dos puntas despiertas",
+      "Dejen tres semillas arriba. Abajo, Sol empieza en el primer aro. Señalen dos ideas para continuar, sin plantar todavía."
+    ],
+    [
+      "Podar sin perder",
+      "Viento recupera la punta de arriba y vuelve a plantarla. Sigan los aros hasta las dos estrellas y lleven la rana y el gato al árbol."
+    ],
+    [
+      "Cruzar un puente",
+      "Empiecen de nuevo en la fila baja del jardín superior. Sigan recto dos veces. Crucen el puente de rayas a la fila central. Poden hasta volver al inicio."
+    ],
+    [
+      "Una parada sorpresa",
+      "Pasen a Hongo. Busquen las tres estrellas. La rama superior debe pasar por el centro de la tercera columna. Sigan los aros y completen las dos visitas."
+    ],
+    [
+      "La última semilla",
+      "Repitan Hongo. Antes de gastar una semilla, miren si hará falta en una estrella más adelante. Si ven un problema, pidan una idea o prueben otra salida."
+    ],
+    [
+      "Una parada en cada rama",
+      "En Luna, señalen las dos paradas intermedias antes de empezar. Una persona puede proponer la ruta de arriba y otra la de abajo. Lleguen al conejo y al gato."
+    ],
+    [
+      "Una rama espera",
+      "En Copo, planten una semilla arriba. Ahora solo pueden crecer abajo o recuperar la primera semilla. Si una rama lleva ventaja, dejen que la otra la alcance. Decidan juntos qué jardín empieza cada pareja."
+    ],
+    [
+      "Sin las pistas",
+      "Guarden los mapas de práctica. Armen el tablero de Flor, elijan una carta de Flor y copien sus estrellas. Sigan las líneas del tablero. Cuando quieran, empiecen una partida de tres cartas."
+    ]
+  ],
+  "legend": "Practiquen solo aquí. Los aros oscuros muestran una ruta posible; las estrellas son obligatorias. Empiecen a la izquierda. En Copo completen cada columna en ambos jardines antes de avanzar. No copien estas rutas al tablero.",
+  "charts": [
+    "Flor",
+    "Hongo",
+    "Luna",
+    "Copo"
+  ],
+  "optional": "Usen un desafío por partida con los tableros y cartas habituales. Pueden volver al juego normal cuando quieran. No hay premio por elegir el más difícil.",
+  "challenges": [
+    [
+      "La visita secreta",
+      "Antes de descubrir la carta, cada persona elige un amigo. Al verla, inventen una historia sobre cómo ayudarán a los dos visitantes reales. No cambien los destinos."
+    ],
+    [
+      "Manos de espejo",
+      "Pasen los poderes, sus jardineros y semillas una silla a la izquierda antes de empezar. Para la segunda misión sigan con la rotación normal."
+    ],
+    [
+      "Detectives de semillas",
+      "Busquen los símbolos bajo las estrellas y separen esas semillas dentro de la reserva de cada poder. Es un recordatorio, no un bloqueo: pueden usarlas."
+    ],
+    [
+      "Jardineros al revés",
+      "Miren primero los nidos. Recorran con el dedo una ruta posible hacia las flechas. Luego planten como siempre, de izquierda a derecha."
+    ],
+    [
+      "Una segunda historia",
+      "Tras la primera carta, vacíen ambas ramas, recuperen el lote y repongan amigos y estrellas. Intenten otra ruta para la misma carta sin volver a mover el marcador. Luego pasen a la segunda."
+    ],
+    [
+      "La pausa del viento",
+      "Una vez por misión, cuando alguien lo pida, detengan las manos. Cada persona puede señalar una posibilidad o pasar. No cambia quién coloca las semillas."
+    ],
+    [
+      "El chaparrón",
+      "Solo si todos quieren: pongan una alarma de un minuto al empezar la primera misión. Si aún juegan al sonar, elijan una punta permitida. Quien tenga su poder recupera la semilla. Si no hay ninguna, no pasa nada. Sigan sin reloj. Si incomoda, cancélenlo."
+    ]
+  ],
+  "faq": [
+    [
+      "¿Y si una voz lo decide todo?",
+      "Prueba con «¿qué camino ves tú?» y deja tiempo para señalar. Quien tiene el poder puede probar su propia opción. Si alguien pide una pista, enseña dos caminos posibles antes de dar una respuesta."
+    ],
+    [
+      "¿Y si no encontramos salida?",
+      "Comprueben la isla, la carta, las estrellas, el reparto y las semillas usadas. Pueden podar ambas ramas hasta el inicio. En las páginas 14–16 hay una solución por carta. Tapen la parte que todavía no quieren ver."
+    ],
+    [
+      "¿Hay que acertar la ruta del ejemplo?",
+      "No. Vale cualquier camino permitido que llegue a las dos visitas pasando por las estrellas. Las líneas de rayas son puentes abiertos. Los aros oscuros de la página 11 muestran solo una ruta de práctica."
+    ],
+    [
+      "¿Podemos usar cartas en los mapas de práctica?",
+      "No. Cada carta se juega solo en el tablero con el mismo emblema. Para repetir la práctica, sigan las estrellas de la página 11 y busquen un camino distinto del marcado."
+    ],
+    [
+      "¿Qué preguntamos al terminar?",
+      "Escucha por separado a cada persona: «¿Qué idea fue tuya?», «¿qué cambiarías?». Se vale señalar o no contestar. Ofrece otro juego o parar. Otro día, deja que elijan si quieren volver. Terminar no significa que todos se hayan divertido."
+    ],
+    [
+      "Créditos",
+      "Nidos de nube • Primera edición pública. Diseño, pruebas digitales e ilustraciones vectoriales originales con asistencia de IA. Tipografía Lato de Łukasz Dziedzic (SIL OFL 1.1). Faltan pruebas independientes de armado y accesibilidad."
+    ]
+  ],
+  "solutions": "Busca el emblema, los dos amigos y las estrellas de tu carta. Sigue la línea oscura de cada jardín desde la izquierda. En Copo completen cada columna en ambos jardines antes de pasar a la siguiente."
+}

@@ -1,4 +1,4 @@
-"""Nidos de nube — local prototype drawings, in a y-up millimetre canvas.
+"""Cloud Nests — original vector drawings, in a y-up millimetre canvas.
 
 Each drawing owns a 200-unit square centred at (0, 0). A drawing's radius
 scales that square, not the caller's line widths or subsequent objects.

@@ -1,0 +1,346 @@
+{
+  "name": "Cloud Nests",
+  "footer": "CLOUD NESTS     /     FAMILY GUIDE     •     0.1.0",
+  "tagline": "A COOPERATIVE GARDEN GAME    /    FAMILY GUIDE",
+  "audience": "Designed for ages 5+    •    2–4 players    •    Adult assembly    •    Small parts",
+  "story": "Last night the tree drifted to a new cloud. Six friends woke up with no way home. Can you grow two branches to reach them? Plant one seed and see who spots a way forward.",
+  "scale": "Start on page 2. For assembly, see pages 3–5. Print this guide on plain US Letter and the pieces on glossy adhesive A4, single-sided at 100%. Measure both bars here and on the first A4 sheet. Each should be 50 mm.",
+  "headers": {
+    "start": [
+      "First play",
+      "Two players, one choice"
+    ],
+    "materials": [
+      "Workshop   /   1",
+      "What to print"
+    ],
+    "cuts": [
+      "Workshop   /   2",
+      "Boards and cards"
+    ],
+    "stands": [
+      "Workshop   /   3",
+      "A little forest"
+    ],
+    "setup": [
+      "Rules   /   1",
+      "Choose an island"
+    ],
+    "map": [
+      "Rules   /   2",
+      "The card is a map"
+    ],
+    "together": [
+      "Rules   /   3",
+      "When two ideas meet"
+    ],
+    "basics": [
+      "Practice   /   1–6",
+      "Follow a seed"
+    ],
+    "advanced": [
+      "Practice   /   7–11",
+      "From stops to teamwork"
+    ],
+    "charts": [
+      "Practice   /   maps",
+      "Four finger trails"
+    ],
+    "challenges": [
+      "Play again",
+      "Seven optional challenges"
+    ],
+    "faq": [
+      "For adults",
+      "Helping without taking over"
+    ],
+    "early": [
+      "One possible route",
+      "Flower and Mushroom"
+    ],
+    "moon": [
+      "One possible route",
+      "Moon"
+    ],
+    "snow": [
+      "One possible route",
+      "Snowflake"
+    ]
+  },
+  "powers": [
+    "Sun",
+    "Drop",
+    "Leaf",
+    "Wind"
+  ],
+  "first": "Use the Flower board and the frog-and-cat card. Set all six friends on their pictures. Put stars on the two spaces shown below. A takes Sun and Leaf, B takes Drop and Wind. Each power gets its gardener and four matching seeds. Point here; don’t cut this page. Play on the board.",
+  "prune": "If A picks Sun",
+  "opening": [
+    [
+      "1   Wind, then Leaf",
+      "In the upper garden, start at the top arrow. B plants Wind, then A follows the line right to Leaf. The dark rings show those two seeds. Anyone can suggest a move. Only the player with the matching power can plant."
+    ],
+    [
+      "2   Straight or diagonal?",
+      "A can plant Sun straight ahead, or B can plant Drop one row down. Pick one. If A plants Sun, only A can take it back: it’s the tip. Taking Leaf first would leave a gap. Removing a tip is called pruning. Now B can try Drop."
+    ],
+    [
+      "3   Now grow both branches",
+      "Start the lower garden at any arrow. Follow lines one column right at a time in either garden. Reach both stars to bring the frog and cat to the tree. Need a hint? See page 14. For three missions, start fresh on page 6."
+    ]
+  ],
+  "materials": [
+    [
+      "Adults assemble the game",
+      "Use a ruler, pencil, scissors, cutting mat, craft knife and removable tape. Only adults cut, score folds and make slots. Smooth sharp edges. Small parts are a choking hazard. Keep them away from children under three."
+    ],
+    [
+      "First play: guide 1–16 + pieces 1–8",
+      "This makes everything for three Flower missions. For all four islands, print the guide and pieces 1–23 instead. Already made Flower? Add only 9–23. A01 means page 1 of the pieces, not page 1 of this guide."
+    ],
+    [
+      "Two print jobs, both single-sided",
+      "Use 16 sheets of plain US Letter (75–90 g/m²) for the guide. Use full-sheet glossy adhesive A4 for the pieces. Check printer compatibility, including liner thickness. Print on the glossy side. Choose actual size, 100%; turn off fit and borderless printing."
+    ],
+    [
+      "Check before using adhesive",
+      "Try A01 on plain A4 first. Measure both bars there and on the cover: 49.5–50.5 mm. If marks are missing or lengths are off, recheck the paper and scale. Don’t shrink the design."
+    ],
+    [
+      "A4 backing sheets: first play / full set",
+      "Use 6 / 18 rigid boards (1–1.5 mm) for the panels, A06 and A07. Use 1 / 4 identical opaque cardstock sheets for the cards and 1 flexible sheet of cardstock for A08. To add the other islands you’ll need just 12 rigid boards and 3 opaque sheets."
+    ],
+    [
+      "Mount each whole sheet before cutting",
+      "Let ink dry as directed. Line up a corner, peel a narrow strip of liner and smooth outward from the center as you peel the rest. Leave backs blank. Note the ID and top edge before trimming. No extra glue or stacked cuts needed."
+    ]
+  ],
+  "cuts": [
+    [
+      "Keep a reference edge",
+      "Mark cuts before removing ticks. All offsets below are in mm from the original left and top edges. Work from the bottom band up, cutting its bottom edge then its top. Within a band, work right to left, cutting right edge then left. Split grids into columns, then rows."
+    ],
+    [
+      "Four panels per island",
+      "Start 15 mm from the left and 18 mm down. Trim each square to 180 × 180 mm. Keep tops up. Arrange in page order as shown, top row first. Butt edges together or tape underneath. Paths should line up within 1 mm."
+    ],
+    [
+      "Cards only: A05, A13, A18, A23",
+      "From 21 mm left and 22.5 mm down, trim a 168 × 252 mm rectangle. Split at 84 mm; cut every 63 mm for 84 × 63 mm cards. Keep 7, 5, 8 and 8 cards respectively. Discard blanks. Check that no card is recognizable face down."
+    ],
+    [
+      "Replacing one card",
+      "Reprint only its island’s card sheet. Use the same opaque stock and cut to match. On A05 the first five slots are missions; slot 6 is help and slot 7 is the party. Read across, then down. Pack each deck with its island."
+    ]
+  ],
+  "origins": "Block origins in cutting order: mm from the left / from the top",
+  "views": [
+    "Opposite slots",
+    "Top view",
+    "Side view"
+  ],
+  "stands": [
+    [
+      "A06 and A07   /   Rigid pieces",
+      "A06: cut out the 150 × 34 mm track, tree marker, four 48 mm power squares and 24 seeds. A07 adds 24 seeds and four stars. Trim all discs around the 26 mm circle. Only the stars have optional square windows; leave them solid and lift to peek if you prefer."
+    ],
+    [
+      "A07   /   Tree",
+      "Cut two 88 × 98 mm panels. At 44 mm across, slot one from the top, one from the bottom, each 49 mm deep. Match the slot width to the other panel’s thickness. Test on scrap first. Slide together at right angles without forcing. Stand beside the board."
+    ],
+    [
+      "A08   /   Ten standing figures",
+      "Cut ten flexible strips, 22 × 86 mm. Score, don’t cut, at 11, 43 and 75 mm from one end. Fold at the center with faces out. Fold both feet inward, short lines down. Tape underneath to form a 22 × 22 mm base."
+    ],
+    [
+      "Check and store",
+      "Check stability, glare and reach from each seat. Next day, look for bubbles, smears, lifting corners and torn folds. Store panels flat by island and sort seeds by shape. Slide the tree apart gently. Keep shared pieces together for every island."
+    ]
+  ],
+  "islands": [
+    [
+      "Flower   /   5 cards",
+      "Two destinations. Different pairs, same difficulty. Start here."
+    ],
+    [
+      "Mushroom   /   5 cards",
+      "Next challenge: one stop in the upper garden."
+    ],
+    [
+      "Moon   /   8 cards",
+      "One stop in each garden."
+    ],
+    [
+      "Snowflake   /   8 cards",
+      "Two stops. Keep the branches close in length."
+    ]
+  ],
+  "setup": [
+    [
+      "Choose three missions from one island",
+      "Build one island with the arrows pointing right. Shuffle just the mission cards with its emblem. Draw three face down. The four-gardener card is a reminder; save the six-friend party card for the end. Neither goes in the draw."
+    ],
+    [
+      "Deal all four powers",
+      "Deal Sun, Drop, Leaf, Wind around the table. With two players: Sun and Leaf; Drop and Wind. With three: Sun and Wind; Drop; Leaf. With four: one each. Put each gardener by its power."
+    ],
+    [
+      "Set the garden",
+      "Make three sets of 16 seeds, four of each symbol. Use one set per mission, never all twelve of a kind. Put friends on their six portraits at right and the tree marker on the leaf of the track. Have four stars ready. Reveal the first card, emblem at the top."
+    ]
+  ],
+  "example": "Moon example. In the upper garden, stop in the top row of column three and finish beside the owl. Below, stop in the middle row of column three and finish beside the fox. The two branches can start together.",
+  "map": [
+    [
+      "Each dot stands for a space",
+      "Copy the card’s stars onto the board. The last two mark the friends to visit. A star in column three is a required stop: in that garden, only the starred space is allowed in that column. Other dots don’t have to be covered."
+    ],
+    [
+      "One seed per column in each garden",
+      "Start at any of the three arrows in each garden. From the last seed follow a straight or diagonal line to the next column on the right. Dashed bridges are open too. Don’t skip columns, move vertically or switch gardens mid-branch."
+    ],
+    [
+      "Look under the star",
+      "Anyone may point. Only the person with the matching power plants. Look through the window or lift the star. When planting there, put the star by the card. Restore it if you prune that seed. Out of a symbol? Try another route or prune."
+    ],
+    [
+      "Snowflake only: keep pace",
+      "After each move one branch may lead by at most one seed. If one leads, grow the shorter one or prune the longer one. If even, choose either garden. Compare the tips instead of counting."
+    ]
+  ],
+  "together": [
+    [
+      "No turns, no race",
+      "Talk or point at any time. Each player decides for their own powers. Two hands can work in different gardens if both moves are still legal. On Snowflake, check one move at a time. From a tie, growing one and pruning the other together would put them two apart."
+    ],
+    [
+      "Two plans for one tip",
+      "Pause and listen. Choose who gets the first invitation to suggest a move. After each move, invite the person to the left of whoever acted. If they pass, ask the next person. Agree on one idea. If you can’t agree, try the other garden or take a break."
+    ],
+    [
+      "“Would you like a hint or a chance to try?”",
+      "Anyone can ask for, accept or decline help. Before pruning, give someone else time to spot a way out. Only the person with the tip’s power can return that seed to its supply. Never pull a seed from the middle. Prune one by one to start again."
+    ],
+    [
+      "Both friends are home",
+      "As soon as both branches reach their final stars, stop. Bring the two friends to the tree. Move the marker one space and put away the entire used set of seeds. There are no points or penalties for changing your mind. You can stop after any mission."
+    ],
+    [
+      "The next cloud",
+      "Return friends to their portraits, clear the stars and take a fresh set of seeds. Pass every power and gardener one seat left. Reveal the next card. After mission three, show the party card and gather all six friends under the tree. What path did each of you discover?"
+    ]
+  ],
+  "basics": "Use the Flower picture on page 11, not the board. Follow it with a finger. These practice gardens have different paths. For each fresh start, clear both branches and reset the friends, stars and 16 seeds.",
+  "advanced": "Keep using page 11 through lesson 10. Point to a seed in your supply as you trace each step. Set used seeds aside. Reset all 16 before repeating or changing gardens.",
+  "lessons": [
+    [
+      "Find your shape",
+      "Deal the powers. Match gardeners and seeds by shape, not color. Place a seed by the matching power and take it back."
+    ],
+    [
+      "Three ways in",
+      "Try each first space in the upper garden: Sun, Leaf or Wind. Trace back to the start and find the first dark ring."
+    ],
+    [
+      "Pass the idea",
+      "Follow the top rings: Sun, then Leaf. Who can add the swirl in column three? One player with two symbols may act twice in a row."
+    ],
+    [
+      "Two live tips",
+      "Leave the first three seeds up top. Start the lower branch with Sun at its first ring. Point out two possible next steps without planting."
+    ],
+    [
+      "Prune and recover",
+      "Wind takes back the upper tip, then plants it again. Follow the rings to both stars. Bring the frog and cat to the tree."
+    ],
+    [
+      "Cross a bridge",
+      "Start over in the bottom row of the upper garden. Go straight twice. Take the dashed bridge to the middle row, then prune back to the start."
+    ],
+    [
+      "A surprise stop",
+      "Move to Mushroom. Find all three stars. The upper branch must pass through the middle row in column three. Follow the rings to both friends."
+    ],
+    [
+      "The last seed",
+      "Try Mushroom again. Before using a seed, check if a star farther along needs that symbol. If you spot trouble, ask for an idea or try another way in."
+    ],
+    [
+      "A stop on each branch",
+      "On Moon, point to both middle stops before starting. One person can plan the upper branch and someone else the lower one. Visit the rabbit and cat."
+    ],
+    [
+      "One branch waits",
+      "On Snowflake, plant one seed up top. Now you can only grow below or take back that first seed. When one branch leads, let the other catch up. Decide together which garden starts each pair."
+    ],
+    [
+      "Without the hints",
+      "Put the practice maps away. Set up the Flower board, choose a Flower card and copy its stars. Follow the board’s own lines. When ready, start a three-card game."
+    ]
+  ],
+  "legend": "Practice here only. Each dark ring is a seed on one possible path; the stars are required. Start on the left. On Snowflake, finish a column in both gardens before starting the next. Don’t copy these paths onto a board.",
+  "charts": [
+    "Flower",
+    "Mushroom",
+    "Moon",
+    "Snowflake"
+  ],
+  "optional": "Try one per game with the usual boards and cards. Return to ordinary play whenever you like. There’s no prize for choosing the hardest one.",
+  "challenges": [
+    [
+      "Secret visit",
+      "Before revealing the card, each player picks a friend. Once you see the card, tell a story about helping the two actual visitors. Keep the destinations as shown."
+    ],
+    [
+      "Mirror hands",
+      "Before starting, pass powers, gardeners and seeds one seat left. For the second mission, rotate as usual."
+    ],
+    [
+      "Seed detectives",
+      "Check the symbols under the stars together. Set matching seeds aside within each power’s supply. It’s a reminder, not a lock. You can still use them."
+    ],
+    [
+      "Backwards gardeners",
+      "Start at the nests. Trace a possible route back to the arrows with a finger. Then plant from left to right as usual."
+    ],
+    [
+      "A second story",
+      "After the first card, clear both branches, recover that set of seeds and reset friends and stars. Find a new route for the same card without advancing the marker again. Then go on to card two."
+    ],
+    [
+      "A lull in the wind",
+      "Once per mission, if anyone asks, pause. Everyone can point out a possibility or pass. The player who plants must still have the right power."
+    ],
+    [
+      "Rain shower",
+      "Only if everyone wants to: set a timer for one minute at the start of mission one. If still playing when it rings, pick a legal tip. Its owner takes the seed back. If none is legal, do nothing. Continue without the timer. Cancel if it feels uncomfortable."
+    ]
+  ],
+  "faq": [
+    [
+      "What if one voice decides everything?",
+      "Ask, “What path do you see?” Give people time to point. Whoever holds the power can try their own idea. When asked for a hint, show two possible paths before giving an answer."
+    ],
+    [
+      "What if we can’t find a way out?",
+      "Check the island, card, stars, powers and seeds used. You can prune both branches all the way back. Pages 14–16 give one solution per card. Cover the parts you’re not ready to see."
+    ],
+    [
+      "Do we have to match the example?",
+      "No. Any legal path through the required stars to both friends works. Dashed lines are open bridges. The dark rings on page 11 show just one practice route."
+    ],
+    [
+      "Can we use cards on the practice maps?",
+      "No. Play each card only on the board with its emblem. To practice again, trace another route on page 11 using the stars already there."
+    ],
+    [
+      "What should we ask afterward?",
+      "Ask each person separately: “Which idea was yours?” and “What would you change?” Pointing or not answering is fine. Offer another game or a break. Next time, let them decide whether to play again. Finishing doesn’t mean everyone had fun."
+    ],
+    [
+      "Credits",
+      "Cloud Nests • First public edition. Design, digital checks and original vector illustrations made with AI assistance. Lato by Łukasz Dziedzic (SIL OFL 1.1). Physical assembly and accessibility still need independent testing."
+    ]
+  ],
+  "solutions": "Match the island, both friends and all stars to your card. Follow the dark lines from left to right. On Snowflake, finish each column in both gardens before moving on."
+}

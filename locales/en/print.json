@@ -1,0 +1,24 @@
+{
+  "locale": "en",
+  "title": "Cloud Nests",
+  "worlds": [
+    "Flower",
+    "Mushroom",
+    "Moon",
+    "Snowflake"
+  ],
+  "corners": [
+    "Top left",
+    "Top right",
+    "Bottom left",
+    "Bottom right"
+  ],
+  "up": "Top",
+  "blank": "Leave the back blank.",
+  "board": "Board",
+  "cards": "Cards",
+  "chips": "Seeds, powers and progress",
+  "tree": "Tree, seeds and stars",
+  "tents": "Folding figures",
+  "group": "{world}   /   {kind}"
+}

@@ -1,0 +1,24 @@
+{
+  "locale": "es-419",
+  "title": "Nidos de nube",
+  "worlds": [
+    "Flor",
+    "Hongo",
+    "Luna",
+    "Copo"
+  ],
+  "corners": [
+    "Arriba a la izquierda",
+    "Arriba a la derecha",
+    "Abajo a la izquierda",
+    "Abajo a la derecha"
+  ],
+  "up": "Arriba",
+  "blank": "Deja el reverso en blanco.",
+  "board": "Tablero",
+  "cards": "Cartas",
+  "chips": "Semillas, poderes y progreso",
+  "tree": "Árbol, semillas y estrellas",
+  "tents": "Figuras plegables",
+  "group": "{world}   /   {kind}"
+}

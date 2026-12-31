@@ -1,0 +1,6 @@
+{
+  "help": "build: cria os dois PDFs em dist/.\ncheck: verifica os PDFs existentes e uma prova temporária em tons de cinza.\naudit: gera e compara os dados do jogo em ambiente isolado.",
+  "invalid": "Idioma ou comando desconhecido.",
+  "failed": "Falha na verificação ou na exportação. Confira o código e as dependências instaladas.",
+  "verified": "Verificado"
+}
