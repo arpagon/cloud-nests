@@ -24,6 +24,12 @@ Conserva los créditos, avisos, exclusión de garantías, enlace a la licencia, 
 
 Lato 2.015, de Łukasz Dziedzic, se incluye sin modificar. Puedes incrustarla sin aplicar la OFL al documento. Si compartes los archivos de la fuente, incluye su aviso de derechos de autor y la OFL. No vendas la fuente por separado ni uses el nombre reservado **Lato** para una versión modificada sin permiso escrito.
 
+<a name="trailer"></a>
+
+## Derechos del tráiler · El segundo golpe
+
+El tráiler incluye imágenes generadas con IA (MiniMax H3), voces sintéticas y música generada con IA. Se distribuye por separado. Ni la licencia CC BY 4.0 del juego ni la licencia MIT del código otorgan derechos para reutilizar o redistribuir esta película. [El segundo golpe](films.md#trailer)
+
 ## Herramientas y videos
 
 El [inventario de fuentes](../../spec/provenance.json) registra las sumas de verificación y las licencias de las dependencias. Compruébalo con `python tools/provenance.py --check`. Tras revisar los cambios, vuelve a generarlo con `python tools/provenance.py`. Una suma identifica archivos, no demuestra que haya permiso.

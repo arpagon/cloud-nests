@@ -34,7 +34,13 @@ The seven chapters take you from the plain-paper diagram to a complete mission a
 
 The story trailer follows six friends and four gardeners trying to find their way home. The 48-second master has Spanish, English and Brazilian Portuguese audio and subtitles, plus a music-and-effects track without dialogue.
 
-The footage was generated with MiniMax H3. Its [territorial restrictions](https://huggingface.co/MiniMaxAI/MiniMax-H3/blob/main/LICENSE) (§§ I.5 and V.4) prevent worldwide distribution. The trailer is not included in this repository, its releases or the game's CC BY 4.0 license. The build instructions below cover only the short and the tutorial.
+[Download the official trailer: *The Second Knock*](https://github.com/arpagon/cloud-nests/releases/download/trailer-v1/the-second-knock.mp4) · MP4 · 20.4 MB
+
+Choose Spanish (default audio), English or Brazilian Portuguese in your player. For music and effects only, select the fourth audio track. The title on screen stays in Spanish.
+
+The trailer uses AI-generated footage (MiniMax H3), synthetic voices and AI-generated music. It is distributed separately. Neither the game’s CC BY 4.0 license nor the code’s MIT license grants reuse or redistribution rights to this film. [Trailer rights](rights.md#trailer)
+
+The production instructions below apply only to the short and the tutorial.
 
 ## Optional production
 

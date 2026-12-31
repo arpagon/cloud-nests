@@ -6,6 +6,8 @@ Seis amigos procuram o caminho de casa. Façam dois galhos crescerem juntos, uma
 
 **[Baixar o manual (Carta)](https://github.com/arpagon/cloud-nests/releases/download/v0.1.0/cloud-nests-pt-manual-letter.pdf) · [Baixar as peças (A4)](https://github.com/arpagon/cloud-nests/releases/download/v0.1.0/cloud-nests-pt-components-a4.pdf) · [Experimentar a primeira jogada](docs/pt/play.md#first-move)**
 
+[Baixar o trailer oficial: *A segunda batida*](https://github.com/arpagon/cloud-nests/releases/download/trailer-v1/the-second-knock.mp4) · MP4 · 48 s · [Áudio e legendas (ES / EN / PT-BR)](docs/pt/films.md#trailer)
+
 Comecem com **Flor**: imprimam o manual em papel comum e as **páginas 1–8** das peças em folhas A4 de papel adesivo brilhante, só de um lado. Usem **100% / tamanho real** nos dois arquivos. [Materiais e montagem](docs/pt/make.md)
 
 De 2 a 4 pessoas jogam juntas, sem turnos. Pensado para quem tem 5 anos ou mais. **A montagem deve ser feita por um adulto.** Peças pequenas podem causar asfixia. Mantenham longe de crianças menores de três anos.

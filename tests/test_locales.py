@@ -14,6 +14,9 @@ from coop.render import LANGUAGES, filenames, strings
 
 INDEX = json.loads(Path("spec/content.json").read_text("utf-8"))
 BASE = "https://github.com/arpagon/cloud-nests/releases/download/v0.1.0/"
+TRAILER = (
+    "https://github.com/arpagon/cloud-nests/releases/download/trailer-v1/the-second-knock.mp4"
+)
 SHARED = {
     "Sol",
     "Gota",
@@ -105,6 +108,8 @@ class Parity(unittest.TestCase):
                 with self.subTest(path=file):
                     body = file.read_text("utf-8")
                     self.assertGreater(len(body), 100)
+                    if file in (home, docs / "films.md"):
+                        self.assertIn(f"]({TRAILER})", body)
                     if file == home:
                         for target in filenames(lang):
                             self.assertIn(BASE + target, body)
@@ -115,7 +120,9 @@ class Parity(unittest.TestCase):
                         if link.scheme:
                             self.assertEqual(link.scheme, "https")
                             if "/releases/download/" in url:
-                                self.assertIn(url, [BASE + name for name in filenames(lang)])
+                                self.assertIn(
+                                    url, [TRAILER, *(BASE + name for name in filenames(lang))]
+                                )
                             continue
                         dest = (file.parent / link.path if link.path else file).resolve()
                         self.assertTrue(dest.is_relative_to(Path.cwd()) and dest.exists(), url)

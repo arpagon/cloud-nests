@@ -6,6 +6,8 @@ Seis amigos buscan el camino a casa. Hagan crecer dos ramas entre todos, semilla
 
 **[Descargar el manual (carta)](https://github.com/arpagon/cloud-nests/releases/download/v0.1.0/cloud-nests-es-manual-letter.pdf) · [Descargar las piezas (A4)](https://github.com/arpagon/cloud-nests/releases/download/v0.1.0/cloud-nests-es-components-a4.pdf) · [Probar la primera jugada](docs/es/play.md#first-move)**
 
+[Descargar el tráiler oficial: *El segundo golpe*](https://github.com/arpagon/cloud-nests/releases/download/trailer-v1/the-second-knock.mp4) · MP4 · 48 s · [Audio y subtítulos (ES / EN / PT-BR)](docs/es/films.md#trailer)
+
 Empiecen con **Flor**: impriman el manual en papel común y las **páginas 1–8** de las piezas en hojas A4 de adhesivo brillante, por una sola cara. Usen **100 % / tamaño real** en ambos casos. [Materiales y armado](docs/es/make.md)
 
 De 2 a 4 personas, sin turnos. Pensado para edades de 5 años en adelante. **El armado queda a cargo de una persona adulta.** Las piezas pequeñas pueden causar asfixia. Manténganlas lejos de menores de tres años.

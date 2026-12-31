@@ -24,6 +24,12 @@ Mantenha os créditos, os avisos, a isenção de garantias, o link da licença, 
 
 A fonte Lato 2.015, de Łukasz Dziedzic, está incluída sem alterações. Você pode incorporá-la sem aplicar a OFL ao documento. Ao compartilhar os arquivos da fonte, inclua o aviso de direitos autorais e a OFL. Não venda a fonte separadamente nem use o nome reservado **Lato** em uma versão modificada sem permissão por escrito.
 
+<a name="trailer"></a>
+
+## Direitos do trailer · A segunda batida
+
+O trailer contém imagens geradas por IA (MiniMax H3), vozes sintéticas e música gerada por IA. A distribuição é separada. Nem a licença CC BY 4.0 do jogo nem a licença MIT do código concede direitos de reutilização ou redistribuição deste filme. [A segunda batida](films.md#trailer)
+
 ## Ferramentas e vídeos
 
 O [inventário de fontes](../../spec/provenance.json) registra as somas de verificação e as licenças das dependências. Confira com `python tools/provenance.py --check`. Depois de revisar as alterações, gere o inventário novamente com `python tools/provenance.py`. Uma soma identifica arquivos, mas não comprova permissão.

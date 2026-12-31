@@ -33,6 +33,9 @@ OFL-1.1 (LICENSES/OFL-1.1.txt)
   is allowed; the documents themselves need not be licensed under the OFL.
 
 Exclusions
+  The separately distributed trailer "The Second Knock" (trailer-v1),
+  including picture, soundtrack and subtitles, is not licensed under
+  this project’s MIT or CC BY 4.0 terms. See docs/en/rights.md#trailer.
   Legal texts, third-party notices, dependency metadata and checksums in
   lock files and spec/provenance.json are not relicensed. Tools and their
   dependencies are installed separately, not included under these grants.

@@ -24,6 +24,12 @@ Keep the supplied credits, notices, disclaimer, license link, source link where 
 
 Lato 2.015 by Łukasz Dziedzic is supplied unchanged. You may embed it without putting the document under the OFL. If you share font files, include their copyright and the OFL. Do not sell the fonts alone or use the reserved name **Lato** for a modified font without written permission.
 
+<a name="trailer"></a>
+
+## Trailer rights · The Second Knock
+
+The trailer uses AI-generated footage (MiniMax H3), synthetic voices and AI-generated music. It is distributed separately. Neither the game’s CC BY 4.0 license nor the code’s MIT license grants reuse or redistribution rights to this film. [The Second Knock](films.md#trailer)
+
 ## Build tools and films
 
 The [source inventory](../../spec/provenance.json) records hashes and dependency terms. Run `python tools/provenance.py --check` to verify it. Regenerate with `python tools/provenance.py` after reviewing changes. A hash identifies bytes, not permission.
