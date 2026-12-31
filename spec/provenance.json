@@ -1,0 +1,889 @@
+{
+  "external": {
+    "distribution": "Installed separately, not modified or redistributed here",
+    "npm": {
+      "bundled_in_tool": {
+        "author": "GreenSock",
+        "license": "https://gsap.com/standard-license/",
+        "package": "hyperframes@0.9.13",
+        "path": "dist/vendor/npm/gsap@3.15.0/dist",
+        "sha256": {
+          "CustomEase.min.js": "466e426a5c60c21c94b15a30a3dffacac9bb39ce8f4e07d071d7d4bb1be43390",
+          "MotionPathPlugin.min.js": "ace44a07c6c179f5347d9b46a152d468e4c9f272ee0d68bf0354e00d60000693",
+          "gsap.min.js": "92bb9a96476f983d212a2bc4f54c889039c1696dd4461d40a736860938570fbb"
+        }
+      },
+      "packages": {
+        "node_modules/@emnapi/runtime": {
+          "integrity": "sha512-Xz4Tpyki7XyrpbUK1jR1AhdAdaXyhhY4lZ3neLodmhpuWfy2PAQN5B46sAiU4liOXGLkHypn/qU+jvfWSCYYLA==",
+          "license": "MIT",
+          "version": "1.11.3"
+        },
+        "node_modules/@esbuild/aix-ppc64": {
+          "integrity": "sha512-XExcO+dvLKvVtNTibSTBej1NCAbaGhWn9Ww1ZPx80qsahhPFe/8jgWP0IchNe0F3HwkU7n8ejhH8bjonqht8mQ==",
+          "license": "MIT",
+          "version": "0.28.2"
+        },
+        "node_modules/@esbuild/android-arm": {
+          "integrity": "sha512-kXXoiPVVGQcnIYGOeaovwOURpniDBpSq4A03qkQ+BMQqtGG6HYap3xne9C1O1yo4TR3qxlCX5IqqmX6fFo2Lqg==",
+          "license": "MIT",
+          "version": "0.28.2"
+        },
+        "node_modules/@esbuild/android-arm64": {
+          "integrity": "sha512-5YfKeeI8qWfBZIX+u2xZC3Zlb3Os/gLS2sbEKM+I4ZOcsWmHS2WLysCcQZDAFRslDUU5Oiq44gf6PYN1vGwG5A==",
+          "license": "MIT",
+          "version": "0.28.2"
+        },
+        "node_modules/@esbuild/android-x64": {
+          "integrity": "sha512-O387ite7SzUyCcy3JQX4P4bLtEA7bLLkx+esve5JHnyYfNTxcVpXZo9jhdB0lTKN44gztELTdU7nS8Nr16Fs1Q==",
+          "license": "MIT",
+          "version": "0.28.2"
+        },
+        "node_modules/@esbuild/darwin-arm64": {
+          "integrity": "sha512-n4KqkOQrraxHJcgjM1RvwbigfQKIKJVpM7xp+KsxiyUSrRdIXnt73VhrPAx0fV44hgfmIVKjxMN9J1t5jySVkw==",
+          "license": "MIT",
+          "version": "0.28.2"
+        },
+        "node_modules/@esbuild/darwin-x64": {
+          "integrity": "sha512-uq6suIWYP37qzGddBKPw5QEQPi6HiLGsO7UmkpfyaYNQ3D+rN6w6WfwH+nuqcGXWvawGwxOEroO4YGnFh95azw==",
+          "license": "MIT",
+          "version": "0.28.2"
+        },
+        "node_modules/@esbuild/freebsd-arm64": {
+          "integrity": "sha512-n+I0BTSRIoy+d6RPKnEVwql5UwBJolytvY4mAOIEJorKlqgPII8ix6slVVrfZ5Tnj7glIZvloylbB/EJPMWEXw==",
+          "license": "MIT",
+          "version": "0.28.2"
+        },
+        "node_modules/@esbuild/freebsd-x64": {
+          "integrity": "sha512-78XJTJkvPs0kz2w61301PJjXl4g7q3JqiYMZ/M/yVI73EHBrCRTgkhu9oqG7vPqq+a/yadEW8aD+agKlk5xrmg==",
+          "license": "MIT",
+          "version": "0.28.2"
+        },
+        "node_modules/@esbuild/linux-arm": {
+          "integrity": "sha512-XlDnu2q5yoqems+xay6wSAcg9DDD7K9RLKZEBOMZm3ckNpJBvOX20tSfby8KfrrhINDyv9V2YVZKY/SpoGJI8w==",
+          "license": "MIT",
+          "version": "0.28.2"
+        },
+        "node_modules/@esbuild/linux-arm64": {
+          "integrity": "sha512-pW4AC0P3it8c7do9MVM4p51FzHzdM/TZrerurgRcHJ2WTa1VQ1CIq18xncfpBJw4ojkiZZrKW2yIBWBP92j6Ug==",
+          "license": "MIT",
+          "version": "0.28.2"
+        },
+        "node_modules/@esbuild/linux-ia32": {
+          "integrity": "sha512-CYbnj78HsIeA+DhgUKgFCfvNsTHFhMMrinUrMZpDXJXKN8T3XViTZ/+wtHeVxEWY8ewSzTFN+nRmSwO2tZaLUQ==",
+          "license": "MIT",
+          "version": "0.28.2"
+        },
+        "node_modules/@esbuild/linux-loong64": {
+          "integrity": "sha512-buwkd8nsph4R+ajRvw0qM5Hja/TXQow3ptzWO2EbG/cqcIkHloRrdlBtQlshyYGTNFvfkfJ5tpPLVkY4DtsPfQ==",
+          "license": "MIT",
+          "version": "0.28.2"
+        },
+        "node_modules/@esbuild/linux-mips64el": {
+          "integrity": "sha512-ZVykbDyk7519VwiNb9Lcj9m8XM6v5V9uKPvrEMkkEedVewf+0itkhahp4HDpgERXhwLRpWFypsGbG/J8s0QjJA==",
+          "license": "MIT",
+          "version": "0.28.2"
+        },
+        "node_modules/@esbuild/linux-ppc64": {
+          "integrity": "sha512-CAXl+Dtd9UUuJd8pKKdwh6MLm3MUMiqMPmhZ3tTSXPqfyQ3vDl6R5hZdZ/kYojK4ofXtdfSv1tFq8XzWx3heNQ==",
+          "license": "MIT",
+          "version": "0.28.2"
+        },
+        "node_modules/@esbuild/linux-riscv64": {
+          "integrity": "sha512-GeXCej4IQtU1B+QlDV8W/RRvbzI3O/Stss+/bCXv4lZls5WGRtu2a+3JkA3i4qIUlMXpcHebWpF8AkJhATowuA==",
+          "license": "MIT",
+          "version": "0.28.2"
+        },
+        "node_modules/@esbuild/linux-s390x": {
+          "integrity": "sha512-3H1weTYZPxt/WOhByszQZybS9w5lKzUn1FDMsgEChbHWQwHYQQRfBxgCcZvPhjHfKyJjIievvMmEUawJrdY9Dg==",
+          "license": "MIT",
+          "version": "0.28.2"
+        },
+        "node_modules/@esbuild/linux-x64": {
+          "integrity": "sha512-4xTZr1FUmSoQW4XIWmit3tzQrUTZM+N3P0XV8xROKYF50XfI7xeO90+1bZvNwxIufQ9hDQVRJH5YhgPVF8A/HQ==",
+          "license": "MIT",
+          "version": "0.28.2"
+        },
+        "node_modules/@esbuild/netbsd-arm64": {
+          "integrity": "sha512-sSATRjPeDBg3pdgHoQfoYBob11Kk1FGa9lui5RIHZCoCkJa9QKlvl3/vKz2usCmYYjs7ymJR/2Nnsqe+Hjt5nw==",
+          "license": "MIT",
+          "version": "0.28.2"
+        },
+        "node_modules/@esbuild/netbsd-x64": {
+          "integrity": "sha512-lqnzCV+mM0gIADaKihiCg6ifgfU2L3h5E33rNQBN1Y4MaVGnzryzmvvf7UHxprpQdE8hpqLolJ9Rl+SkIRDpyw==",
+          "license": "MIT",
+          "version": "0.28.2"
+        },
+        "node_modules/@esbuild/openbsd-arm64": {
+          "integrity": "sha512-AL2qJILH7lNjrDmCQDvdxMfAUIv8KMNZOvrwAQ8i8//ntL9FflhOyMJ8OZSMBb8/AWXe3/5v5S20y3zCoZWKoQ==",
+          "license": "MIT",
+          "version": "0.28.2"
+        },
+        "node_modules/@esbuild/openbsd-x64": {
+          "integrity": "sha512-QtiuPytchRyC4rwUKhexJdQKvDuZ6hWloi3igqPQNUJCS1/v9EiO3UTOXR6A3FoMo4fnAKbWJdqaIwhOzh8qEw==",
+          "license": "MIT",
+          "version": "0.28.2"
+        },
+        "node_modules/@esbuild/openharmony-arm64": {
+          "integrity": "sha512-WkhYDmpTjLvGlScA1rwjRUmhl4k8oXR3cIbtqWmELgU/dFeHHlEllxDvdWcNJV9rbzCexB5vz8gtNewWLgCT7Q==",
+          "license": "MIT",
+          "version": "0.28.2"
+        },
+        "node_modules/@esbuild/sunos-x64": {
+          "integrity": "sha512-GPMSkTOtMnv2U2F8gxe4Io6qmVs+YKyp832Etqqxr0hFngmXQ3rzwytelm3GIn7T4VviRUlf3sOgBOiTdvaf7g==",
+          "license": "MIT",
+          "version": "0.28.2"
+        },
+        "node_modules/@esbuild/win32-arm64": {
+          "integrity": "sha512-PIhhEkE9uPBleRBrQEJpUn7MBnibZzbGzYWPmY3x+YoVg/95zbjB4CxPPOQ8l5tYYM4mMaCthF8/1DIfBQQyWQ==",
+          "license": "MIT",
+          "version": "0.28.2"
+        },
+        "node_modules/@esbuild/win32-ia32": {
+          "integrity": "sha512-YmJbfTlvU7Sdn9BB+4PRES4oB6pxgS37MAONj+hBr/cpXS1aBPKXxNnDbu+QCWPj0o9dgyxeq79g6c5P8KeuYA==",
+          "license": "MIT",
+          "version": "0.28.2"
+        },
+        "node_modules/@esbuild/win32-x64": {
+          "integrity": "sha512-5ebpxr3nWMzrL/rnUI755Jkuee0bHL/Gq0WTF9lvcpv73wAp5eu8MfBUgWK9bhWvZjj7yX8etf/8tI8Ney695g==",
+          "license": "MIT",
+          "version": "0.28.2"
+        },
+        "node_modules/@hono/node-server": {
+          "integrity": "sha512-/GunSCimhJKMmv3jREzs5qk1DlWxjETtyxlqsQBSEsG7LUUeVpD2VEwrDsCqU4jdedRodnhJpOHW/64iugnQiw==",
+          "license": "MIT",
+          "version": "2.1.13"
+        },
+        "node_modules/@img/colour": {
+          "integrity": "sha512-Td76q7j57o/tLVdgS746cYARfSyxk8iEfRxewL9h4OMzYhbW4TAcppl0mT4eyqXddh6L/jwoM75mo7ixa/pCeQ==",
+          "license": "MIT",
+          "version": "1.1.0"
+        },
+        "node_modules/@img/sharp-darwin-arm64": {
+          "integrity": "sha512-KYADSb7k/uEBsH4qROTt7d3Kyw/6EhJ7U3cfAnS3lNLahelMWpLkCNkkYQEcC0fvo2B5v4zbRS+iNvcARKS57A==",
+          "license": "Apache-2.0",
+          "version": "0.35.6"
+        },
+        "node_modules/@img/sharp-darwin-x64": {
+          "integrity": "sha512-JmPryNzWaIMVgJp0wtGH9Cnzg2y9iZBCh0ZpydpjX81GrrJ6TV5fdZ2iqY/41dzXZNi7zUfNCrOEO/gyxb9WzA==",
+          "license": "Apache-2.0",
+          "version": "0.35.6"
+        },
+        "node_modules/@img/sharp-freebsd-wasm32": {
+          "integrity": "sha512-LJKJXPzEEodPm/sxojGM3Hyw+ZRLEyiGWb7kbFSKp45Myu5z6Nz8AtXvPxRPYLqrovf57fVx2vMJjp8QpyK1kw==",
+          "license": "Apache-2.0",
+          "version": "0.35.6"
+        },
+        "node_modules/@img/sharp-libvips-darwin-arm64": {
+          "integrity": "sha512-MJiGpG6czDeMzK6UdnrrCLYJEouGtLtsqiZZK8MOk0i+GPuKQ+lcpt7Hdi28h5Q0PLGpgTSm1AdWtAxSn6CD+A==",
+          "license": "LGPL-3.0-or-later",
+          "version": "1.3.5"
+        },
+        "node_modules/@img/sharp-libvips-darwin-x64": {
+          "integrity": "sha512-jFJxbGYWkY2heVwjNBMGq0C3p/iXO185mnTXXHmMsSU++/gUJRKRaeyEkNXAMq4/G5S+0wgI9cgJi6uPI+N1xw==",
+          "license": "LGPL-3.0-or-later",
+          "version": "1.3.5"
+        },
+        "node_modules/@img/sharp-libvips-linux-arm": {
+          "integrity": "sha512-rxz62CIW3nu8nVQtjNzLsxU3I590vF3KyD5WIlGAxkFRAF8SRgCxuwJDxMUDFoRXDohHFuBO9l3KNOBY4FfPzQ==",
+          "license": "LGPL-3.0-or-later",
+          "version": "1.3.5"
+        },
+        "node_modules/@img/sharp-libvips-linux-arm64": {
+          "integrity": "sha512-uobFASVW42cKPBb+Vzk/ISzq9POzJ2BurZFvZqamTctzBxcAHc8mOBg3m+kxywHoDaOFziZeTg6uCcMv3s3vkA==",
+          "license": "LGPL-3.0-or-later",
+          "version": "1.3.5"
+        },
+        "node_modules/@img/sharp-libvips-linux-ppc64": {
+          "integrity": "sha512-GGNQrxW1GlzSrAYU1s0e6Uf8w24xefGnqxdeC5nebMq/3vG5zhn1nejvUOEmCP97K2W8OnE3jkz+mJiYZonR9g==",
+          "license": "LGPL-3.0-or-later",
+          "version": "1.3.5"
+        },
+        "node_modules/@img/sharp-libvips-linux-riscv64": {
+          "integrity": "sha512-GPkVkpYZ0SUIntq4rVW5rdw9MDYCMHnRk4rk7jUb9kyBHaK4hZIyzaco5c4scbcOrihrx00ju2moYIVwaQb76g==",
+          "license": "LGPL-3.0-or-later",
+          "version": "1.3.5"
+        },
+        "node_modules/@img/sharp-libvips-linux-s390x": {
+          "integrity": "sha512-euEyiYAiYzQsQaMiD2ozdHIhv6z7zpQAQ/+DF4U+rK+WX5O/HOtoUG4gzE9RDG3SnH14fjmb0doIETOmSXIXnQ==",
+          "license": "LGPL-3.0-or-later",
+          "version": "1.3.5"
+        },
+        "node_modules/@img/sharp-libvips-linux-x64": {
+          "integrity": "sha512-3VGDsRGFGVidz6AIeLWYxNlo6yZizVkEr0O3dgex6rsNHtCm6jgIj6bseSfOamn8Nq/Hcw6JZ9TxTT5ASjy+Sg==",
+          "license": "LGPL-3.0-or-later",
+          "version": "1.3.5"
+        },
+        "node_modules/@img/sharp-libvips-linuxmusl-arm64": {
+          "integrity": "sha512-9HL8D3phclHet2O7tYDc2iCvXWwK53K2Aq8vAhyRP0sGlaaPkNrjPSIHB0Zv70OV/k2XEOfM/R/TOQZf5YqTuA==",
+          "license": "LGPL-3.0-or-later",
+          "version": "1.3.5"
+        },
+        "node_modules/@img/sharp-libvips-linuxmusl-x64": {
+          "integrity": "sha512-jqKulDPZucLJvnGhItA8h48eIiV8NbN5pPhYfv2KOYAA7JhuKSLIyrkhXcSoOpeTGpp6M9ALEPWR3WSD1lWTFg==",
+          "license": "LGPL-3.0-or-later",
+          "version": "1.3.5"
+        },
+        "node_modules/@img/sharp-linux-arm": {
+          "integrity": "sha512-Bt+upJ9wz8U77LRFAX+Js8m4YV77rSJzQaproiujWp+iuGixrb5K7fiB45r4z6Ggr2bNKtwOTAAYz/QwfLtGjw==",
+          "license": "Apache-2.0",
+          "version": "0.35.6"
+        },
+        "node_modules/@img/sharp-linux-arm64": {
+          "integrity": "sha512-XcdFuf3VFqBnbe6GzK2HJVrm4qxZFjvVt7MUO3+kIY2vVVt92/6RgnFlyYPr2jIMMYh2L0u3y6Cu51W+vlDeXg==",
+          "license": "Apache-2.0",
+          "version": "0.35.6"
+        },
+        "node_modules/@img/sharp-linux-ppc64": {
+          "integrity": "sha512-kjOL3DyNNtMZp/yMMNjak5F0LrAB0tdkI23mq5vLBqKBbT/z4+Xm3BIt588j/1OIuj2/zT37B6HuuL65KLDUJQ==",
+          "license": "Apache-2.0",
+          "version": "0.35.6"
+        },
+        "node_modules/@img/sharp-linux-riscv64": {
+          "integrity": "sha512-Py3xmzx9Kdfon125Y8mhUxty+8HT002EZvXpO/5ChlBUssL7/wTsdioqe90ssgcKUacBIY6XPWDCNy3ga3vO7g==",
+          "license": "Apache-2.0",
+          "version": "0.35.6"
+        },
+        "node_modules/@img/sharp-linux-s390x": {
+          "integrity": "sha512-zaUowlVkx7BNhLh4FwTiR3rPK24BzgdS31V2FBdYZPVPqCjevlWj+UyoEvAjUEsaVAIBBWvJ3ykExLgMAIz/rQ==",
+          "license": "Apache-2.0",
+          "version": "0.35.6"
+        },
+        "node_modules/@img/sharp-linux-x64": {
+          "integrity": "sha512-z3/TzV7HWy04uyYKJwZPoUIbiKeFhDZCfDbnSs8QidcXNT+EIWm5TqveYCRqcpN3prdZsG4rp58ImdPZXmeKQQ==",
+          "license": "Apache-2.0",
+          "version": "0.35.6"
+        },
+        "node_modules/@img/sharp-linuxmusl-arm64": {
+          "integrity": "sha512-1Zm1Fls7MArY5PYUDb9NXjm12oKCmhMoT0gd2u+gIzzXURtEe00Z7iBOYmgHmeSOk2vnQt1mQ73wvnRoWLT5Ag==",
+          "license": "Apache-2.0",
+          "version": "0.35.6"
+        },
+        "node_modules/@img/sharp-linuxmusl-x64": {
+          "integrity": "sha512-PW4giS1EckJ9xRssMaqByoapbipIlHqeisneFxzyMfe6DzWm7l0n7P/6pYXisNKVG0YCLpGi2O7SHlap0qn7Fg==",
+          "license": "Apache-2.0",
+          "version": "0.35.6"
+        },
+        "node_modules/@img/sharp-wasm32": {
+          "integrity": "sha512-rHnklXQRJbyqcbSXK6mKSep9M9XM70xtiYQfwmlgzlWDgXutzvDXRL8Si2lYleuypW1VENqZoupsiKJEaS0kjg==",
+          "license": "Apache-2.0 AND LGPL-3.0-or-later AND MIT",
+          "version": "0.35.6"
+        },
+        "node_modules/@img/sharp-webcontainers-wasm32": {
+          "integrity": "sha512-N7Bw58M1wpNGLdW7i0PQ79Mrp9btFePJEee68kD1ucxBcMbEwbQHGrzClqDZ1S7eNDK5LuSqs661VwW9LilAlA==",
+          "license": "Apache-2.0",
+          "version": "0.35.6"
+        },
+        "node_modules/@img/sharp-win32-arm64": {
+          "integrity": "sha512-KpzGhqW+gri4DQI2qWNSWFluXyX6Ads+9I+zAvfTzBJGPV77M8fx7pNSrt/U9LiYpgQwLFxINl0QpKckYD5h3A==",
+          "license": "Apache-2.0 AND LGPL-3.0-or-later",
+          "version": "0.35.6"
+        },
+        "node_modules/@img/sharp-win32-ia32": {
+          "integrity": "sha512-c/6yly6sQDY0C4f95WJ798K6pkzVETMrxCoWeaZAS7G/GKdQAgJXZZ410KhTle0xsmVYn1APJgiuSERRIgX4FQ==",
+          "license": "Apache-2.0 AND LGPL-3.0-or-later",
+          "version": "0.35.6"
+        },
+        "node_modules/@img/sharp-win32-x64": {
+          "integrity": "sha512-EUgDbmorr4LYwGXHxhioVad3HkCu3kFVuuDzIQqEKrk6XwOCxXEIgqQchMdZpzfb1rnWLa/jDlC2ZLU5hz6zNQ==",
+          "license": "Apache-2.0 AND LGPL-3.0-or-later",
+          "version": "0.35.6"
+        },
+        "node_modules/@puppeteer/browsers": {
+          "integrity": "sha512-Spnk3z9f0kdpv2MDtrYKLBgfiOHZS8VpoSPUMRtvNSByTR6cwZqNoQkHebwKTfFiKhzYrFJs4TvEnegFjGAf2g==",
+          "license": "Apache-2.0",
+          "version": "3.3.3"
+        },
+        "node_modules/@swc/helpers": {
+          "integrity": "sha512-6tcXo4kA8HgGO7AVmawB57RYi/piBPYVHVcO6dXjX+SZw8GoHmi262sp4v2Ha2kNP9Cx84qei27yT+fjS1lxgg==",
+          "license": "Apache-2.0",
+          "version": "0.5.24"
+        },
+        "node_modules/acorn": {
+          "integrity": "sha512-UlXz1bm+5jr58+6wbIbp2doUeFW8j+aQzLQjdP5o3jymYJ4GzQcYgqEKrMXG+4GSaQ3UB6pF6TmtxQwLmLq6gA==",
+          "license": "MIT",
+          "version": "8.19.2"
+        },
+        "node_modules/adm-zip": {
+          "integrity": "sha512-Xwrja8nx9e5o2N1my4DsKCeKpdrnACyr1wtbPxBDgGzKzKyE9kRtBFA8mWldI+RVlD7CBZNWY/wQ2+ydwOR6kQ==",
+          "license": "MIT",
+          "version": "0.6.1"
+        },
+        "node_modules/ansi-regex": {
+          "integrity": "sha512-XZ5apbzreCbXSKwPjJstu8R0zOi247w3XYwWxtwBXgpZrCyc1Ka7p9/xY0A9/diMewmHbEKz+FIraWaEWjlN5g==",
+          "license": "MIT",
+          "version": "6.6.0"
+        },
+        "node_modules/ansi-styles": {
+          "integrity": "sha512-4Dj6M28JB+oAH8kFkTLUo+a2jwOFkuqb3yucU0CANcRRUbxS0cP0nZYCGjcc3BNXwRIsUVmDGgzawme7zvJHvg==",
+          "license": "MIT",
+          "version": "6.2.3"
+        },
+        "node_modules/base64-js": {
+          "integrity": "sha512-AKpaYlHn8t4SVbOHCy+b5+KKgvR4vrsD8vbvrbiQJps7fKDTkjkDry6ji0rUJjC0kzbNePLwzxq8iypo41qeWA==",
+          "license": "MIT",
+          "version": "1.5.1"
+        },
+        "node_modules/brotli": {
+          "integrity": "sha512-oTKjJdShmDuGW94SyyaoQvAjf30dZaHnjJ8uAF+u2/vGJkJbJPJAT1gDiOJP5v1Zb6f9KEyW/1HpuaWIXtGHPg==",
+          "license": "MIT",
+          "version": "1.3.3"
+        },
+        "node_modules/bundle-name": {
+          "integrity": "sha512-DdH81/zPLVS11EUgWq3tEu/xn+EzljlMYooDNdzWEnFha3R3NBMpMV1UqYIpjYHV/SgpFKMIX1Oh7o06SjM/oA==",
+          "license": "MIT",
+          "version": "4.1.1"
+        },
+        "node_modules/chromium-bidi": {
+          "integrity": "sha512-KJw7IQgqXwxpJgJlEIPg5mr2ZoqA+jkTRtc5EABI7sUJ3bu3cpI7NuEBoj4Gn1AsF78CaT9So5WQWspK3/wYag==",
+          "license": "Apache-2.0",
+          "version": "157.0.8090-0"
+        },
+        "node_modules/citty": {
+          "integrity": "sha512-+6vJA3L98yv+IdfKGZHBNiGW5KHn22e/JwID0Strsz8h4S/csAu/OuICwxrg44k5MRiZHWIo8XXuJgQTriRP4w==",
+          "license": "MIT",
+          "version": "0.2.2"
+        },
+        "node_modules/cliui": {
+          "integrity": "sha512-k7ndgKhwoQveBL+/1tqGJYNz097I7WOvwbmmU2AR5+magtbjPWQTS1C5vzGkBC8Ym8UWRzfKUzUUqFLypY4Q+w==",
+          "license": "ISC",
+          "version": "9.0.1"
+        },
+        "node_modules/cliui/node_modules/string-width": {
+          "integrity": "sha512-tsaTIkKW9b4N+AEj+SVA+WhJzV7/zMhcSu78mLKWSk7cXMOSHsBKFWUs0fWwq8QyK3MgJBQRX6Gbi4kYbdvGkQ==",
+          "license": "MIT",
+          "version": "7.2.0"
+        },
+        "node_modules/clone": {
+          "integrity": "sha512-3Pe/CF1Nn94hyhIYpjtiLhdCoEoz0DqQ+988E9gmeEdQZlojxnOb74wctFyuwWQHzqyf9X7C7MG8juUpqBJT8w==",
+          "license": "MIT",
+          "version": "2.1.2"
+        },
+        "node_modules/compare-versions": {
+          "integrity": "sha512-4hm4VPpIecmlg59CHXnRDnqGplJFrbLG4aFEl5vl6cK1u76ws3LLvX7ikFnTDl5vo39sjWD6AaDPYodJp/NNHg==",
+          "license": "MIT",
+          "version": "6.1.1"
+        },
+        "node_modules/css-tree": {
+          "integrity": "sha512-X7sjQzceUhu1u7Y/ylrRZFU2FS6LRiFVp6rKLPg23y3x3c3DOKAwuXGDp+PAGjh6CSnCjYeAul8pcT8bAl+lSA==",
+          "license": "MIT",
+          "version": "3.2.1"
+        },
+        "node_modules/debug": {
+          "integrity": "sha512-RGwwWnwQvkVfavKVt22FGLw+xYSdzARwm0ru6DhTVA3umU5hZc28V3kO4stgYryrTlLpuvgI9GiijltAjNbcqA==",
+          "license": "MIT",
+          "version": "4.4.3"
+        },
+        "node_modules/default-browser": {
+          "integrity": "sha512-m1pAzaJgZ/gssEqlOhJkPJp8Xly7QyW6xcrkUa2KKcDeDSEMP7X8xipU3snUcfisTQx0w1AGae+9UtJSfVnXGw==",
+          "license": "MIT",
+          "version": "5.5.1"
+        },
+        "node_modules/default-browser-id": {
+          "integrity": "sha512-x1VCxdX4t+8wVfd1so/9w+vQ4vx7lKd2Qp5tDRutErwmR85OgmfX7RlLRMWafRMY7hbEiXIbudNrjOAPa/hL8Q==",
+          "license": "MIT",
+          "version": "5.0.1"
+        },
+        "node_modules/define-lazy-prop": {
+          "integrity": "sha512-N+MeXYoqr3pOgn8xfyRPREN7gHakLYjhsHhWGT3fWAiL4IkAt0iDw14QiiEm2bE30c5XX5q0FtAA3CK5f9/BUg==",
+          "license": "MIT",
+          "version": "3.0.0"
+        },
+        "node_modules/detect-libc": {
+          "integrity": "sha512-Btj2BOOO83o3WyH59e8MgXsxEQVcarkUOpEYrubB0urwnN10yQ364rsiByU11nZlqWYZm05i/of7io4mzihBtQ==",
+          "license": "Apache-2.0",
+          "version": "2.1.2"
+        },
+        "node_modules/devtools-protocol": {
+          "integrity": "sha512-GcO1782pvzpmY4pQO1zjr8WZ95Wv8GodOs0v5J9QWwLGulTzfYIYECEd9iUsnqJmcehu+VMKxZquvjY8T2jhAA==",
+          "license": "BSD-3-Clause",
+          "version": "0.0.1724436"
+        },
+        "node_modules/dfa": {
+          "integrity": "sha512-ED3jP8saaweFTjeGX8HQPjeC1YYyZs98jGNZx6IiBvxW7JG5v492kamAQB3m2wop07CvU/RQmzcKr6bgcC5D/Q==",
+          "license": "MIT",
+          "version": "1.2.0"
+        },
+        "node_modules/emoji-regex": {
+          "integrity": "sha512-toUI84YS5YmxW219erniWD0CIVOo46xGKColeNQRgOzDorgBi1v4D71/OFzgD9GO2UGKIv1C3Sp8DAn0+j5w7A==",
+          "license": "MIT",
+          "version": "10.6.0"
+        },
+        "node_modules/esbuild": {
+          "integrity": "sha512-HKVLS8dvII+xoKW9kmqxbRKrnWEXfJJr/FZhhJmiqIB0e053QNYFqOBouTMO/k5sID4MvCiUCvv8b9M4h32wIA==",
+          "license": "MIT",
+          "version": "0.28.2"
+        },
+        "node_modules/escalade": {
+          "integrity": "sha512-WUj2qlxaQtO4g6Pq5c29GTcWGDyd8itL8zTlipgECz3JesAiiOKotd8JU6otB3PACgG6xkJUyVhboMS+bje/jA==",
+          "license": "MIT",
+          "version": "3.2.0"
+        },
+        "node_modules/fast-deep-equal": {
+          "integrity": "sha512-f3qQ9oQy9j2AhBe/H9VC91wLmKBCCU/gDOnKNAYG5hswO7BLKj09Hc5HYNz9cGI++xlpDCIgDaitVs03ATR84Q==",
+          "license": "MIT",
+          "version": "3.1.3"
+        },
+        "node_modules/fontkit": {
+          "integrity": "sha512-syetQadaUEDNdxdugga9CpEYVaQIxOwk7GlwZWWZ19//qW4zE5bknOKeMBDYAASwnpaSHKJITRLMF9m1fp3s6g==",
+          "license": "MIT",
+          "version": "2.0.4"
+        },
+        "node_modules/get-caller-file": {
+          "integrity": "sha512-DyFP3BM/3YHTQOCUL/w0OZHR0lpKeGrxotcHWcqNEdnltqFwXVfhEBQ94eIo34AfQpo0rGki4cyIiftY06h2Fg==",
+          "license": "ISC",
+          "version": "2.0.5"
+        },
+        "node_modules/get-east-asian-width": {
+          "integrity": "sha512-XjH1AECxf0giL2V1aU8vKyRR2ppRUb5c0EvT7zuJTokQ74bNo52zOtghqdWIqrhUD79fo3x0WfKZdOqxF6LG1Q==",
+          "license": "MIT",
+          "version": "1.7.0"
+        },
+        "node_modules/giget": {
+          "integrity": "sha512-QvDrtEcSjwEUx0vzeY8TINwz3PVwAKs0xHYtHGSZfQ3V3ZMtUFFzW+ecUB4zB6a2ffHbXclNDafr/p/Z/kMUag==",
+          "license": "MIT",
+          "version": "3.3.2"
+        },
+        "node_modules/hono": {
+          "integrity": "sha512-LasKPaq2ZPkVTAOZj374th7lD1UXJx3Pl6dBmGzMi1KAoLd9JIiRABP8mlA3oKKF5JQmVD3EtBMUjVY6CtCwtw==",
+          "license": "MIT",
+          "version": "4.13.28"
+        },
+        "node_modules/hyperframes": {
+          "integrity": "sha512-neTJ9pvGt6CWHV+A1WW+VcMAUr3ADIfINe5rLSkMYFmQGiRcsC1ZRnigNSpKUwIBVenl2kQC+lw2lH/boKeteA==",
+          "license": "Apache-2.0",
+          "version": "0.9.13"
+        },
+        "node_modules/ignore": {
+          "integrity": "sha512-hsBTNUqQTDwkWtcdYI2i06Y/nUBEsNEDJKjWdigLvegy8kDuJAS8uRlpkkcQpyEXL0Z/pjDy5HBmMjRCJ2gq+g==",
+          "license": "MIT",
+          "version": "5.3.2"
+        },
+        "node_modules/is-docker": {
+          "integrity": "sha512-eljcgEDlEns/7AXFosB5K/2nCM4P7FQPkGc/DWLy5rmFEWvZayGrik1d9/QIY5nJ4f9YsVvBkA6kJpHn9rISdQ==",
+          "license": "MIT",
+          "version": "3.0.0"
+        },
+        "node_modules/is-inside-container": {
+          "integrity": "sha512-KIYLCCJghfHZxqjYBE7rEy0OBuTd5xCHS7tHVgvCLkx7StIoaxwNW3hCALgEUjFfeRk+MG/Qxmp/vtETEF3tRA==",
+          "license": "MIT",
+          "version": "1.0.0"
+        },
+        "node_modules/is-wsl": {
+          "integrity": "sha512-e6rvdUCiQCAuumZslxRJWR/Doq4VpPR82kqclvcS0efgt430SlGIk05vdCN58+VrzgtIcfNODjozVielycD4Sw==",
+          "license": "MIT",
+          "version": "3.1.1"
+        },
+        "node_modules/mdn-data": {
+          "integrity": "sha512-9Yubnt3e8A0OKwxYSXyhLymGW4sCufcLG6VdiDdUGVkPhpqLxlvP5vl1983gQjJl3tqbrM731mjaZaP68AgosQ==",
+          "license": "CC0-1.0",
+          "version": "2.27.1"
+        },
+        "node_modules/mitt": {
+          "integrity": "sha512-vKivATfr97l2/QBCYAkXYDbrIWPM2IIKEl7YPhjCvKlG3kE2gm+uBo6nEXK3M5/Ffh/FLpKExzOQ3JJoJGFKBw==",
+          "license": "MIT",
+          "version": "3.0.1"
+        },
+        "node_modules/modern-tar": {
+          "integrity": "sha512-q17gyzLiCw2wf/Rcl5c3EA5ynB2hOHb5+qMpbaILOQBaTiBx9bumfXC5sMk0wQrVoLtlBhW77dJTnLArlczsGg==",
+          "license": "MIT",
+          "version": "0.8.7"
+        },
+        "node_modules/ms": {
+          "integrity": "sha512-6FlzubTLZG3J2a/NVCAleEhjzq5oxgHyaCU9yYXvcLsvoVaHJq/s5xXI6/XXP6tz7R9xAOtHnSO/tXtF3WRTlA==",
+          "license": "MIT",
+          "version": "2.1.3"
+        },
+        "node_modules/nanoid": {
+          "integrity": "sha512-uKdg2G3GNCKQn9byYOpxbGqrT2fGO5KRt5J/8b3pok8rT6qxGWF6hxMyJiEYtAf+FVyYuD9hRaDqX5uPFYJ4ZQ==",
+          "license": "MIT",
+          "version": "3.3.20"
+        },
+        "node_modules/open": {
+          "integrity": "sha512-YgBpdJHPyQ2UE5x+hlSXcnejzAvD0b22U2OuAP+8OnlJT+PjWPxtgmGqKKc+RgTM63U9gN0YzrYc71R2WT/hTA==",
+          "license": "MIT",
+          "version": "10.2.0"
+        },
+        "node_modules/pako": {
+          "integrity": "sha512-NUcwaKxUxWrZLpDG+z/xZaCgQITkA/Dv4V/T6bw7VON6l1Xz/VnrBqrYjZQ12TamKHzITTfOEIYUj48y2KXImA==",
+          "license": "MIT",
+          "version": "0.2.9"
+        },
+        "node_modules/pend": {
+          "integrity": "sha512-F3asv42UuXchdzt+xXqfW1OGlVBe+mxa2mqI0pg5yAHZPvFmY3Y6drSf/GQ1A86WgWEN9Kzh/WrgKa6iGcHXLg==",
+          "license": "MIT",
+          "version": "1.2.0"
+        },
+        "node_modules/picocolors": {
+          "integrity": "sha512-xceH2snhtb5M9liqDsmEw56le376mTZkEX/jEb/RxNFyegNul7eNslCXP9FDj/Lcu0X8KEyMceP2ntpaHrDEVA==",
+          "license": "ISC",
+          "version": "1.1.1"
+        },
+        "node_modules/postcss": {
+          "integrity": "sha512-BcO2AITrmcLMT9E6ePMePF2b8zIO3bDQrwcojnCZFncJ0V5cdITS09TOST7mj1wm/lCCMPmwkYUX3kY5zdLifA==",
+          "license": "MIT",
+          "version": "8.5.35"
+        },
+        "node_modules/puppeteer-core": {
+          "integrity": "sha512-F4pw8kpSczJS3TCHBw7/qskDxv4cMj09oOv7BwhHGYOerxLF1Sk2t4tpWlLvy6Vx/mM6TuqkDj4j0j3PRN1FiA==",
+          "license": "Apache-2.0",
+          "version": "25.19.0"
+        },
+        "node_modules/puppeteer-core/node_modules/@puppeteer/browsers": {
+          "integrity": "sha512-ZiOVHQ5KmsinwZJMwRc/a3xsGHbi9dRuAyf2gq4i9J5vRaI4r7SSIaJUniF1JVClG+qNoVdtBBWfL08N9Oib6g==",
+          "license": "Apache-2.0",
+          "version": "3.3.0"
+        },
+        "node_modules/restructure": {
+          "integrity": "sha512-gSfoiOEA0VPE6Tukkrr7I0RBdE0s7H1eFCDBk05l1KIQT1UIKNc5JZy6jdyW6eYH3aR3g5b3PuL77rq0hvwtAw==",
+          "license": "MIT",
+          "version": "3.0.2"
+        },
+        "node_modules/run-applescript": {
+          "integrity": "sha512-DPe5pVFaAsinSaV6QjQ6gdiedWDcRCbUuiQfQa2wmWV7+xC9bGulGI8+TdRmoFkAPaBXk8CrAbnlY2ISniJ47Q==",
+          "license": "MIT",
+          "version": "7.1.0"
+        },
+        "node_modules/semver": {
+          "integrity": "sha512-9lpSSU4Mly3mrtruwLs1eLK6+gzbzqeBFwRNjIjE+9LuDpWdYctrQlQ3ej1Ilgi7gknpsTRnPoLP8DpCHqHIJw==",
+          "license": "ISC",
+          "version": "7.8.6"
+        },
+        "node_modules/sharp": {
+          "integrity": "sha512-6MTx2/BiKtKIqmYG49Rovjaw9pSk/CM8w4Dy6gMCPFKw+ZpK/icwIJQnEGlkIzCR+HS4arUBzxNM6sE9CgNyeA==",
+          "license": "Apache-2.0",
+          "version": "0.35.6"
+        },
+        "node_modules/source-map-js": {
+          "integrity": "sha512-pdUVfIWcK0kCgK831ibqkZDcL7I9zljjOu0TQFnA+fiQ6y1CYqYB7RkTOHHO45FGMg5P/Mvk/+4ToQ7gAYAL5Q==",
+          "license": "BSD-3-Clause",
+          "version": "1.3.0"
+        },
+        "node_modules/string-width": {
+          "integrity": "sha512-ZbmZM0JCihQN91dWnxoipT2KOEyHqEyfRXUyjuRhW8b/xnqPDoq4gWEVApTVa9db2wN8mmoikgFBbjh71+cGeQ==",
+          "license": "MIT",
+          "version": "8.3.0"
+        },
+        "node_modules/strip-ansi": {
+          "integrity": "sha512-yDPMNjp4WyfYBkHnjIRLfca1i6KMyGCtsVgoKe/z1+6vukgaENdgGBZt+ZmKPc4gavvEZ5OgHfHdrazhgNyG7w==",
+          "license": "MIT",
+          "version": "7.2.0"
+        },
+        "node_modules/tiny-inflate": {
+          "integrity": "sha512-pkY1fj1cKHb2seWDy0B16HeWyczlJA9/WW3u3c4z/NiWDsO3DOU5D7nhTLE9CF0yXv/QZFY7sEJmj24dK+Rrqw==",
+          "license": "MIT",
+          "version": "1.0.3"
+        },
+        "node_modules/tslib": {
+          "integrity": "sha512-a4Ux9VKuIMHsOS7ENbEq6hK2ZGYIT27Rtl0E4eD9KqwxhKiQeMZE/9xb3IdYwWaSOyIBQLExhQgXDTYoiCxnWA==",
+          "license": "0BSD",
+          "version": "2.9.1"
+        },
+        "node_modules/typed-query-selector": {
+          "integrity": "sha512-lF6/OY655DSWZeuNovde8TZhju6QyC0Xtav57b07oZQ1EQvfSowA3+WfLEhvFJOc9sVfAtW5hie1lGIppOqbpQ==",
+          "license": "MIT",
+          "version": "2.12.4"
+        },
+        "node_modules/undici": {
+          "integrity": "sha512-xXnp4kTyor2Zq+J1FfPI6Eq3ew5h6Vl0F/8d9XU5zZQf1tX9s2Su1/3PiMmUANFULpmksxkClamIZcaUqryHsQ==",
+          "license": "MIT",
+          "version": "7.25.0"
+        },
+        "node_modules/unicode-properties": {
+          "integrity": "sha512-CLjCCLQ6UuMxWnbIylkisbRj31qxHPAurvena/0iwSVbQ2G1VY5/HjV0IRabOEbDHlzZlRdCrD4NhB0JtU40Pg==",
+          "license": "MIT",
+          "version": "1.4.1"
+        },
+        "node_modules/unicode-trie": {
+          "integrity": "sha512-x7bc76x0bm4prf1VLg79uhAzKw8DVboClSN5VxJuQ+LKDOVEW9CdH+VY7SP+vX7xCYQqzzgQpFqz15zeLvAtZQ==",
+          "license": "MIT",
+          "version": "2.0.0"
+        },
+        "node_modules/webdriver-bidi-protocol": {
+          "integrity": "sha512-nghazPI+J5RrLZ+qb6vMjC6l1/tnwqr2muVEax4Ufd6eIdcjeqNnhLsAxTG9s+7Zf4umgf0DrEwDC8CoU91nAA==",
+          "license": "Apache-2.0",
+          "version": "1.0.2"
+        },
+        "node_modules/wrap-ansi": {
+          "integrity": "sha512-42AtmgqjV+X1VpdOfyTGOYRi0/zsoLqtXQckTmqTeybT+BDIbM/Guxo7x3pE2vtpr1ok6xRqM9OpBe+Jyoqyww==",
+          "license": "MIT",
+          "version": "9.0.2"
+        },
+        "node_modules/wrap-ansi/node_modules/string-width": {
+          "integrity": "sha512-tsaTIkKW9b4N+AEj+SVA+WhJzV7/zMhcSu78mLKWSk7cXMOSHsBKFWUs0fWwq8QyK3MgJBQRX6Gbi4kYbdvGkQ==",
+          "license": "MIT",
+          "version": "7.2.0"
+        },
+        "node_modules/ws": {
+          "integrity": "sha512-fCvBW950sCPQdxt9hnxMvBNfEuoVX+yoX47AfFV1lrNkH2UVa51ek9M44MbNYqJ8yL6akB3JNdzSYGjeDv3DMw==",
+          "license": "MIT",
+          "version": "8.23.4"
+        },
+        "node_modules/wsl-utils": {
+          "integrity": "sha512-h3Fbisa2nKGPxCpm89Hk33lBLsnaGBvctQopaBSOW/uIs6FTe1ATyAnKFJrzVs9vpGdsTe73WF3V4lIsk4Gacw==",
+          "license": "MIT",
+          "version": "0.1.0"
+        },
+        "node_modules/y18n": {
+          "integrity": "sha512-0pfFzegeDWJHJIAmTLRP2DwHjdF5s7jo9tuztdQxAhINCdvS+3nGINqPd00AphqJR/0LhANUS6/+7SCb98YOfA==",
+          "license": "ISC",
+          "version": "5.0.8"
+        },
+        "node_modules/yargs": {
+          "integrity": "sha512-0jkW1G4tKoGBS83KX29iv8yjnnfWi2mpl/llURSvX+ldzzowcb7yfhGNWtoInymcYjRSqh1n/ZfcuJZoc/fZfQ==",
+          "license": "MIT",
+          "version": "18.2.1"
+        },
+        "node_modules/yargs-parser": {
+          "integrity": "sha512-gkUDz4TQOR0uDZku22nSnyeaCEpfoKlTKLGH1T5dpNU25rDX185GjC0y2xupfLAX0V+cxwjAoqREmh9XWqv5vQ==",
+          "license": "ISC",
+          "version": "22.0.1"
+        },
+        "node_modules/yauzl": {
+          "integrity": "sha512-jIH9yLR9wqr0wOS0TpBvo/g/2UgZH5qePVbjgRliiF0BYvOZyaBknKsF+x9Iht0O6sqgnB93rCICdOZFecJuDw==",
+          "license": "MIT",
+          "version": "3.4.0"
+        },
+        "node_modules/zod": {
+          "integrity": "sha512-g8W2D2kU6a8untc053fX1uVBKzM7yqAxW/3zwk83+6RyF2+SKOuV+c0wBDhUwzV1PaGapmZH+rmcUzPf+3CGwg==",
+          "license": "MIT",
+          "version": "4.6.7"
+        }
+      },
+      "scope": "optional; registry sources and integrity by lock path, including platform variants",
+      "source": "media/package-lock.json"
+    },
+    "pypi": {
+      "charset-normalizer": {
+        "author": "Ahmed R. Tahri",
+        "license": "MIT",
+        "scope": "transitive",
+        "sdist": "sha256:a250888753faa289e2997962fbb17c4960cbdb58575533ca6fceee68c224bdff",
+        "source": "https://pypi.org/project/charset-normalizer/3.5.3/",
+        "version": "3.5.3"
+      },
+      "numpy": {
+        "author": "NumPy Developers",
+        "license": "BSD-3-Clause",
+        "scope": "dev",
+        "sdist": "sha256:784db1dcdab56bf0517743e746dfb0f885fc68d948aba86eeec2cba234bdf1c0",
+        "source": "https://pypi.org/project/numpy/2.3.5/",
+        "version": "2.3.5"
+      },
+      "pillow": {
+        "author": "Pillow contributors",
+        "license": "MIT-CMU",
+        "scope": "runtime",
+        "sdist": "sha256:cdcd1ba258178f7356d74170c9a81ba4eab6a5d55748bc402a5a2a6fe6be3510",
+        "source": "https://pypi.org/project/pillow/13.0.0/",
+        "version": "13.0.0"
+      },
+      "pymupdf": {
+        "author": "Artifex",
+        "license": "Dual Licensed - GNU AFFERO GPL 3.0 or Artifex Commercial License",
+        "scope": "dev",
+        "sdist": "sha256:ea8fdc3ab6671ca98f629d5ec3032d662c8cf1796b146996b7ad306ac7ed3335",
+        "source": "https://pypi.org/project/pymupdf/1.27.2.2/",
+        "version": "1.27.2.2"
+      },
+      "reportlab": {
+        "author": "ReportLab Inc.",
+        "license": "BSD-3-Clause",
+        "scope": "runtime",
+        "sdist": "sha256:5cbbb34ac3546039d0086deb2938cdec06b12da3cdb836e813258eb33cd28487",
+        "source": "https://pypi.org/project/reportlab/4.4.10/",
+        "version": "4.4.10"
+      },
+      "ruff": {
+        "author": "Astral and contributors",
+        "license": "MIT",
+        "scope": "dev",
+        "sdist": "sha256:04f1ae61fc20fe0b148617c324d9d009b5f63412c0b16474f3d5f1a1a665f7ac",
+        "source": "https://pypi.org/project/ruff/0.15.7/",
+        "version": "0.15.7"
+      },
+      "uv_build": {
+        "author": "Astral and contributors",
+        "license": "MIT OR Apache-2.0",
+        "scope": "build",
+        "sdist": "sha256:0683591211daf8d60c95da01536f7afb8324f8382e9d14b1580d33d9bee40cf4",
+        "source": "https://pypi.org/project/uv_build/0.9.25/",
+        "version": "0.9.25"
+      }
+    },
+    "python": {
+      "author": "Python Software Foundation and contributors",
+      "license": "PSF-2.0",
+      "source": "https://docs.python.org/3/license.html",
+      "version": "==3.14.4"
+    },
+    "scope": "Package-level licenses; see upstream notices for bundled components"
+  },
+  "fonts": {
+    "author": "Łukasz Dziedzic (tyPoland)",
+    "distribution": "Unmodified; include copyright and OFL; embedding allowed",
+    "files": [
+      "fonts/Lato-Black.ttf",
+      "fonts/Lato-Bold.ttf",
+      "fonts/Lato-Regular.ttf"
+    ],
+    "license": "OFL-1.1",
+    "package": "fonts-lato 2.015-1build1",
+    "reserved_name": "Lato",
+    "source": "https://www.latofonts.com/",
+    "version": "2.015"
+  },
+  "project": {
+    "art": "Project drawing code and game data; no imported illustrations",
+    "author": "Sebastian Rojo (arpagon)",
+    "creative_expression": "CC-BY-4.0",
+    "media": "Project production sources only; no rights to third-party media",
+    "scope": "NOTICE",
+    "software": "MIT",
+    "status": "licensed as specified in NOTICE",
+    "version": "0.1.0",
+    "year": 2026
+  },
+  "schema": 1,
+  "sha256": {
+    ".github/ISSUE_TEMPLATE/en.md": "cd00506c13b378eed10be70b38af2327b45f112ed8b0923ff7c0c150409bfce2",
+    ".github/ISSUE_TEMPLATE/es.md": "049fe0a536654cccc267b103d7589add7a86a620310b10b6031428f88cf434ef",
+    ".github/ISSUE_TEMPLATE/pt.md": "c526481ccf887c37ae65d06f810f5367aa4eb410373dd7e361ead669971daae3",
+    ".github/pull_request_template.md": "42f9f1ea5ad8cdfcf01c4776422feac585e106cbc542920e72008a25126d2599",
+    ".github/workflows/draft.yml": "cde383e5375e5a0781f3404c1b2bcb198e610139e77796b626bc80cef3a645c0",
+    ".github/workflows/verify.yml": "9260306c50b65ad547e9b9c861beaf97e19e3eb3f60379d265bc23f3fc4c3a6b",
+    ".gitignore": "15f45ff1f17bc770452f2fdfc7419615e75d05f02fca7116b059ad556dddb28d",
+    ".python-version": "bb90877c5ee8c4703cfd03421e92ef2a17a10b67ecc822524baeea4c8da3dc9f",
+    "LICENSES/CC-BY-4.0.txt": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+    "LICENSES/MIT.txt": "1e1a6c82e877d72df201f4e2a3ccfffbd28fba4eba7afeb20f36335a5aae767c",
+    "LICENSES/OFL-1.1.txt": "5be2cd15f9935cd4fd9f967dab973503ed7f7118bec86f64a402226183f0451d",
+    "NOTICE": "724e465dd575ad1ae486c7fdb6c4ecf65e6434d547bfd7399c18600425318536",
+    "README.es.md": "a1fb9ebbe4b4e12654ba620457a5ec9de8889c6b848d52da1dc12b23af0c95bf",
+    "README.md": "f719c225c6de6a004b765de7ff248098b8a5d2aea8de3477daace442eb2bedec",
+    "README.pt.md": "9ab307763412e3fd7c600137440c8de70af2a8c253e573c70d63d51a9fdb48ba",
+    "docs/board.png": "8e28ec4b7f5f624ba3a7b56c14d3e760a12f72efe35a9b1166c0c8de6bc03c00",
+    "docs/en/accessibility.md": "b65d7c19a32797b3c8cbd5a2c05f2bd317b6702c174ffd8c1a6f7319c9decbc3",
+    "docs/en/changes.md": "8ff3098eafe440e44c1bbfd4bdcbde3dc30fe92d669b3a5d05ed4b5320920485",
+    "docs/en/contributing.md": "e42cadfa3c94b93d4379207b3594102f1d24d80cd3e2f6cdf6acaa008d29e94c",
+    "docs/en/design.md": "76bd9c2b1b2ce511e6d73c5494c5bcb514162d2c3d4593cdb8d2541121a0dd9d",
+    "docs/en/development.md": "8622c0b04dea611dd67b9cffa57c2fc03d9aba2d873609325838654f2b4755c1",
+    "docs/en/films.md": "3bede46529d4c8856c6933d6b0ce1b76d03a543b7cb2a493fa23f1de016f4025",
+    "docs/en/help.md": "287215084687991ba500a30b9f41378cb95d012a41b81012b08bbe86c6d360a2",
+    "docs/en/make.md": "d15dc4bcd692792183808d9fff128fab76ea914d94a833cc82bd416525515fdb",
+    "docs/en/play.md": "ff2491e1476d3536ba9efbc812654a0b64b5abe3c4b5e1332698feb83998a67c",
+    "docs/en/release.md": "d17b81602d29d922bd84901ea2fae4ee8af784e7204f14f388667d700e316420",
+    "docs/en/rights.md": "078a7b61ed26f36b10e17de14d362243397313a6169697955a5fc93dcd6313a7",
+    "docs/en/workshop.md": "633b8c321febd299051dd84dbc4e2855bd69886c9bb0ca60195771f4c70fb057",
+    "docs/es/accessibility.md": "2ae22e9761783baa63e79600351261a4c9e179b91338eec38f1c4e166f4ba348",
+    "docs/es/changes.md": "2ba370eb6698494ef08c5dda0920bf2edfa797bdafe4d05c215ea0094a0adf06",
+    "docs/es/contributing.md": "e8d53a357910e686fd8a8de6c3aeccac02eea05230b819df629262c13e7bff1a",
+    "docs/es/design.md": "6de2e55be3bf693ad8e7fd3d96bf8e7f12608b5628a6c2dac62f547aa6fb24eb",
+    "docs/es/development.md": "0149596f8f0902a2ff823cef4ec07204c82069a6f4c0551f26b3401a4dd22f9b",
+    "docs/es/films.md": "c331089ffeec7f8d938a25a2fe84777c623705875e6f567867ad50a925a9bd2d",
+    "docs/es/help.md": "3b582df08b416abdee46f93d9643668f8193937770bacc18a711ee59295f9b8d",
+    "docs/es/make.md": "3312ddc71465f0aaa7ec313a3c8c259d1bd98b24a96797242b57d18a354d8b7a",
+    "docs/es/play.md": "1499aa8110611ee7b08d83b5ab1cb68b8ab701ec63b256023fd2692beb294997",
+    "docs/es/release.md": "205730a8dc1dc6b6e62928c5fa5fb2abde6545576697577f6057ae09e6b6cacf",
+    "docs/es/rights.md": "0c4c5df5a14f795ea65931ac2d788ac17f0c8e14a70d466b2ddc75560f07f398",
+    "docs/es/workshop.md": "d1f86008b3892b36fb29f2dc4ca8e235fbe40bdac646f44d7e661f7055683cfd",
+    "docs/pt/accessibility.md": "5dd1b0d034805d6a87d705a06eb4e64881aab1e5253ab17a768dad02c4f16132",
+    "docs/pt/changes.md": "783a5878c62b53fe07173d79e82b65678e5a34ac1e6a7b8cd67faa8710591dbd",
+    "docs/pt/contributing.md": "32e09fafb9da66b48ddf5e2fad820a43d0df4bf5897f50e9927741104da4c8bf",
+    "docs/pt/design.md": "a7103aea1a4ecb6c7679d140a9de9cff07168adb43ef5a99bc6e4f234fc0009a",
+    "docs/pt/development.md": "80b097e76da86f31ba40560b90e2d0914193f05ed587bee62d55b354f189a3fb",
+    "docs/pt/films.md": "f63750dd5b6db9964aca981780ad8e7e3deccbd664c3334081d218bc55cc7c10",
+    "docs/pt/help.md": "ecf60cd3e21818eceeb790141367a823c36458b67e1a7ae13e51bf3423316d45",
+    "docs/pt/make.md": "de90ca4fe9501db57ef103246877cee8cad26eae872818b3672af580ad7a1f70",
+    "docs/pt/play.md": "092af8165a96be8c27d60fd1253cc4e1342fe1547962476617c4d9490d107908",
+    "docs/pt/release.md": "6df51e01d312a55b5648e2ae13f7dd37e3f9b3468cebbc3dafafce79c1cc634f",
+    "docs/pt/rights.md": "ade4fe2ef8cb93781c2647e233b4220a3321f1ef777eea7318ffd602a0d84551",
+    "docs/pt/workshop.md": "b8aa4478203bda175270f8f0ea6665e12a76484f47301693576d51cbc63d2ae3",
+    "fonts/Lato-Black.ttf": "4ed66fa3928ae769205635c916b4f9e6a63f6a77f5d9693ac31a83d0d96ae1ef",
+    "fonts/Lato-Bold.ttf": "bf1b8130069b44b9148eeece35e5423bedac49777ba746615b826b8276574a7b",
+    "fonts/Lato-Regular.ttf": "6f6940be0835c3ddec9199e5fc42be4cbc61ebcfd58c623fdf719366253f1780",
+    "fonts/SHA256SUMS": "b9d299a6124f12e8d21dd73a9a173dfa0b2afb502c433bb390e682644434ee33",
+    "locales/en/cli.json": "2b79fffbbc4a848749f4bc2536b997db87143b72b2a926c5de538a7c874d999a",
+    "locales/en/film.json": "0726fc21f97b391db8ef01890805ea2dc17d6f9ee2520f04d3c1f0e4240fbadd",
+    "locales/en/manual.json": "9f6766ca9059ac0d578aa5539c93d2e3be0cf23783a9b5ac6279be031e2436ba",
+    "locales/en/print.json": "d2e6fb093ea029c8e391aaaff85afb2ad09fa5268d9aae9492fa77bf64ff727d",
+    "locales/es/cli.json": "1413c721416d0ea52aefe85657f337b118dea2f805bff72192b84d2e0abee7df",
+    "locales/es/film.json": "75b6d244b2501f5aecdf2ca219708270391664a49dbc9c11934b3c0dc64dac39",
+    "locales/es/manual.json": "e9c6ed9fbf0becf88d84c208ee261faedc43223a1f7baf8813170e1b31c4a6d7",
+    "locales/es/print.json": "ef202aaac65d24a27004b9db74dafb635b9a46e5e785641020b92d9a75e6f433",
+    "locales/pt/cli.json": "8a1dbb5da92b0d783dd6244f8512bea04902f5ac42479b30a7cd7e0d74e04036",
+    "locales/pt/film.json": "70f840119a841243b663f76c9d8c0a5857fb9d6f79c443ebef0304e9d862fe37",
+    "locales/pt/manual.json": "cea10f1dd3675261149552a93468e217ed33d9ae20fa1cb8809ddf9e1f4c468f",
+    "locales/pt/print.json": "a1a249230d274ccb6946316bd18bca8f6dcec9f34d2c2db958be00dba1adb367",
+    "media/build.py": "a6997b4c8b1dd0982accc36f0c0a7b373a677e851393b09ea98dece65e3d54b4",
+    "media/check.py": "e80ea8845aed2b6d47f8628bf0c1453b6651b4c9d4cd67dd512859fa4cb67a9f",
+    "media/effects.py": "5b7176b4ed1291ece5ac01d1e17f093a9865100473bd9865a77ae4d7462215fa",
+    "media/package-lock.json": "d83c36168c390528e3a259a9703ab8b9b9e7b0b9968b10dad37d215ffcf54f12",
+    "media/package.json": "2b2eed5a4c3d7ac8c56f79263eae35471b06485d2390b2b4f330427edfd8902d",
+    "media/picture.py": "56c9c5e24fbeda294ff851a4f894db1d0959fa6fd9df5dfd9f951b3153f3e875",
+    "media/posters/cloud-nests-en-spot.png": "12769f86266d2321052e0f1a0ddc755bc0f95e529b71ce738fcba94dcc2e0f44",
+    "media/posters/cloud-nests-en-tutorial.png": "598a66e8395a86d1709ea0ae55abcb7ef56fb402a561a39c6acdcfadb8f0cac5",
+    "media/posters/cloud-nests-es-spot.png": "c0a287d15180ee5570530c1025c3a366d9ea8ca7ebeeb66a10dd5fc8bb266d9f",
+    "media/posters/cloud-nests-es-tutorial.png": "d1978be5e52c55e042979bb4e4aec5107e32c5c96e5fa49af11cb30dc598b6a6",
+    "media/posters/cloud-nests-pt-spot.png": "74498afaa2c031bbbeebd18cb5baf107c783829dfe634bfd1301a5c97f7bc3e8",
+    "media/posters/cloud-nests-pt-tutorial.png": "e10ce974ecc0cb490c4e2513dfb4880017022ca5ed9853de1218b0005469c6b1",
+    "media/spot.html": "c86e1b638b01c80a0df9ec82c426d2531f7b06a5fb98bedb595416c53d06900d",
+    "media/spot.py": "6cf13ad1e1aa277e90c61849ebbdb42b5cce5458e4026116df46d349f357fd64",
+    "media/stage.py": "0433433bf8c326ff708e5b6b7a504333132ea1a968ec3fd9b91ef35a3985bbeb",
+    "media/text/en/cloud-nests-en-spot.chapters.vtt": "b7138b73936e8685ad7050ee23008fdf3f3718d5a1311ae4901d61a3627ac604",
+    "media/text/en/cloud-nests-en-spot.txt": "15615f78789e7584b9a56ae00d87e4299e274f33596b2d44827e709b826b9275",
+    "media/text/en/cloud-nests-en-spot.vtt": "dbb8d23beb60a04b6dc09f98fc023bc8b48d166a41621095f95b4ff155bcae36",
+    "media/text/en/cloud-nests-en-tutorial.chapters.vtt": "9fc5c8b72776bd29f1cc58135869cf2a7093da1905651e3a1a2a52bdf1454eae",
+    "media/text/en/cloud-nests-en-tutorial.txt": "619c6482074aed1d57e89f11b142f8f84cc3832dcedaea7b809549cbe781a29c",
+    "media/text/en/cloud-nests-en-tutorial.vtt": "9d9bd19eb6f2ff8630bb6f38ea7930d9778a0dd8277f1ec3cef0a988df4513c8",
+    "media/text/es/cloud-nests-es-spot.chapters.vtt": "00f315168697400e89b405b94f161fa9addfe436e8ad26a36c7176ab3d4d27a8",
+    "media/text/es/cloud-nests-es-spot.txt": "0164bcade9db71659d18e4e67694341ddda8b35052ff8edba6c0ce9c1cdcbbe9",
+    "media/text/es/cloud-nests-es-spot.vtt": "57a48ad36df7177a18129094e412b13fec1a80e276959d7567141ab38026cecf",
+    "media/text/es/cloud-nests-es-tutorial.chapters.vtt": "2329bde7a202769bd8ea112717709ccc6c57b85996a97bde9c98beda6f27471d",
+    "media/text/es/cloud-nests-es-tutorial.txt": "79cce158b621b6b16fa9b590a2273ff7ecaa8997fec454c11bb27585ac0741ef",
+    "media/text/es/cloud-nests-es-tutorial.vtt": "0afba78c187212252ab4dabfb276f8e239615b750d1365927330a0f08800ee30",
+    "media/text/pt/cloud-nests-pt-spot.chapters.vtt": "e83e522f53f3a4f8a972f8c03ea8d4f6c2821dfb044a95e3e929fec2fd2f4839",
+    "media/text/pt/cloud-nests-pt-spot.txt": "e9a9fd3cb88a54686e35cad87c359616dfd9639aea2b996184fb16513deb2e6c",
+    "media/text/pt/cloud-nests-pt-spot.vtt": "3df0859c01020f81c54e26473b8682505c5fc248c84c22771759c1c91edfae4b",
+    "media/text/pt/cloud-nests-pt-tutorial.chapters.vtt": "44ec360bf2876c49a22c89ea8a2320b9fe8c46f2d07207553d5a5f55a0b47358",
+    "media/text/pt/cloud-nests-pt-tutorial.txt": "0e3a49b31b83e34e3c86d20b7db716df96b60c19de487620d66ff13d5cdc5e65",
+    "media/text/pt/cloud-nests-pt-tutorial.vtt": "54ee48cf06aea228c18125ecdd6020aa9996f9b261a6e210a4737efb90e6edb3",
+    "media/tutorial.py": "0a39381f2f9be6ba9487da185cfeeca49a379c872fd09e82745ee68d03f7ca73",
+    "pyproject.toml": "8fb06bc1d5255165f31cf239b0ddf6f3bc056a22998cc84e50a4c327e622ad2f",
+    "reports/agency.csv": "7a164ca885a6ab33de52a1103a01f5c4d4804a002a0276053e2055aa398be3b6",
+    "reports/candidates.json": "1a9e262d4bbff8024a12c6c78430c6b00fdb1b0f2f04192ac74337c72ae6cb94",
+    "reports/compatibility.csv": "09e47fe4b3d480bfde17348b682df1e7fbb45bbdfa7e5ce5d2cc18edb8d054ba",
+    "reports/solutions.json": "d72a62ffd4f28c71ef78ba04d3e5acbacf80964234a94393fa49bd006503e161",
+    "reports/witnesses.csv": "291f3bdbe092577850269b3b600443617c11ad53c203824ac766e06da11b6fd1",
+    "spec/art.json": "18ba351a1c4fcdd63157cbc2e5c738d0c5aef04fc25e94b05d57ee27d874022d",
+    "spec/content.json": "8039a4765c40143db36d86f08e31d945f8d3fec663cdd367c169e47571352550",
+    "spec/garden.json": "b0464599012c63825258013e4e3452bc16e8470b483c3415b07fc42c61d9847f",
+    "spec/manufacturing.json": "c7f9bd8c0146741eb9f501a14d3ad550a12928ec5c1e6aaaac97f7b041028b31",
+    "src/coop/__init__.py": "ad60072a2e3ce3dfaec976956771e93d8eed54af73141405cd90f392bb63dc2c",
+    "src/coop/__main__.py": "77e230f508e43226de07e9691d6dcac03e19ed425f306267bf4944d198b3048a",
+    "src/coop/art.py": "953016669c3df716de11dc24cfd047b6a3d1b81b30376da96a08121dc4b805fe",
+    "src/coop/audit.py": "cf9bf654fa7e2e4c663b9807fc301645b8b438da966899b68476e488b8c5be3c",
+    "src/coop/engine.py": "60fba3394ba4393315a0959c2ccf7618587367fcd1d963a848ee07e400592bb2",
+    "src/coop/generate.py": "d7d0eddf6611547d34e1a213a63b004e3751c696c6f255e8d99742e55270c559",
+    "src/coop/illustrations.py": "ab633bc7842ea2fded987063f189674ca2891bb978ad669ef8286d9034bf6754",
+    "src/coop/layout.py": "1c222ad448b4994721341c9c1c5be36a7425e6ff85242c7ecd7e579ae058ac5e",
+    "src/coop/manual.py": "dbcb71a3c659fddba97effdb8fc87bd3c4c0298e20b4fa8a2bb80afc32105baf",
+    "src/coop/preflight.py": "5d0737f2ce6beee030fe677a7a4a5eda31c5c51af34dc135bfa7ce4de98bd6e0",
+    "src/coop/render.py": "6055e91424404ed8c003c0fbce05e45184c762b5c63b227e3c55e6db8abf6dc7",
+    "src/coop/schema.py": "a697433e5b571e7839e15fd78e34d6338bf4c62701eeb5583abf4d02599215e1",
+    "src/coop/search.py": "cfde67ad4d5ad2e230af68263f53bef5b995b42341a71e698aeab7fa05b74dd6",
+    "src/coop/select.py": "4536b64c4ff569b97c0b073c48673ce7649d3c920989d518752c8a0f6bd1df1d",
+    "tests/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "tests/test_art.py": "790d66843f17d0f2db1a4bab14360967dd4e2168bd15e7cf48fa44e7ec7bf5e1",
+    "tests/test_engine.py": "ba51307b3b1e424871ab60869b3dfefc2577ace1273fd6bc2310ef90c112e1f8",
+    "tests/test_illustrations.py": "190f2d63c5fad4bc76a6699358a22a3941b81568be9bb70c7fc6ab17ed06c68c",
+    "tests/test_layout.py": "7da4db9fc1f73ede5161ddfc034455623b83c4e0d561f8f8dfec396ec865d902",
+    "tests/test_locales.py": "826cfe762cdf247007744c62a395b62dc759c2387333c611f2ca0a3862d2e72a",
+    "tests/test_manual.py": "752138944c2960da2d575626e158b680ae05052a83783dbe17a7a9c788145a8b",
+    "tests/test_print.py": "5584e4daafac7f1cf4fedb116b2312e5dc6ea299cb1db5952b466095d4dae988",
+    "tests/test_revision.py": "2a847d2c3375286d34e2a682bb70182f110b3dcda07b62c2c034202df6bce8dd",
+    "tests/test_rules.py": "a68f813215dd3258f691cc77628f5ef79cb6ed18754d2ac0699485c133a3c861",
+    "tools/edition.py": "4989be6e480f0ae4f52151598e9cd5af2be808960907ff37ab46543dcfdd314c",
+    "tools/provenance.py": "fab7787d80d33eac7a7a3795a53b735c23928ddc9f1b96d0512d1631ead80e22",
+    "uv.lock": "dcca2d2e9186ef2b4be404fe11f5f996253d6d184e32d6c100bfe639ae512e1e"
+  }
+}

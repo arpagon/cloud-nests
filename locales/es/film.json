@@ -1,0 +1,96 @@
+{
+  "name": "Nidos de nube",
+  "roles": [
+    "Sol",
+    "Gota",
+    "Hoja",
+    "Viento"
+  ],
+  "worlds": [
+    "Flor",
+    "Hongo",
+    "Luna",
+    "Copo"
+  ],
+  "notice": "Solo efectos de sonido. Lee el texto en pantalla.",
+  "effects": [
+    "[Toques de semillas]",
+    "[Cruje el papel]",
+    "[Un pequeño pop]"
+  ],
+  "paper": [
+    "Carta",
+    "Piezas"
+  ],
+  "spot": {
+    "description": "Vemos tres columnas del jardín superior de Flor. El borde grueso marca las semillas plantadas. Viento y Hoja no se mueven. Sol sale de la fila superior; Gota entra una fila más abajo en la misma columna. Al final vemos el manual Carta y las piezas A4.",
+    "title": "¿De quién es la semilla?",
+    "chapters": [
+      "Dos ideas",
+      "Recupera la semilla",
+      "Jueguen en equipo"
+    ],
+    "cues": [
+      "Viento, luego Hoja…",
+      "¿Sol o Gota?",
+      "Probemos con Sol.",
+      "¡Espera! Sol puede recuperar esa última semilla.",
+      "¡Ahora Gota puede plantar aquí!",
+      "Sin turnos. Un solo equipo.",
+      "Mira cómo jugar. Descarga los dos PDF."
+    ]
+  },
+  "tutorial": {
+    "description": "Cómo leer los dibujos: A tiene Sol y Hoja; B, Gota y Viento. La primera carta es Rana y Gato. En cada jardín cuenten las filas de arriba abajo, del 1 al 3. Tras devolver Sol, el camino superior queda así: 1, 1, 2, 2, 2, 3. Abajo: 1, 1, 1, 2, 2, 3. En el ejemplo de Copo hay tres semillas arriba y dos abajo.",
+    "title": "Cómo jugar",
+    "chapters": [
+      "Dos amigos vuelven a casa",
+      "Preparen la mesa",
+      "La primera jugada",
+      "Cuando coinciden dos manos",
+      "Prueben otro camino",
+      "De vuelta al árbol",
+      "Las otras islas"
+    ],
+    "cues": [
+      "Dos caminos, dos amigos. Lleven a los dos al árbol.",
+      "Una persona adulta arma las piezas pequeñas. Empiecen con Flor, hojas 1 a 8.",
+      "Señalen las dos estrellas de la página 2. ¡No recorten el dibujo!",
+      "Junten los cuatro paneles de Flor con las flechas hacia la derecha. Un camino por jardín.",
+      "Pongan a los seis amigos sobre sus retratos y el marcador sobre la hoja.",
+      "Mezclen las cinco y saquen tres. Para practicar, elijan Rana y Gato en vez de sortear.",
+      "Repartan poderes y jardineros en círculo. Con dos: Sol y Hoja; Gota y Viento.",
+      "Con tres, alguien recibe Sol y Viento. Con cuatro, un poder por persona.",
+      "Cuatro semillas por poder. Son dieciséis para esta misión. Reserven dos lotes más.",
+      "Flor arriba. Copien las estrellas. En cada columna con estrella, planten solo ahí.",
+      "Elijan cualquier flecha izquierda. Aquí la persona B planta Viento arriba del todo.",
+      "Sigan una línea a la columna siguiente. La persona A sigue recto con Hoja.",
+      "Una semilla por columna en cada jardín. Sin saltar, avanzar en vertical ni cambiar de jardín.",
+      "¿Recto hasta Sol o en diagonal hasta Gota? Cualquiera puede proponer un camino.",
+      "Solo planta quien tiene ese poder. La persona A prueba Sol. ¿Sin semillas? Busquen otra ruta.",
+      "Las líneas discontinuas también valen. Sigan esta con el dedo, sin plantar todavía.",
+      "Sin turnos. Ambos jardines pueden crecer a la vez. Comprueben que ambas jugadas sigan siendo válidas.",
+      "¿Dos ideas para la misma punta? Paren las manos. Acuerden una antes de plantar.",
+      "Elijan quién habla primero. Tras cada jugada, inviten primero a quien esté a la izquierda de quien jugó.",
+      "Pueden pasar, pedir una pista o decir «Prefiero probar sin ayuda».",
+      "¿Sin acuerdo? Hagan una pausa o prueben el otro jardín. Abajo empezamos con Viento.",
+      "¿Y si probamos Gota? Escuchen primero. Dejen Hoja en su lugar: está en el medio.",
+      "En cada rama solo poda quien tiene el poder de la punta. A recupera Sol arriba.",
+      "Ahora la persona B planta Gota. Para retroceder más, retiren una punta a la vez.",
+      "Sigan las líneas hasta Rana. Pasen cada estrella cubierta junto a la carta. Si la destapan, repónganla.",
+      "Terminen juntos el camino de abajo. Comprueben el símbolo antes de plantar.",
+      "¿Llegaron a las dos estrellas finales? Paren de inmediato. Rana y Gato van al árbol.",
+      "Avancen el marcador una casilla. Corregir no tiene castigo. Pueden parar aquí.",
+      "Para seguir, devuelvan los amigos a sus retratos. Retiren las estrellas. Guarden este lote.",
+      "Saquen dieciséis semillas nuevas. Pasen poderes y jardineros una silla a la izquierda.",
+      "Nuevas metas, mismas reglas. Tras practicar, mezclen las cinco para jugar.",
+      "Tras tres misiones, revelen la carta de fiesta. ¡Reúnan a los seis amigos junto al árbol!",
+      "Sigan con Hongo. Usen las cartas de esa isla. Copien todas las estrellas.",
+      "En el jardín de arriba hay una parada en la tercera columna. Solo vale la casilla con estrella.",
+      "Luna tiene dos paradas obligatorias en la tercera columna, una por jardín.",
+      "Copo conserva las dos paradas. Resuelvan una acción a la vez, incluso al quitar semillas.",
+      "Una semilla de ventaja como máximo. Con tres y dos, alarguen la corta o poden la larga.",
+      "Volvamos a Flor. ¿Por dónde empezarían?"
+    ]
+  }
+}

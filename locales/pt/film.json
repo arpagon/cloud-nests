@@ -1,0 +1,96 @@
+{
+  "name": "Ninhos de Nuvem",
+  "roles": [
+    "Sol",
+    "Gota",
+    "Folha",
+    "Vento"
+  ],
+  "worlds": [
+    "Flor",
+    "Cogumelo",
+    "Lua",
+    "Floco de neve"
+  ],
+  "notice": "Só efeitos sonoros. Leia o texto na tela.",
+  "effects": [
+    "[Toques de sementes]",
+    "[Barulho de papel]",
+    "[Um estalo suave]"
+  ],
+  "paper": [
+    "Carta",
+    "Peças"
+  ],
+  "spot": {
+    "description": "Vemos três colunas do jardim de cima da Flor. A borda grossa indica as sementes plantadas. Vento e Folha ficam no lugar. Sol sai da primeira linha; Gota entra uma linha abaixo, na mesma coluna. No fim vemos o manual Carta e as peças A4.",
+    "title": "De quem é a semente?",
+    "chapters": [
+      "Duas ideias",
+      "Pegue a semente de volta",
+      "Joguem em equipe"
+    ],
+    "cues": [
+      "Vento, depois Folha…",
+      "Sol ou Gota?",
+      "Vamos de Sol.",
+      "Espere! Sol pode pegar a última semente de volta.",
+      "Agora Gota pode plantar aqui!",
+      "Sem turnos. Uma só equipe.",
+      "Veja como jogar. Baixe os dois PDFs."
+    ]
+  },
+  "tutorial": {
+    "description": "Como ler os desenhos: A tem Sol e Folha; B, Gota e Vento. A primeira carta é Rã e Gato. Em cada jardim, contem as linhas de cima para baixo, de 1 a 3. Depois de devolver Sol, o caminho de cima fica assim: 1, 1, 2, 2, 2, 3. Embaixo: 1, 1, 1, 2, 2, 3. No exemplo do Floco de neve há três sementes em cima e duas embaixo.",
+    "title": "Como jogar",
+    "chapters": [
+      "Dois amigos voltam para casa",
+      "Preparem a mesa",
+      "A primeira jogada",
+      "Quando duas mãos se encontram",
+      "Tentem outro caminho",
+      "De volta à árvore",
+      "As outras ilhas"
+    ],
+    "cues": [
+      "Dois caminhos, dois amigos. Levem os dois até a árvore.",
+      "Um adulto monta as peças pequenas. Comecem com Flor, folhas 1 a 8.",
+      "Apontem as estrelas da página 2. Não recortem o desenho!",
+      "Juntem os quatro painéis de Flor com as setas para a direita. Um caminho por jardim.",
+      "Ponham os seis amigos nos retratos correspondentes e o marcador na folha.",
+      "Em geral, embaralhem as cinco e tirem três. Para treinar, escolham Rã e Gato.",
+      "Distribuam poderes e jardineiros em círculo. Em dupla: Sol e Folha; Gota e Vento.",
+      "Em trio, alguém recebe Sol e Vento. Com quatro, um poder por pessoa.",
+      "Quatro sementes por poder. São dezesseis para esta missão. Guardem mais dois conjuntos.",
+      "Flor no alto. Copiem as estrelas. Na coluna com estrela, só plantem nessa casa.",
+      "Escolham uma seta à esquerda. Aqui a pessoa B planta Vento na primeira linha de cima.",
+      "Sigam uma linha até a próxima coluna. A pessoa A segue em frente com Folha.",
+      "Uma semente por coluna em cada jardim. Não pulem, andem na vertical nem troquem de jardim.",
+      "Em frente até Sol ou na diagonal até Gota? Qualquer pessoa pode sugerir um caminho.",
+      "Só planta quem tem o poder. A pessoa A tenta Sol. Sem sementes? Procurem outra rota.",
+      "As linhas tracejadas também valem. Sigam esta com o dedo, sem plantar ainda.",
+      "Sem turnos. Os dois jardins podem crescer juntos. Confiram se as duas jogadas ainda valem.",
+      "Duas ideias para a mesma ponta? Parem as mãos. Escolham uma juntos antes de plantar.",
+      "Escolham quem fala primeiro. Após cada jogada, convidem primeiro quem está à esquerda de quem jogou.",
+      "Vocês podem passar, pedir uma dica ou dizer “Quero tentar sem ajuda”.",
+      "Sem acordo? Façam uma pausa ou tentem o outro jardim. Embaixo começamos com Vento.",
+      "Que tal tentar Gota? Escutem primeiro. Deixem Folha no lugar: está no meio.",
+      "Em cada galho, só quem tem o poder da ponta pode podá-la. A retira Sol no alto.",
+      "Agora a pessoa B planta Gota. Para voltar mais, tirem uma ponta por vez.",
+      "Sigam as linhas até Rã. Deixem as estrelas cobertas junto à carta. Se as descobrirem, recoloquem.",
+      "Terminem juntos o caminho de baixo. Confiram o símbolo antes de plantar.",
+      "Chegaram às duas estrelas finais? Parem agora. Rã e Gato vão até a árvore.",
+      "Avancem o marcador uma casa. Não há penalidade por mudar de ideia. Podem parar aqui.",
+      "Para continuar, devolvam os amigos aos retratos. Retirem as estrelas. Guardem este conjunto.",
+      "Peguem dezesseis sementes novas. Passem poderes e jardineiros um lugar para a esquerda.",
+      "Novas metas, mesmas regras. Depois do treino, embaralhem as cinco para jogar.",
+      "Após três missões, virem a carta de festa. Reúnam os seis amigos junto à árvore!",
+      "Agora tentem Cogumelo. Usem as cartas dessa ilha. Copiem todas as estrelas.",
+      "No jardim de cima há uma parada na terceira coluna. Só vale a casa com estrela.",
+      "Lua tem duas paradas obrigatórias na terceira coluna, uma por jardim.",
+      "Floco de neve mantém as duas paradas. Façam uma ação por vez, mesmo ao tirar sementes.",
+      "Diferença de até uma semente. Com três e duas, façam o galho menor crescer ou podem o maior.",
+      "De volta à Flor. Por onde vocês começariam?"
+    ]
+  }
+}

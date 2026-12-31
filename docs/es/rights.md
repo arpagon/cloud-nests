@@ -2,11 +2,11 @@
 
 # Derechos y créditos
 
-**Solo es una propuesta.** Falta que Sebastian Rojo (arpagon) confirme los permisos que se describen aquí. No publiques esta versión. Las licencias de terceros ya se aplican.
+© 2026 Sebastian Rojo (arpagon). Las licencias indicadas se aplican al trabajo original. Los materiales de terceros conservan sus propias condiciones.
 
 ## ¿Qué podría reutilizar?
 
-Ambas licencias propuestas permiten el uso comercial. El [aviso](../../NOTICE) también abarca las versiones anteriores. Lo importante es qué copias, no la extensión del archivo.
+Ambas licencias permiten el uso comercial. El [aviso](../../NOTICE) también abarca las versiones anteriores. Lo importante es qué copias, no la extensión del archivo.
 
 | Material | Condiciones |
 | --- | --- |

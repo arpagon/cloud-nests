@@ -1,0 +1,96 @@
+{
+  "name": "Cloud Nests",
+  "roles": [
+    "Sun",
+    "Drop",
+    "Leaf",
+    "Wind"
+  ],
+  "worlds": [
+    "Flower",
+    "Mushroom",
+    "Moon",
+    "Snowflake"
+  ],
+  "notice": "Sound effects only. Read the words on screen.",
+  "effects": [
+    "[Seed taps]",
+    "[Paper rustles]",
+    "[Soft pop]"
+  ],
+  "paper": [
+    "Letter",
+    "Pieces"
+  ],
+  "spot": {
+    "description": "Three columns from Flower’s upper garden fill the screen. A heavy rim marks a planted seed. Wind and Leaf stay put. Sun lifts off the top row; Drop lands one row below it in the same column. The last shot shows a Letter manual and A4 components.",
+    "title": "Whose seed is it?",
+    "chapters": [
+      "Two ideas",
+      "Take it back",
+      "Play together"
+    ],
+    "cues": [
+      "Wind, then Leaf…",
+      "Sun or Drop?",
+      "Let’s try Sun.",
+      "Wait! Sun can take that last seed back.",
+      "Now Drop can plant here!",
+      "No turns. One team.",
+      "Watch how to play. Get both PDFs."
+    ]
+  },
+  "tutorial": {
+    "description": "Reading the diagrams: A has Sun and Leaf, B has Drop and Wind. The first card is Frog and Cat. In each garden, count rows from the top, 1 to 3. After Sun comes back, the final upper path is 1, 1, 2, 2, 2, 3. The lower path is 1, 1, 1, 2, 2, 3. On Snowflake the example shows three seeds above and two below.",
+    "title": "How to play",
+    "chapters": [
+      "Two friends to bring home",
+      "Set up the table",
+      "The first move",
+      "When two hands meet",
+      "Try a different path",
+      "Back to the tree",
+      "The other islands"
+    ],
+    "cues": [
+      "Two paths, two friends. Bring them both home to the tree.",
+      "An adult assembles the small pieces. Start with Flower, sheets 1–8.",
+      "Find the two stars on page 2. Point to them. Don’t cut out the picture!",
+      "Join the four Flower panels, arrows pointing right. One path per garden.",
+      "Put the six friends on their matching portraits. The marker starts on the leaf.",
+      "Normally shuffle all five and draw three. For practice choose Frog and Cat.",
+      "Deal powers and gardeners in a circle. With two: Sun and Leaf; Drop and Wind.",
+      "With three, one gets Sun and Wind. With four, each gets one power.",
+      "Four seeds per power. That’s sixteen for this mission. Save two more sets.",
+      "Flower at the top. Copy both stars. In a starred column, plant only on the star.",
+      "Choose any left arrow. Here, player B places Wind on the upper garden’s top row.",
+      "Follow a line to the very next column. Player A plants Leaf straight ahead.",
+      "One seed per column in each garden. No jumps, vertical moves or switching gardens.",
+      "Straight to Sun or diagonally to Drop? Anyone can suggest either path.",
+      "Only the matching power can plant. Player A tries Sun. No seeds left? Rethink the path.",
+      "Even a dashed line is a path. Trace this one with a finger. Don’t plant yet.",
+      "No turns. Both gardens can grow at once. Check that both moves still work.",
+      "Two ideas for the same tip? Hands off. Agree on one before placing a seed.",
+      "Choose who speaks first. After a move, invite the person on the mover’s left first.",
+      "You can pass, ask for a hint or say “I’d like to try on my own.”",
+      "Can’t agree? Pause or try the other garden. Here we start below with Wind.",
+      "Want to try Drop instead? Listen first. Leave Leaf in place: it’s in the middle.",
+      "Either branch tip can come off, but only its owner may lift it. A takes back Sun.",
+      "Player B now plants Drop. To go farther back, remove one tip at a time.",
+      "Follow the lines to Frog. Set each covered star by the card. Restore it if uncovered.",
+      "Finish the lower path together. Check the symbol before each seed lands.",
+      "Both final stars reached? Stop right away. Frog and Cat go to the tree.",
+      "Move the marker one space. No penalty for changing your mind. You can stop here.",
+      "To play on, put friends back on their portraits. Clear the stars. Pack away this set.",
+      "Take sixteen fresh seeds. Pass all powers and gardeners one seat to the left.",
+      "Different goals, same rules. After practice, shuffle all five before playing.",
+      "After three missions, reveal the party card. Gather all six friends at the tree!",
+      "Next try Mushroom. Match the cards to the board. Copy every star.",
+      "In the upper garden, column three has a required stop. Only its starred space works.",
+      "Moon has two required stops in column three, one in each garden.",
+      "Snowflake keeps both stops. Resolve one action at a time, even when taking seeds back.",
+      "Stay within one seed. At three to two, grow the shorter path or trim the longer one.",
+      "Back to Flower. Where would you start?"
+    ]
+  }
+}

@@ -2,11 +2,11 @@
 
 # Rights and credits
 
-**Proposal only.** Sebastian Rojo (arpagon) has yet to confirm the grants below. Do not publish this candidate. The third-party licenses already apply.
+© 2026 Sebastian Rojo (arpagon). The licenses below apply to original work. Third-party materials keep their own terms.
 
 ## What could I reuse?
 
-Both proposed licenses allow commercial reuse. The [notice](../../NOTICE) covers earlier revisions too. What you copy matters more than the file extension.
+Both licenses allow commercial reuse. The [notice](../../NOTICE) covers earlier revisions too. What you copy matters more than the file extension.
 
 | Material | Terms |
 | --- | --- |

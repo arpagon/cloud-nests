@@ -174,7 +174,7 @@ def inventory():
             "version": config["project"]["version"],
             "author": "Sebastian Rojo (arpagon)",
             "year": 2026,
-            "status": "proposed; pending rights-holder confirmation; do not publish",
+            "status": "licensed as specified in NOTICE",
             "scope": "NOTICE",
             "software": "MIT",
             "creative_expression": "CC-BY-4.0",
