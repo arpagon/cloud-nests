@@ -1,0 +1,44 @@
+name: Game
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+  workflow_call:
+
+permissions:
+  contents: read
+
+jobs:
+  print:
+    name: Rules and print
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6
+        with:
+          python-version: "3.14.4"
+      - uses: astral-sh/setup-uv@37802adc94f370d6bfd71619e3f0bf239e1f3b78 # v7
+        with:
+          version: "0.9.25"
+          checksum: fa1f4abfe101d43e820342210c3c6854028703770f81e95b119ed1e65ec81b35
+          enable-cache: false
+      - run: uv sync --frozen --python "$(command -v python)"
+      - name: Verify from local files
+        run: |
+          . .venv/bin/activate
+          ruff check src tests tools media
+          python tools/provenance.py --check
+          python -m unittest -q
+          python -m coop audit
+          python tools/edition.py
+          git diff --exit-code
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7
+        with:
+          name: print
+          path: dist/
+          if-no-files-found: error
+          retention-days: 7

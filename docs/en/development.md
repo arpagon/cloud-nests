@@ -21,3 +21,11 @@ Look in `dist/` for `cloud-nests-en-manual-letter.pdf` and `cloud-nests-en-compo
 - [Language files](../../locales/): match keys and placeholders across `en`, `es` (es-419) and `pt` (pt-BR). Do not rely on fallback text. Edit complete phrases, not PDF output.
 
 Review every changed page at print size. Check line breaks, symbols, clipping, seams and contrast. A digital check is not a [physical workshop](workshop.md). [Contribution guide](contributing.md).
+
+## Verify a release
+
+Run `uv run python -m coop audit` to regenerate the game data in isolation. Before a release, run `uv run python tools/edition.py` with a fresh, empty `dist/` directory. It builds each language twice, checks the grayscale proofs in temporary storage and writes six PDFs, notes and `SHA256SUMS`. Verify the downloads from their directory with `sha256sum -c SHA256SUMS` after downloading all listed files. Players only need the two PDFs in their language.
+
+Review changes in sources and credits before refreshing the [inventory](../../spec/provenance.json) with `uv run python tools/provenance.py`. Inspect its diff and run the command again with `--check`. Do not just accept a changed font or dependency.
+
+The read-only workflow checks the game. The separate draft workflow requires a reviewed tag on main, a protected `release` environment with reviewer approval, and its `RIGHTS_OK` variable set to the approved commit ID. It stages a draft only. Never replace an existing release: issue a patch version with a list of affected sheets.

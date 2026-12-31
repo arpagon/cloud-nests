@@ -21,3 +21,11 @@ Em `dist/`, procurem `cloud-nests-pt-manual-letter.pdf` e `cloud-nests-pt-compon
 - [Arquivos de idioma](../../locales/): usem as mesmas chaves e os mesmos marcadores de substituição em `en`, `es` (es-419) e `pt` (pt-BR). Não recorram a outro idioma para cobrir textos ausentes. Editem frases inteiras, não os PDFs.
 
 Revisem cada página alterada em tamanho real. Confiram quebras de linha, símbolos, cortes, emendas e contraste. Uma verificação digital não substitui a [oficina presencial](workshop.md). [Guia de colaboração](contributing.md).
+
+## Verificar uma versão
+
+Execute `uv run python -m coop audit` para gerar os dados do jogo em ambiente isolado. Antes de publicar, execute `uv run python tools/edition.py` com a pasta `dist/` vazia. O comando gera cada idioma duas vezes, verifica as provas em tons de cinza em uma pasta temporária e entrega seis PDFs, notas e `SHA256SUMS`. Se baixar todos os arquivos da lista, confira os arquivos na pasta de destino com `sha256sum -c SHA256SUMS`. Para jogar, bastam os dois PDFs do seu idioma.
+
+Confira as alterações nas fontes e nos créditos antes de atualizar o [inventário](../../spec/provenance.json) com `uv run python tools/provenance.py`. Revise as diferenças e repita o comando com `--check`. Não aceite automaticamente alterações de fontes tipográficas ou dependências.
+
+O fluxo de somente leitura verifica o jogo. O fluxo de rascunhos exige uma tag revisada em main, o ambiente protegido `release` com aprovação de um revisor e a variável `RIGHTS_OK` desse ambiente com o identificador do commit aprovado. Ele só cria um rascunho. Nunca substitua uma versão publicada: publique uma correção com a lista de folhas afetadas.

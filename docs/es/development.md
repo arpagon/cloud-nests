@@ -21,3 +21,11 @@ En `dist/` busquen `cloud-nests-es-manual-letter.pdf` y `cloud-nests-es-componen
 - [Archivos de idioma](../../locales/): conserven las mismas claves y marcadores de sustitución en `en`, `es` (es-419) y `pt` (pt-BR). No usen otro idioma para cubrir textos faltantes. Editen frases completas, no los PDF.
 
 Revisen cada página modificada a tamaño real. Comprueben saltos de línea, símbolos, recortes, uniones y contraste. Una revisión digital no sustituye el [taller físico](workshop.md). [Guía para colaborar](contributing.md).
+
+## Verificar una versión
+
+Ejecuta `uv run python -m coop audit` para regenerar los datos del juego de forma aislada. Antes de publicar, ejecuta `uv run python tools/edition.py` con el directorio `dist/` vacío. Genera cada idioma dos veces, verifica las pruebas en escala de grises en un directorio temporal y entrega seis PDF, notas y `SHA256SUMS`. Si descargas todos los archivos de la lista, compruébalos en su directorio con `sha256sum -c SHA256SUMS`. Para jugar bastan los dos PDF de tu idioma.
+
+Revisa los cambios de fuentes y créditos antes de actualizar el [inventario](../../spec/provenance.json) con `uv run python tools/provenance.py`. Inspecciona las diferencias y repite el comando con `--check`. No aceptes automáticamente cambios de tipografías o dependencias.
+
+El flujo de solo lectura comprueba el juego. El flujo de borradores exige una etiqueta revisada en main, un entorno protegido `release` con aprobación de un revisor y la variable `RIGHTS_OK` de ese entorno con el identificador del commit aprobado. Solo prepara un borrador. Nunca sustituyas una versión publicada: publica una corrección con la lista de hojas afectadas.

@@ -1,0 +1,27 @@
+{
+  "languages": {
+    "en": "en",
+    "es": "es-419",
+    "pt": "pt-BR"
+  },
+  "resources": [
+    "cli",
+    "film",
+    "manual",
+    "print"
+  ],
+  "pages": [
+    "accessibility",
+    "changes",
+    "contributing",
+    "design",
+    "development",
+    "films",
+    "help",
+    "make",
+    "play",
+    "release",
+    "rights",
+    "workshop"
+  ]
+}
