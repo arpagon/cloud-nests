@@ -1,0 +1,355 @@
+{
+  "version": 1,
+  "units": "mm",
+  "origin": "top_left",
+  "orientation": "portrait_upright",
+  "slot_order": "row_major",
+  "manual": {
+    "stock": "plain_letter",
+    "pages": 16,
+    "size": [215.9, 279.4],
+    "sides": 1
+  },
+  "components": {
+    "stock": "glossy_adhesive_a4",
+    "size": [210, 297],
+    "sides": 1,
+    "safe_xywh": [10, 15, 190, 267],
+    "perimeter_bleed": 3,
+    "calibration": [50, 50],
+    "seam_max": 1,
+    "rigid_thickness": [1, 1.5]
+  },
+  "jobs": {
+    "flower": [1, 8],
+    "extension": [9, 23],
+    "full": [1, 23]
+  },
+  "specials": {
+    "help": "card-27-f",
+    "party": "card-26-f"
+  },
+  "operations": {
+    "mount": "whole_sheet_before_cutting",
+    "bands": "bottom_to_top_trim_bottom_then_top",
+    "blocks": "right_to_left_trim_right_then_left",
+    "split": "columns_then_rows_from_trimmed_edges",
+    "card_grid": {
+      "trim": [168, 252],
+      "with_bleed": [174, 258],
+      "art_inset": 4,
+      "reverse": "uniform_opaque_blank"
+    },
+    "discs": {
+      "types": ["token", "marker"],
+      "diameter": 26
+    },
+    "tree": {
+      "slot_x": 44,
+      "depth": 49,
+      "from": ["top", "bottom"],
+      "width": "mating_thickness"
+    },
+    "tents": {
+      "fold_y": [11, 43, 75],
+      "base": [22, 22]
+    }
+  },
+  "sheets": [
+    {
+      "page": 1,
+      "id": "A01",
+      "kind": "board",
+      "backing": "rigid",
+      "world": 0,
+      "blocks": [
+        {"x": 15, "y": 18, "cell": [180, 180], "columns": 1, "ids": ["panel-0-0"], "pack": "world_panels"}
+      ]
+    },
+    {
+      "page": 2,
+      "id": "A02",
+      "kind": "board",
+      "backing": "rigid",
+      "world": 0,
+      "blocks": [
+        {"x": 15, "y": 18, "cell": [180, 180], "columns": 1, "ids": ["panel-0-1"], "pack": "world_panels"}
+      ]
+    },
+    {
+      "page": 3,
+      "id": "A03",
+      "kind": "board",
+      "backing": "rigid",
+      "world": 0,
+      "blocks": [
+        {"x": 15, "y": 18, "cell": [180, 180], "columns": 1, "ids": ["panel-0-2"], "pack": "world_panels"}
+      ]
+    },
+    {
+      "page": 4,
+      "id": "A04",
+      "kind": "board",
+      "backing": "rigid",
+      "world": 0,
+      "blocks": [
+        {"x": 15, "y": 18, "cell": [180, 180], "columns": 1, "ids": ["panel-0-3"], "pack": "world_panels"}
+      ]
+    },
+    {
+      "page": 5,
+      "id": "A05",
+      "kind": "cards",
+      "backing": "opaque",
+      "world": 0,
+      "blocks": [
+        {
+          "x": 21, "y": 22.5, "cell": [84, 63], "columns": 2,
+          "ids": [
+            "card-0-f", "card-1-f",
+            "card-2-f", "card-3-f",
+            "card-4-f", "card-27-f",
+            "card-26-f", null
+          ],
+          "pack": "world_deck_except_specials"
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "id": "A06",
+      "kind": "chips",
+      "backing": "rigid",
+      "world": null,
+      "blocks": [
+        {
+          "x": 27, "y": 18, "cell": [26, 26], "columns": 6,
+          "ids": [
+            "token-0", "token-1", "token-2", "token-3", "token-4", "token-5",
+            "token-6", "token-7", "token-8", "token-9", "token-10", "token-11",
+            "token-12", "token-13", "token-14", "token-15", "token-16", "token-17",
+            "token-18", "token-19", "token-20", "token-21", "token-22", "token-23"
+          ],
+          "pack": "seeds_by_symbol"
+        },
+        {"x": 57, "y": 132, "cell": [48, 48], "columns": 2, "ids": ["ability-0", "ability-1", "ability-2", "ability-3"], "pack": "powers"},
+        {"x": 13, "y": 238, "cell": [150, 34], "columns": 1, "ids": ["track"], "pack": "progress"},
+        {"x": 171, "y": 238, "cell": [26, 26], "columns": 1, "ids": ["marker"], "pack": "progress"}
+      ]
+    },
+    {
+      "page": 7,
+      "id": "A07",
+      "kind": "tree",
+      "backing": "rigid",
+      "world": null,
+      "blocks": [
+        {"x": 17, "y": 18, "cell": [88, 98], "columns": 2, "ids": ["tower-0", "tower-1"], "pack": "tree_flat"},
+        {
+          "x": 14, "y": 126, "cell": [26, 26], "columns": 7,
+          "ids": [
+            "token-24", "token-25", "token-26", "token-27", "token-28", "token-29", "token-30",
+            "token-31", "token-32", "token-33", "token-34", "token-35", "token-36", "token-37",
+            "token-38", "token-39", "token-40", "token-41", "token-42", "token-43", "token-44",
+            "token-45", "token-46", "token-47", "token-48", "token-49", "token-50", "token-51"
+          ],
+          "pack": "seeds_by_symbol_and_stars"
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "id": "A08",
+      "kind": "tents",
+      "backing": "flexible",
+      "world": null,
+      "blocks": [
+        {
+          "x": 50, "y": 18, "cell": [22, 86], "columns": 5,
+          "ids": [
+            "figure-0", "figure-1", "figure-2", "figure-3", "figure-4",
+            "figure-5", "figure-6", "figure-7", "figure-8", "figure-9"
+          ],
+          "pack": "gardeners_and_friends"
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "id": "A09",
+      "kind": "board",
+      "backing": "rigid",
+      "world": 1,
+      "blocks": [
+        {"x": 15, "y": 18, "cell": [180, 180], "columns": 1, "ids": ["panel-1-0"], "pack": "world_panels"}
+      ]
+    },
+    {
+      "page": 10,
+      "id": "A10",
+      "kind": "board",
+      "backing": "rigid",
+      "world": 1,
+      "blocks": [
+        {"x": 15, "y": 18, "cell": [180, 180], "columns": 1, "ids": ["panel-1-1"], "pack": "world_panels"}
+      ]
+    },
+    {
+      "page": 11,
+      "id": "A11",
+      "kind": "board",
+      "backing": "rigid",
+      "world": 1,
+      "blocks": [
+        {"x": 15, "y": 18, "cell": [180, 180], "columns": 1, "ids": ["panel-1-2"], "pack": "world_panels"}
+      ]
+    },
+    {
+      "page": 12,
+      "id": "A12",
+      "kind": "board",
+      "backing": "rigid",
+      "world": 1,
+      "blocks": [
+        {"x": 15, "y": 18, "cell": [180, 180], "columns": 1, "ids": ["panel-1-3"], "pack": "world_panels"}
+      ]
+    },
+    {
+      "page": 13,
+      "id": "A13",
+      "kind": "cards",
+      "backing": "opaque",
+      "world": 1,
+      "blocks": [
+        {
+          "x": 21, "y": 22.5, "cell": [84, 63], "columns": 2,
+          "ids": [
+            "card-5-f", "card-6-f",
+            "card-7-f", "card-8-f",
+            "card-9-f", null,
+            null, null
+          ],
+          "pack": "world_deck_except_specials"
+        }
+      ]
+    },
+    {
+      "page": 14,
+      "id": "A14",
+      "kind": "board",
+      "backing": "rigid",
+      "world": 2,
+      "blocks": [
+        {"x": 15, "y": 18, "cell": [180, 180], "columns": 1, "ids": ["panel-2-0"], "pack": "world_panels"}
+      ]
+    },
+    {
+      "page": 15,
+      "id": "A15",
+      "kind": "board",
+      "backing": "rigid",
+      "world": 2,
+      "blocks": [
+        {"x": 15, "y": 18, "cell": [180, 180], "columns": 1, "ids": ["panel-2-1"], "pack": "world_panels"}
+      ]
+    },
+    {
+      "page": 16,
+      "id": "A16",
+      "kind": "board",
+      "backing": "rigid",
+      "world": 2,
+      "blocks": [
+        {"x": 15, "y": 18, "cell": [180, 180], "columns": 1, "ids": ["panel-2-2"], "pack": "world_panels"}
+      ]
+    },
+    {
+      "page": 17,
+      "id": "A17",
+      "kind": "board",
+      "backing": "rigid",
+      "world": 2,
+      "blocks": [
+        {"x": 15, "y": 18, "cell": [180, 180], "columns": 1, "ids": ["panel-2-3"], "pack": "world_panels"}
+      ]
+    },
+    {
+      "page": 18,
+      "id": "A18",
+      "kind": "cards",
+      "backing": "opaque",
+      "world": 2,
+      "blocks": [
+        {
+          "x": 21, "y": 22.5, "cell": [84, 63], "columns": 2,
+          "ids": [
+            "card-10-f", "card-11-f",
+            "card-12-f", "card-13-f",
+            "card-14-f", "card-15-f",
+            "card-16-f", "card-17-f"
+          ],
+          "pack": "world_deck_except_specials"
+        }
+      ]
+    },
+    {
+      "page": 19,
+      "id": "A19",
+      "kind": "board",
+      "backing": "rigid",
+      "world": 3,
+      "blocks": [
+        {"x": 15, "y": 18, "cell": [180, 180], "columns": 1, "ids": ["panel-3-0"], "pack": "world_panels"}
+      ]
+    },
+    {
+      "page": 20,
+      "id": "A20",
+      "kind": "board",
+      "backing": "rigid",
+      "world": 3,
+      "blocks": [
+        {"x": 15, "y": 18, "cell": [180, 180], "columns": 1, "ids": ["panel-3-1"], "pack": "world_panels"}
+      ]
+    },
+    {
+      "page": 21,
+      "id": "A21",
+      "kind": "board",
+      "backing": "rigid",
+      "world": 3,
+      "blocks": [
+        {"x": 15, "y": 18, "cell": [180, 180], "columns": 1, "ids": ["panel-3-2"], "pack": "world_panels"}
+      ]
+    },
+    {
+      "page": 22,
+      "id": "A22",
+      "kind": "board",
+      "backing": "rigid",
+      "world": 3,
+      "blocks": [
+        {"x": 15, "y": 18, "cell": [180, 180], "columns": 1, "ids": ["panel-3-3"], "pack": "world_panels"}
+      ]
+    },
+    {
+      "page": 23,
+      "id": "A23",
+      "kind": "cards",
+      "backing": "opaque",
+      "world": 3,
+      "blocks": [
+        {
+          "x": 21, "y": 22.5, "cell": [84, 63], "columns": 2,
+          "ids": [
+            "card-18-f", "card-19-f",
+            "card-20-f", "card-21-f",
+            "card-22-f", "card-23-f",
+            "card-24-f", "card-25-f"
+          ],
+          "pack": "world_deck_except_specials"
+        }
+      ]
+    }
+  ]
+}

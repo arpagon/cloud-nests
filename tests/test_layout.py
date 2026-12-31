@@ -1,118 +1,177 @@
-"""Independent stock, spacing and hand-cut checks for both A4 candidates."""
+"""Check the stock ledger, stable slots and every full-span stroke independently."""
 
-import unittest
+from collections import Counter
 from dataclasses import FrozenInstanceError, replace
-from itertools import combinations
+from math import prod
+from pathlib import Path
+import unittest
 
 from coop import layout
+from coop.schema import setup
 
 
 class LayoutTest(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
-        cls.layouts = [layout.pack(method) for method in ('shelf', 'bssf')]
+        cls.plan = layout.manifest()
+        cls.sheets = cls.plan["sheets"]
+        cls.pieces = layout.pack()
+        cls.stock = {p.id: p for p in cls.pieces}
 
-    def test_exact_oriented_inventory(self):
-        expected = {f'panel-{i}-{q}': (180, 180) for i in range(8) for q in range(4)}
-        for n in range(28):
-            expected[f'card-{n}-f'] = expected[f'card-{n}-b'] = (84, 63)
-        for kind, count, size in [('token', 52, (26, 26)), ('figure', 10, (22, 86)),
-                                  ('tower', 2, (88, 98)), ('ability', 4, (48, 48))]:
-            expected.update({f'{kind}-{i}': size for i in range(count)})
+    def test_inventory(self):
+        expected = {f"panel-{i}-{q}": (180, 180) for i in range(4) for q in range(4)}
+        expected.update({f"card-{n}-f": (84, 63) for n in range(28)})
+        for kind, count, size in [
+            ("token", 52, (26, 26)),
+            ("figure", 10, (22, 86)),
+            ("tower", 2, (88, 98)),
+            ("ability", 4, (48, 48)),
+        ]:
+            expected.update({f"{kind}-{i}": size for i in range(count)})
         expected.update(marker=(26, 26), track=(150, 34))
-        for pieces in self.layouts:
-            self.assertEqual(len(pieces), 158)
-            self.assertEqual({p.id: (p.w, p.h) for p in pieces}, expected)
-            self.assertEqual({p.page for p in pieces}, set(range(1, 1 + pieces[-1].page)))
-            with self.assertRaises(FrozenInstanceError):
-                pieces[0].x = 0
+        self.assertEqual(len(self.pieces), 114)
+        self.assertEqual({p.id: (p.w, p.h) for p in self.pieces}, expected)
+        self.assertEqual(layout.mount_pairs(), [])
+        with self.assertRaises(FrozenInstanceError):
+            self.pieces[0].x = 0
 
-    def test_strips_and_pairs(self):
-        pairs = dict(layout.mount_pairs())
-        self.assertEqual(len(pairs), 44)
-        self.assertEqual(len(set(pairs.values())), 44)
-        for pieces in self.layouts:
-            stock = {p.id: p for p in pieces}
-            for page in range(1, 33):
-                f, q = divmod(page - 1, 4)
-                panel = stock[f'panel-{f}-{q}']
-                self.assertEqual((panel.page, panel.x, panel.y), (page, 15, 18))
-                if f < 4:
-                    other = f'panel-{f + 4}-{(1, 0, 3, 2)[q]}'
-                    self.assertEqual(pairs[panel.id], other)
-                    self.assertEqual(panel.x + stock[other].x + panel.w, 210)
-                strip = [p for p in pieces if p.page == page and p.id != panel.id]
-                if page <= 28:
-                    front, back = f'card-{page - 1}-f', f'card-{page - 1}-b'
-                    self.assertEqual(pairs[front], back)
-                    self.assertEqual([(p.id, p.x, p.y) for p in strip],
-                                     [(front, 16, 208), (back, 110, 208)])
-                else:
-                    self.assertEqual(len(strip), 10)
-                    self.assertTrue(all(p.id.startswith('token-') for p in strip))
-                    self.assertEqual(len({p.x for p in strip}), 5)
-                    self.assertEqual(len({p.y for p in strip}), 2)
+    def test_jobs_and_stock(self):
+        self.assertEqual(self.plan["manual"]["pages"], 16)
+        self.assertEqual(self.plan["manual"]["sides"], 1)
+        self.assertEqual(self.plan["components"]["sides"], 1)
+        self.assertEqual(self.plan["components"]["safe_xywh"], [10, 15, 190, 267])
+        self.assertEqual(len(self.sheets), 23)
+        for job, start, end, rigid, opaque, flexible in [
+            ("flower", 1, 8, 6, 1, 1),
+            ("extension", 9, 23, 12, 3, 0),
+            ("full", 1, 23, 18, 4, 1),
+        ]:
+            self.assertEqual(self.plan["jobs"][job], [start, end])
+            sheets = self.sheets[start - 1 : end]
+            self.assertEqual(
+                [s["id"] for s in sheets], [f"A{i:02}" for i in range(start, end + 1)]
+            )
+            self.assertEqual(
+                Counter(s["backing"] for s in sheets),
+                Counter(rigid=rigid, opaque=opaque, flexible=flexible),
+            )
+        self.assertEqual([s["kind"] for s in self.sheets[5:8]], ["chips", "tree", "tents"])
+        for name, p in self.stock.items():
+            if name.startswith("token-"):
+                self.assertEqual(p.page, 6 if int(name.split("-")[1]) < 24 else 7)
+            elif not name.startswith(("panel-", "card-")):
+                kind = name.partition("-")[0]
+                self.assertEqual(p.page, {"figure": 8, "tower": 7}.get(kind, 6))
 
-    def test_printable_bleeds_and_clear_guillotine_paths(self):
-        for pieces in self.layouts:
-            for page in {p.page for p in pieces}:
-                sheet = [p for p in pieces if p.page == page]
-                for p in sheet:
-                    self.assertGreaterEqual(p.x - 3, 10)
-                    self.assertGreaterEqual(p.y - 3, 15)
-                    self.assertLessEqual(p.x + p.w + 3, 200)
-                    self.assertLessEqual(p.y + p.h + 3, 274 if page == 1 else 282)
-                for a, b in combinations(sheet, 2):
-                    dx = max(a.x, b.x) - min(a.x + a.w, b.x + b.w) - 6
-                    dy = max(a.y, b.y) - min(a.y + a.h, b.y + b.h) - 6
-                    self.assertTrue(dx >= 4 or dy >= 4, (a, b))
-                cuts = iter(layout.hand_cuts(sheet))
-                self.replay(sheet, cuts)
-                self.assertIsNone(next(cuts, None))
+    def test_panel_and_card_index(self):
+        self.assertEqual(self.plan["specials"], {"help": "card-27-f", "party": "card-26-f"})
+        for world, first in enumerate([1, 9, 14, 19]):
+            for q in range(4):
+                sheet = self.sheets[first + q - 1]
+                self.assertEqual((sheet["world"], sheet["kind"]), (world, "board"))
+                panel = f"panel-{world}-{q}"
+                self.assertEqual(
+                    self.stock[panel], layout.Piece(panel, first + q, 15, 18, 180, 180)
+                )
+            deck = self.sheets[first + 3]
+            self.assertEqual(
+                (deck["world"], deck["kind"], deck["backing"]), (world, "cards", "opaque")
+            )
+            indices = [i for i in range(26) if setup(i).board.world == world]
+            if world == 0:
+                indices += [27, 26]
+            names = [f"card-{i}-f" for i in indices]
+            self.assertEqual(deck["blocks"][0]["ids"], names + [None] * (8 - len(names)))
+            for slot, name in enumerate(names):
+                row, col = divmod(slot, 2)
+                self.assertEqual(
+                    self.stock[name],
+                    layout.Piece(name, first + 4, 21 + 84 * col, 22.5 + 63 * row, 84, 63),
+                )
+            self.assertIn(("x", 105, 22.5, 274.5), layout.cut_plan(deck))
 
-    def replay(self, group, cuts):
-        if len(group) == 1:
-            return
-        axis, pos = next(cuts)
-        size = {'x': 'w', 'y': 'h'}[axis]
-        # Require 2 mm clear on either side of every blade, beyond each bleed.
-        before = [p for p in group if getattr(p, axis) + getattr(p, size) + 5 <= pos]
-        after = [p for p in group if getattr(p, axis) - 5 >= pos]
-        self.assertTrue(before and after)
-        self.assertEqual(len(before) + len(after), len(group))
-        self.replay(before, cuts)
-        self.replay(after, cuts)
+    def test_reachable_cuts(self):
+        for method in ("grouped", "dense"):
+            pieces = layout.pack(method)
+            for sheet in layout._sheets(method):
+                with self.subTest(method=method, sheet=sheet["id"]):
+                    rectangles = {(0, 0, 210, 297)}
+                    for axis, pos, start, end in layout.cut_plan(sheet):
+                        # Each stroke must bisect one surviving rectangle, edge to edge.
+                        for x, y, r, b in rectangles:
+                            if axis == "x" and (y, b) == (start, end) and x < pos < r:
+                                parts = [(x, y, pos, b), (pos, y, r, b)]
+                                break
+                            if axis == "y" and (x, r) == (start, end) and y < pos < b:
+                                parts = [(x, y, r, pos), (x, pos, r, b)]
+                                break
+                        else:
+                            self.fail((axis, pos, start, end))
+                        rectangles.remove((x, y, r, b))
+                        rectangles.update(parts)
+                    for p in pieces:
+                        if p.page == sheet["page"]:
+                            self.assertIn((p.x, p.y, p.x + p.w, p.y + p.h), rectangles)
+                            self.assertGreaterEqual(
+                                min(p.x - 10, p.y - 15, 200 - p.x - p.w, 282 - p.y - p.h), 3
+                            )
 
-    def test_non_slicing_pinwheel(self):
-        # Every pair has 10 mm trim clearance but no full-width first cut exists.
-        sheet = [layout.Piece(str(i), 1, *box) for i, box in enumerate([
-            (20, 20, 30, 10), (60, 20, 10, 30), (40, 60, 30, 10), (20, 40, 10, 30)])]
-        with self.assertRaisesRegex(ValueError, 'guillotine'):
-            layout.hand_cuts(sheet)
+    def test_replacements(self):
+        for i in range(28):
+            card = self.stock[f"card-{i}-f"]
+            strokes = layout.replacement_plan(card)
+            x, y = card.x, card.y
+            self.assertEqual(
+                strokes,
+                [
+                    ("y", y + 63, 0, 210),
+                    ("y", y, 0, 210),
+                    ("x", x + 84, y, y + 63),
+                    ("x", x, y, y + 63),
+                ],
+            )
+            self.assertEqual(self.sheets[card.page - 1]["kind"], "cards")
+        with self.assertRaises(ValueError):
+            layout.replacement_plan(self.stock["marker"])
 
-    def test_reject_corrupt_placements(self):
-        pieces = self.layouts[0]
-        back = next(p for p in pieces if p.id == 'card-0-b')
-        rest = [p for p in pieces if p != back]
-        for fault, changes in [('overlap', {'x': 16}), ('gutter', {'x': 109}),
-                               ('unsafe', {'x': 114}), ('calibration', {'y': 209}),
-                               ('split card', {'page': 2}), ('orientation', {'w': 63, 'h': 84})]:
-            with self.subTest(fault=fault), self.assertRaisesRegex(ValueError, fault):
-                layout.validate(rest + [replace(back, **changes)])
-        for bad in [rest, rest + [rest[0]], pieces + [back], pieces[1:]]:
-            with self.assertRaisesRegex(ValueError, 'missing|duplicate'):
+    def test_workshop_ledgers(self):
+        manual, adhesive = self.plan["manual"], self.plan["components"]
+        letter_area = prod(manual["size"])
+        a4_area = prod(adhesive["size"])
+        jobs = layout.comparison()
+        example = self.stock["card-4-f"]
+        jobs["revision"] = ([example.page], len(layout.replacement_plan(example)))
+        for job in ("flower", "extension", "full", "revision"):
+            pages, cuts = jobs[job]
+            counts = Counter(self.sheets[i - 1]["backing"] for i in pages)
+            copies = manual["pages"] if job in ("flower", "full") else 0
+            cells = [f"{copies} / {copies * letter_area:.2f}" if copies else "0"]
+            for n in [len(pages), counts["rigid"], counts["opaque"], counts["flexible"]]:
+                cells.append(f"{n} / {n * a4_area}" if n else "0")
+            row = " | ".join([*cells, str(cuts)])
+            for lang in ("en", "es", "pt"):
+                doc = Path(f"docs/{lang}/workshop.md").read_text(encoding="utf-8")
+                self.assertIn(row if lang == "en" else row.replace(".", ","), doc)
+
+    def test_bad_placements(self):
+        p = self.stock["card-0-f"]
+        rest = [item for item in self.pieces if item != p]
+        for bad in [rest, rest + [rest[0]], self.pieces + [p], rest + [replace(p, id="card-0-b")]]:
+            with self.assertRaisesRegex(ValueError, "missing|duplicate"):
                 layout.validate(bad)
-        shifted = replace(pieces[0], x=14)
-        with self.assertRaisesRegex(ValueError, 'reverse'):
-            layout.validate([shifted] + pieces[1:])
+        for change in [dict(x=105), dict(page=1), dict(x=12), dict(h=84, w=63), dict(y=22)]:
+            with self.assertRaises(ValueError):
+                layout.validate(rest + [replace(p, **change)])
+        with self.assertRaises(ValueError):
+            layout.validate(layout.pack("dense"))
 
-    def test_comparison_and_first_extra_page(self):
-        shelf, bssf = self.layouts
-        self.assertEqual((shelf[-1].page, bssf[-1].page), (34, 35))
-        self.assertEqual(layout.pack(), shelf)
-        for pieces in self.layouts:
-            first = {p.id for p in pieces if p.page == 33}
-            self.assertTrue({'tower-0', 'tower-1'} <= first)
-            self.assertTrue({f'figure-{i}' for i in range(6)} <= first)
-        self.assertIn('| shelf | 34 | 124 | 99 | 152500 |', layout.comparison())
-        self.assertIn('| bssf | 35 | 123 | 102 | 203230 |', layout.comparison())
+    def test_comparisons(self):
+        for method, first, more, total in [("grouped", 117, 80, 197), ("dense", 125, 71, 196)]:
+            report = layout.comparison(method)
+            initial = list(range(1, 9)) + ([23] if method == "dense" else [])
+            self.assertEqual(report["flower"], (initial, first))
+            remaining = [page for page in range(1, 24) if page not in initial]
+            self.assertEqual(report["extension"], (remaining, more))
+            self.assertEqual(report["full"], (list(range(1, 24)), total))
+            self.assertEqual(report["blanks"], 4)
+            self.assertEqual(first + more, total)
