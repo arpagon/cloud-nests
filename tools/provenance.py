@@ -181,6 +181,13 @@ def inventory():
             "art": "Project drawing code and game data; no imported illustrations",
             "media": "Project production sources only; no rights to third-party media",
         },
+        "separate_trailer": {
+            "release": "trailer-v1",
+            "file": "the-second-knock.mp4",
+            "sha256": "d1d1bbcb9b15a88a7e928b33da6820d9163a31bb267ddb49f034608f4fab9e5f",
+            "scope": "Separate release asset; outside the project license grants. See NOTICE.",
+            "production": "MiniMax H3 picture, Qwen synthetic voices, ACE-Step music, original effects",
+        },
         "fonts": {
             "files": sorted(fonts),
             "author": "Łukasz Dziedzic (tyPoland)",

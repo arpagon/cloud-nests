@@ -6,6 +6,8 @@ Six friends need a way home. Grow two branches together, one seed at a time. Any
 
 **[Download the manual (US Letter)](https://github.com/arpagon/cloud-nests/releases/download/v0.1.0/cloud-nests-en-manual-letter.pdf) · [Download the pieces (A4)](https://github.com/arpagon/cloud-nests/releases/download/v0.1.0/cloud-nests-en-components-a4.pdf) · [Try the first move](docs/en/play.md#first-move)**
 
+[Download the official trailer: *The Second Knock*](https://github.com/arpagon/cloud-nests/releases/download/trailer-v1/the-second-knock.mp4) · MP4 · 48 s · [Audio and subtitles (ES / EN / PT-BR)](docs/en/films.md#trailer)
+
 Start with **Flower**: print the manual on plain paper and **pages 1–8** of the pieces on glossy A4 adhesive sheets, single-sided. Use **100% / actual size** for both. [Materials and assembly](docs/en/make.md)
 
 2–4 people play together without turns. Designed for ages 5 and up. **Adults assemble the game.** Small parts can cause choking; keep away from children under three.

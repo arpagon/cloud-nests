@@ -34,7 +34,13 @@ Os sete capítulos vão do desenho em papel comum até uma missão completa e as
 
 No trailer, seis amigos e quatro jardineiros procuram o caminho de casa. O vídeo de 48 segundos tem áudio e legendas em espanhol, inglês e português do Brasil, além de uma faixa de música e efeitos sem falas.
 
-As imagens foram geradas com o MiniMax H3. As [restrições territoriais](https://huggingface.co/MiniMaxAI/MiniMax-H3/blob/main/LICENSE) (seções I.5 e V.4) impedem a distribuição mundial. O trailer não faz parte do repositório, dos lançamentos nem da licença CC BY 4.0 do jogo. As instruções de produção cobrem apenas o anúncio e o tutorial.
+[Baixar o trailer oficial: *A segunda batida*](https://github.com/arpagon/cloud-nests/releases/download/trailer-v1/the-second-knock.mp4) · MP4 · 20,4 MB
+
+No reprodutor, escolha espanhol (áudio padrão), inglês ou português do Brasil. Para ouvir apenas música e efeitos, selecione a quarta faixa de áudio. O título na tela permanece em espanhol.
+
+O trailer contém imagens geradas por IA (MiniMax H3), vozes sintéticas e música gerada por IA. A distribuição é separada. Nem a licença CC BY 4.0 do jogo nem a licença MIT do código concede direitos de reutilização ou redistribuição deste filme. [Direitos do trailer](rights.md#trailer)
+
+As instruções de produção abrangem apenas o anúncio e o tutorial.
 
 ## Produção opcional
 

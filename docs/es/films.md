@@ -34,7 +34,13 @@ Los siete capítulos van del dibujo en papel común a una misión completa y las
 
 En el tráiler, seis amigos y cuatro jardineros buscan el camino a casa. El máster de 48 segundos incluye audio y subtítulos en español, inglés y portugués de Brasil, además de una pista de música y efectos sin diálogos.
 
-Las imágenes se generaron con MiniMax H3. Sus [restricciones territoriales](https://huggingface.co/MiniMaxAI/MiniMax-H3/blob/main/LICENSE) (apartados I.5 y V.4) impiden la distribución mundial. El tráiler no se incluye en el repositorio, en sus lanzamientos ni en la licencia CC BY 4.0 del juego. Las instrucciones de producción solo cubren el anuncio y el tutorial.
+[Descargar el tráiler oficial: *El segundo golpe*](https://github.com/arpagon/cloud-nests/releases/download/trailer-v1/the-second-knock.mp4) · MP4 · 20,4 MB
+
+En el reproductor, elige español (audio predeterminado), inglés o portugués de Brasil. Para escuchar solo música y efectos, selecciona la cuarta pista de audio. El título en pantalla permanece en español.
+
+El tráiler incluye imágenes generadas con IA (MiniMax H3), voces sintéticas y música generada con IA. Se distribuye por separado. Ni la licencia CC BY 4.0 del juego ni la licencia MIT del código otorgan derechos para reutilizar o redistribuir esta película. [Derechos del tráiler](rights.md#trailer)
+
+Las instrucciones de producción solo cubren el anuncio y el tutorial.
 
 ## Producción opcional
 
